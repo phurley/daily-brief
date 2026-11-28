@@ -1,15 +1,73 @@
 {
   "schemaVersion": "1.0.0",
   "section": "science",
-  "generatedAt": "2026-11-27T06:42:34.747797-05:00",
+  "generatedAt": "2026-11-28T07:25:15.442112-05:00",
   "stories": [
+    {
+      "id": "science-94c1eddf1933c77b",
+      "title": "Particles not seen before have been observed in a quantum simulator",
+      "summary": "Researchers observed signatures of paraparticles, a previously theoretical class of particles, emerging within a quantum simulator using 16 superconducting qubits. This experiment provides a proof of concept that paraparticles are not just theoretical curiosities, building on recent mathematical breakthroughs that suggested their experimental detectability.",
+      "finding": "Researchers observed signatures of paraparticles, a previously theoretical class of particles, emerging within a quantum simulator using 16 superconducting qubits. This experiment provides a proof of concept that paraparticles are not just theoretical curiosities, building on recent mathematical breakthroughs that suggested their experimental detectability.",
+      "significance": "This provides proof-of-concept experimental evidence for a class of particles beyond traditional bosons and fermions, complicating current views of the quantum world.",
+      "caveat": "The source does not specify material limitations; independent verification is not established.",
+      "url": "https://www.newscientist.com/article/2600979-particles-not-seen-before-have-been-observed-in-a-quantum-simulator",
+      "primarySourceUrl": "https://www.newscientist.com/article/2600979-particles-not-seen-before-have-been-observed-in-a-quantum-simulator",
+      "source": {
+        "name": "New Scientist"
+      },
+      "sourceGroup": "New Scientist",
+      "sourceQuality": 1,
+      "publishedAt": "2026-11-27T09:00:00+00:00",
+      "firstSeenAt": "2026-11-27T11:00:47.402580Z",
+      "checkedAt": "2026-11-27T11:00:47.402580Z",
+      "verifiedAt": "2026-11-27T11:00:47.402580Z",
+      "evidenceType": "preprint",
+      "topics": [
+        "physics"
+      ],
+      "entities": [
+        "Rice University",
+        "Perimeter Institute",
+        "Massachusetts Institute of Technology",
+        "Max Hays",
+        "Cora Barrett"
+      ],
+      "milestoneStatus": "unknown",
+      "paperUrl": "https://doi.org/10.48550/arXiv.2611.03908",
+      "sourceUpdatedAt": "2026-11-27T10:57:32Z",
+      "editorial": {
+        "state": "verified",
+        "reviewedAt": "2026-11-27T06:42:34.747797-05:00",
+        "expiresAt": "2026-11-30T06:42:34.747797-05:00",
+        "inputFacts": {
+          "id": "science-94c1eddf1933c77b",
+          "title": "Particles not seen before have been observed in a quantum simulator",
+          "url": "https://www.newscientist.com/article/2600979-particles-not-seen-before-have-been-observed-in-a-quantum-simulator",
+          "publishedAt": "2026-11-27T09:00:00Z",
+          "summary": "Researchers have observed signatures of emergent paraparticles using a 16-qubit superconducting quantum simulator.",
+          "finding": "Researchers have observed signatures of emergent paraparticles using a 16-qubit superconducting quantum simulator.",
+          "sourceUpdatedAt": "2026-11-27T10:57:32Z"
+        },
+        "policyKey": "fae75a7c8c5de67ba8af31f88f9db6437b6d3257b9d2241afffcfba51d83d1b6",
+        "publicationEvidence": "2026-11-27T09:00:00+00:00",
+        "datePrecision": "time",
+        "sourceHash": "83b6fbcf3c6f699172861378813f39e2de8e9d5c123b144455e8c79004233d0d",
+        "relevance": 4,
+        "novelty": 5,
+        "reason": "This is a significant new finding in quantum physics, demonstrating the experimental observation of a previously theoretical particle type using a quantum simulator.",
+        "storyKey": "paraparticles-quantum-simulator",
+        "localConnection": "",
+        "grounded": true,
+        "groundingReason": "The article confirms that researchers observed signatures of paraparticles emerging within a quantum simulator using 16 superconducting qubits, providing a proof of concept that they are not merely theoretical curiosities, building on recent mathematical breakthroughs."
+      }
+    },
     {
       "id": "science-610a8dba03b4f860",
       "title": "European spacecraft finds chaotic scene after asteroid deflection experiment",
       "summary": "The European Space Agency's Hera spacecraft, following up on NASA's DART mission, has found Dimorphos tumbling wildly and surrounded by hundreds of boulders after the asteroid deflection experiment. The impact created a stadium-sized crater, nearly as large as the 151-meter asteroid itself, and significantly altered its shape. Scientists are studying the debris to understand its origin and implications for planetary defense.",
       "finding": "The European Space Agency's Hera spacecraft, following up on NASA's DART mission, has found Dimorphos tumbling wildly and surrounded by hundreds of boulders after the asteroid deflection experiment. The impact created a stadium-sized crater, nearly as large as the 151-meter asteroid itself, and significantly altered its shape. Scientists are studying the debris to understand its origin and implications for planetary defense.",
-      "significance": "Understanding the detailed aftermath of kinetic impact deflection will refine computer models to better prepare planetary defense missions against real asteroid threats.",
-      "caveat": "Scientists have not yet confirmed whether the surrounding boulder field was produced directly by the DART impact or represents ancient debris from the asteroid's formation.",
+      "significance": "Characterizing the physical aftermath of a kinetic impact helps refine computer models for planetary defense against potential asteroid collisions with Earth.",
+      "caveat": "Scientists have not yet confirmed whether the hundreds of surrounding boulders were ejected by DART or are ancient relics from the creation of Dimorphos.",
       "url": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup",
       "primarySourceUrl": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup",
       "source": {
@@ -19,8 +77,8 @@
       "sourceQuality": 1,
       "publishedAt": "2026-11-25T22:36:45+00:00",
       "firstSeenAt": "2026-11-26T11:01:02.025983Z",
-      "checkedAt": "2026-11-26T11:01:02.025983Z",
-      "verifiedAt": "2026-11-26T11:01:02.025983Z",
+      "checkedAt": "2026-11-28T11:01:00.669630Z",
+      "verifiedAt": "2026-11-28T11:01:00.669630Z",
       "evidenceType": "agency-announcement",
       "topics": [
         "astronomy",
@@ -28,212 +86,110 @@
       ],
       "entities": [
         "Hera",
+        "DART",
         "Dimorphos",
         "Didymos",
-        "DART",
-        "ESA"
+        "European Space Agency"
       ],
       "milestoneStatus": "unknown",
       "sourceUpdatedAt": "2026-11-26T00:37:05Z",
       "editorial": {
         "state": "verified",
-        "reviewedAt": "2026-11-26T07:27:36.151981-05:00",
-        "expiresAt": "2026-11-29T07:27:36.151981-05:00",
+        "reviewedAt": "2026-11-28T07:25:15.442112-05:00",
+        "expiresAt": "2026-12-01T07:25:15.442112-05:00",
         "inputFacts": {
           "id": "science-610a8dba03b4f860",
           "title": "European spacecraft finds chaotic scene after asteroid deflection experiment",
           "url": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup",
           "publishedAt": "2026-11-25T22:36:45Z",
-          "summary": "Initial observations from the Hera spacecraft show that the DART impact significantly altered the shape of asteroid Dimorphos, left it tumbling wildly in orbit, and revealed hundreds of surrounding boulders.",
-          "finding": "Initial observations from the Hera spacecraft show that the DART impact significantly altered the shape of asteroid Dimorphos, left it tumbling wildly in orbit, and revealed hundreds of surrounding boulders.",
+          "summary": "The Hera spacecraft revealed that NASA's DART impact carved a stadium-sized crater on Dimorphos, reshaped the asteroid, left it tumbling in orbit, and created or exposed hundreds of orbiting boulders.",
+          "finding": "The Hera spacecraft revealed that NASA's DART impact carved a stadium-sized crater on Dimorphos, reshaped the asteroid, left it tumbling in orbit, and created or exposed hundreds of orbiting boulders.",
           "sourceUpdatedAt": "2026-11-26T00:37:05Z"
         },
         "policyKey": "fae75a7c8c5de67ba8af31f88f9db6437b6d3257b9d2241afffcfba51d83d1b6",
         "publicationEvidence": "2026-11-25T22:36:45+00:00",
         "datePrecision": "time",
-        "sourceHash": "67a9df07fb98b3863d4ccae0323d1c02da20d05884056db919388ba1aa749874",
+        "sourceHash": "9f68d292343237eec0ef71f72fcbdd7f36058a5b09a0b0e2b05c256b08692f78",
         "relevance": 5,
         "novelty": 4,
         "reason": "New findings from a follow-up mission to a significant planetary defense experiment, revealing unexpected and substantial consequences of the impact, are highly relevant and novel for science interests.",
         "storyKey": "hera-dimorphos-dart-impact-findings",
         "localConnection": "",
         "grounded": true,
-        "groundingReason": "The European Space Agency's Hera spacecraft has provided new, direct observations of Dimorphos following the DART mission, revealing its wild tumbling, a stadium-sized crater that significantly altered its shape, and a surrounding field of hundreds of boulders. These are new findings that advance understanding of asteroid deflection and planetary defense."
+        "groundingReason": "The European Space Agency's Hera spacecraft has provided new, direct observations of Dimorphos after the DART mission, revealing its wild tumbling, a stadium-sized crater that significantly altered its shape, and a surrounding field of hundreds of boulders. These are new findings that advance understanding of asteroid deflection and planetary defense."
       }
     },
     {
-      "id": "science-319f463cce75ff29",
-      "title": "AI may soon change what it means to be a theoretical physicist",
-      "summary": "Leading AI models can now solve nearly 90% of complex, unpublished theoretical physics problems, often identifying subtle errors in human solutions. This rapid advancement is accelerating research, increasing paper submissions by 30% in one category, and raising questions about the future training and career paths for young physicists, as well as the potential for AI-driven major discoveries.",
-      "finding": "Leading AI models can now solve nearly 90% of complex, unpublished theoretical physics problems, often identifying subtle errors in human solutions. This rapid advancement is accelerating research, increasing paper submissions by 30% in one category, and raising questions about the future training and career paths for young physicists, as well as the potential for AI-driven major discoveries.",
-      "significance": "Frontier AI models are performing advanced mathematical and theoretical physics calculations rapidly and cheaply, dramatically speeding up research output and potentially transforming how theoretical physicists work.",
-      "caveat": "The benchmark focused on well-defined calculations rather than open-ended creative research, and physics remains fundamentally bound to real-world empirical experimentation.",
-      "url": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next",
-      "primarySourceUrl": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next",
+      "id": "science-2fad27c0c8b8cff8",
+      "title": "AI’s stunning progress in maths shows how little we understand it",
+      "summary": "An AI-assisted proof of the Riemann hypothesis, a long-standing mathematical problem, has been developed. While mathematicians generally believe the proof is valid, it is not yet fully comprehensible to humans, highlighting the advanced and still-mysterious capabilities of AI in complex problem-solving.",
+      "finding": "An AI-assisted proof of the Riemann hypothesis, a long-standing mathematical problem, has been developed. While mathematicians generally believe the proof is valid, it is not yet fully comprehensible to humans, highlighting the advanced and still-mysterious capabilities of AI in complex problem-solving.",
+      "significance": "Solving this centuries-old mathematical problem far earlier than anticipated highlights major leaps in AI problem-solving and rapid code verification capabilities.",
+      "caveat": "The proof is not yet comprehensible to humans and requires substantially more analysis to verify and understand.",
+      "url": "https://www.newscientist.com/article/2600491-ais-stunning-progress-in-maths-shows-how-little-we-understand-it",
+      "primarySourceUrl": "https://www.newscientist.com/article/2600491-ais-stunning-progress-in-maths-shows-how-little-we-understand-it",
       "source": {
-        "name": "Ars Technica Science"
+        "name": "New Scientist"
       },
-      "sourceGroup": "Ars Technica Science",
+      "sourceGroup": "New Scientist",
       "sourceQuality": 1,
-      "publishedAt": "2026-11-25T12:00:28+00:00",
+      "publishedAt": "2026-11-25T18:00:00+00:00",
       "firstSeenAt": "2026-11-26T11:01:02.025983Z",
       "checkedAt": "2026-11-26T11:01:02.025983Z",
       "verifiedAt": "2026-11-26T11:01:02.025983Z",
       "evidenceType": "unknown",
       "topics": [
-        "physics",
         "technology"
       ],
       "entities": [
-        "Suvrat Raju",
-        "International Centre for Theoretical Sciences",
-        "Matthew Schwartz",
-        "Andreas Karch",
-        "Daniel Harlow"
+        "G. H. Hardy",
+        "Terence Tao"
       ],
       "milestoneStatus": "unknown",
-      "sourceUpdatedAt": "2026-11-25T14:59:09Z",
+      "sourceUpdatedAt": "2026-11-26T09:17:07Z",
       "editorial": {
         "state": "verified",
         "reviewedAt": "2026-11-26T07:27:36.151981-05:00",
         "expiresAt": "2026-11-29T07:27:36.151981-05:00",
         "inputFacts": {
-          "id": "science-319f463cce75ff29",
-          "title": "AI may soon change what it means to be a theoretical physicist",
-          "url": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next",
-          "publishedAt": "2026-11-25T12:00:28Z",
-          "summary": "In a theoretical physics benchmark composed of unpublished research problems taking human experts roughly a day each, the AI model GPT-6 Astra correctly answered 49 of 50 problems, even identifying errors in human-provided answers.",
-          "finding": "In a theoretical physics benchmark composed of unpublished research problems taking human experts roughly a day each, the AI model GPT-6 Astra correctly answered 49 of 50 problems, even identifying errors in human-provided answers.",
-          "sourceUpdatedAt": "2026-11-25T14:59:09Z"
+          "id": "science-2fad27c0c8b8cff8",
+          "title": "AI’s stunning progress in maths shows how little we understand it",
+          "url": "https://www.newscientist.com/article/2600491-ais-stunning-progress-in-maths-shows-how-little-we-understand-it",
+          "publishedAt": "2026-11-25T18:00:00Z",
+          "summary": "Mathematicians report having what appears to be an AI-assisted proof of the Riemann hypothesis, though the full proof is not yet fully understood by humans.",
+          "finding": "Mathematicians report having what appears to be an AI-assisted proof of the Riemann hypothesis, though the full proof is not yet fully understood by humans.",
+          "sourceUpdatedAt": "2026-11-26T09:17:07Z"
         },
         "policyKey": "fae75a7c8c5de67ba8af31f88f9db6437b6d3257b9d2241afffcfba51d83d1b6",
-        "publicationEvidence": "2026-11-25T12:00:28+00:00",
+        "publicationEvidence": "2026-11-25T18:00:00+00:00",
         "datePrecision": "time",
-        "sourceHash": "8feea85d3edf46bc0e8daa2b6dd80d603d0a0d9c571920cf671c52b9f4c60e68",
-        "relevance": 5,
-        "novelty": 5,
-        "reason": "This article details a significant and novel development in AI's capabilities within theoretical physics, demonstrating a substantial leap in problem-solving that has direct implications for the scientific community and the future of research. The findings are concrete and represent a new milestone.",
-        "storyKey": "ai-theoretical-physics-advancement",
-        "localConnection": "",
-        "grounded": true,
-        "groundingReason": "The article supports all claims in the summary, including the 90% problem-solving rate, identification of human errors, 30% increase in paper submissions, and the raising of questions about the future of physics training and career paths due to AI's rapid advancement."
-      }
-    },
-    {
-      "id": "science-c70221070175b6b8",
-      "title": "Two AI companies reveal ‘Earth-shattering’ solutions to major maths problem",
-      "summary": "Two AI companies, Anthropic and OpenAI, independently released proofs for the VP versus VNP problem, a significant mathematical challenge related to P versus NP. Anthropic's Claude model reportedly generated its proof and formalization, which has not yet been human-verified. This development is considered a major step in understanding computational problem difficulty.",
-      "finding": "Two AI companies, Anthropic and OpenAI, independently released proofs for the VP versus VNP problem, a significant mathematical challenge related to P versus NP. Anthropic's Claude model reportedly generated its proof and formalization, which has not yet been human-verified. This development is considered a major step in understanding computational problem difficulty.",
-      "significance": "The results show that certain problem classes are inherently difficult to solve and provide progress toward tackling the major unsolved P versus NP computational puzzle.",
-      "caveat": "Anthropic noted that no human mathematician has verified the proof, and experts indicate further time is needed to examine the findings and determine whether they can generalise toward P versus NP.",
-      "url": "https://www.newscientist.com/article/2600542-two-ai-companies-reveal-earth-shattering-solutions-to-major-maths-problem",
-      "primarySourceUrl": "https://www.newscientist.com/article/2600542-two-ai-companies-reveal-earth-shattering-solutions-to-major-maths-problem",
-      "source": {
-        "name": "New Scientist"
-      },
-      "sourceGroup": "New Scientist",
-      "sourceQuality": 1,
-      "publishedAt": "2026-11-24T16:13:45+00:00",
-      "firstSeenAt": "2026-11-25T11:00:07.165954Z",
-      "checkedAt": "2026-11-25T11:00:07.165954Z",
-      "verifiedAt": "2026-11-25T11:00:07.165954Z",
-      "evidenceType": "preprint",
-      "topics": [
-        "technology"
-      ],
-      "entities": [
-        "OpenAI",
-        "Anthropic",
-        "University of Cambridge",
-        "University of Oxford",
-        "Imperial College London"
-      ],
-      "milestoneStatus": "unknown",
-      "paperUrl": "https://github.com/openai/math/blob/main/preprints/VP-and-VNP-are-different-November-23-2026/paper.pdf",
-      "sourceUpdatedAt": "2026-11-24T16:31:27Z",
-      "editorial": {
-        "state": "verified",
-        "reviewedAt": "2026-11-25T06:35:02.077829-05:00",
-        "expiresAt": "2026-11-28T06:35:02.077829-05:00",
-        "inputFacts": {
-          "id": "science-c70221070175b6b8",
-          "title": "Two AI companies reveal ‘Earth-shattering’ solutions to major maths problem",
-          "url": "https://www.newscientist.com/article/2600542-two-ai-companies-reveal-earth-shattering-solutions-to-major-maths-problem",
-          "publishedAt": "2026-11-24T16:13:45Z",
-          "summary": "AI systems developed by Anthropic and OpenAI independently generated formalised proofs demonstrating that VNP is not contained within VP, a complexity problem related to P versus NP.",
-          "finding": "AI systems developed by Anthropic and OpenAI independently generated formalised proofs demonstrating that VNP is not contained within VP, a complexity problem related to P versus NP.",
-          "sourceUpdatedAt": "2026-11-24T16:31:27Z"
-        },
-        "policyKey": "fae75a7c8c5de67ba8af31f88f9db6437b6d3257b9d2241afffcfba51d83d1b6",
-        "publicationEvidence": "2026-11-24T16:13:45+00:00",
-        "datePrecision": "time",
-        "sourceHash": "882eb767e43dd4a1226056c78e30611d1b13ae557649fbdf3fb19d1360480914",
+        "sourceHash": "155b42abedb956f42570ca523c9f2365073dbff4d376b622abfefacfccff5a7e",
         "relevance": 4,
         "novelty": 5,
-        "reason": "The article describes a significant, novel advance in theoretical computer science and mathematics, specifically in understanding computational complexity, which has broad implications for technology and engineering. This aligns with the configured science interests.",
-        "storyKey": "ai-solves-vp-vnp-problem",
+        "reason": "The article describes a significant and novel scientific development in AI and mathematics, specifically the potential solution to a major mathematical problem with AI assistance. This represents a substantive technical advance.",
+        "storyKey": "ai-riemann-hypothesis-proof",
         "localConnection": "",
         "grounded": true,
-        "groundingReason": "The article confirms that both Anthropic and OpenAI independently released proofs for the VP versus VNP problem, a significant mathematical challenge related to P versus NP. It also states that Anthropic's Claude model generated its proof and formalization, and that the proof has not yet been human-verified. The article describes this as \"Earth-shattering progress\" and a major step in understanding computational problem difficulty."
-      }
-    },
-    {
-      "id": "science-61d9ba48b4b585f5",
-      "title": "The mystery of sub-Neptunes – the planets we thought shouldn’t exist",
-      "summary": "Astronomers are using the James Webb Space Telescope to study sub-Neptunes, a common exoplanet type not found in our solar system, to understand their composition and formation. Recent observations suggest some may be \"Hycean\" worlds with liquid water, while others could be \"soot worlds\" or have magma oceans, challenging previous assumptions about planetary development.",
-      "finding": "Astronomers are using the James Webb Space Telescope to study sub-Neptunes, a common exoplanet type not found in our solar system, to understand their composition and formation. Recent observations suggest some may be \"Hycean\" worlds with liquid water, while others could be \"soot worlds\" or have magma oceans, challenging previous assumptions about planetary development.",
-      "significance": "Understanding these prevalent exoplanets could reshape models of planetary formation and expand search criteria for potentially habitable worlds beyond our solar system.",
-      "caveat": "Atmospheric interpretations remain actively debated, as signals such as dimethyl sulphide or missing ammonia may be explained by magma ocean chemistry, mini-gas giant structures, or other molecules.",
-      "url": "https://www.newscientist.com/article/2598445-the-mystery-of-sub-neptunes-the-planets-we-thought-shouldnt-exist",
-      "primarySourceUrl": "https://www.newscientist.com/article/2598445-the-mystery-of-sub-neptunes-the-planets-we-thought-shouldnt-exist",
-      "source": {
-        "name": "New Scientist"
-      },
-      "sourceGroup": "New Scientist",
-      "sourceQuality": 1,
-      "publishedAt": "2026-11-24T16:00:00+00:00",
-      "firstSeenAt": "2026-11-25T11:00:07.165954Z",
-      "checkedAt": "2026-11-25T11:00:07.165954Z",
-      "verifiedAt": "2026-11-25T11:00:07.165954Z",
-      "evidenceType": "peer-reviewed-research",
-      "topics": [
-        "astronomy"
-      ],
-      "entities": [
-        "Kepler Space Telescope",
-        "NASA",
-        "James Webb Space Telescope"
-      ],
-      "milestoneStatus": "unknown",
-      "paperUrl": "https://www.nature.com/articles/s41586-025-09630-7",
-      "editorial": {
-        "state": "verified",
-        "reviewedAt": "2026-11-25T06:35:02.077829-05:00",
-        "expiresAt": "2026-11-28T06:35:02.077829-05:00",
-        "inputFacts": {
-          "id": "science-61d9ba48b4b585f5",
-          "title": "The mystery of sub-Neptunes – the planets we thought shouldn’t exist",
-          "url": "https://www.newscientist.com/article/2598445-the-mystery-of-sub-neptunes-the-planets-we-thought-shouldnt-exist",
-          "publishedAt": "2026-11-24T16:00:00Z",
-          "summary": "Sub-Neptunes, planets sized between Earth and Neptune, make up about half of confirmed exoplanets with a known radius despite not being predicted by traditional solar system planet formation models.",
-          "finding": "Sub-Neptunes, planets sized between Earth and Neptune, make up about half of confirmed exoplanets with a known radius despite not being predicted by traditional solar system planet formation models.",
-          "sourceUpdatedAt": null
-        },
-        "policyKey": "fae75a7c8c5de67ba8af31f88f9db6437b6d3257b9d2241afffcfba51d83d1b6",
-        "publicationEvidence": "2026-11-24T16:00:00+00:00",
-        "datePrecision": "time",
-        "sourceHash": "673a24a6b4adcaa47c3e1ac1f261be1b865ebe1fbd4924f717c39e03272018d8",
-        "relevance": 5,
-        "novelty": 4,
-        "reason": "This article discusses new findings and ongoing research into a common type of exoplanet, sub-Neptunes, which are a significant mystery in astronomy. The use of the James Webb Space Telescope for these discoveries represents a substantive technical advance in observation capabilities.",
-        "storyKey": "sub-neptune-exoplanet-research",
-        "localConnection": "",
-        "grounded": true,
-        "groundingReason": "The article details new findings and ongoing research using the James Webb Space Telescope to understand sub-Neptunes, a common exoplanet type not found in our solar system. It discusses various proposed compositions and formation mechanisms, including \"Hycean\" worlds, \"soot worlds,\" and planets with magma oceans, which challenge previous assumptions about planetary development. This represents a new finding and technical advance in exoplanetary science."
+        "groundingReason": "The article states that an AI-assisted proof of the Riemann hypothesis has been developed, and while mathematicians believe it is valid, it is not yet fully comprehensible to humans. This directly supports all claims in the summary. The development of an AI-assisted proof for a long-standing mathematical problem is a significant new finding."
       }
     }
   ],
   "corrections": [
+    {
+      "id": "science-e205f809a395dc57",
+      "inputFacts": {
+        "id": "science-e205f809a395dc57",
+        "title": "Vagus nerve stimulation slows growth and spread of pancreatic cancer",
+        "url": "https://www.newscientist.com/article/2601187-vagus-nerve-stimulation-slows-growth-and-spread-of-pancreatic-cancer",
+        "publishedAt": "2026-11-27T14:00:00Z",
+        "summary": "An electrical implant stimulating the vagus nerve slowed pancreatic tumour growth and spread in mice, while also increasing susceptibility to anti-PD1 immunotherapy.",
+        "finding": "An electrical implant stimulating the vagus nerve slowed pancreatic tumour growth and spread in mice, while also increasing susceptibility to anti-PD1 immunotherapy.",
+        "sourceUpdatedAt": "2026-11-27T14:01:37Z"
+      },
+      "publishedAt": "2026-11-27T14:00:00+00:00",
+      "publicationEvidence": "2026-11-27T14:00:00+00:00",
+      "datePrecision": "time"
+    },
     {
       "id": "science-94c1eddf1933c77b",
       "inputFacts": {
@@ -256,8 +212,8 @@
         "title": "European spacecraft finds chaotic scene after asteroid deflection experiment",
         "url": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup",
         "publishedAt": "2026-11-25T22:36:45Z",
-        "summary": "Initial observations from the Hera spacecraft show that the DART impact significantly altered the shape of asteroid Dimorphos, left it tumbling wildly in orbit, and revealed hundreds of surrounding boulders.",
-        "finding": "Initial observations from the Hera spacecraft show that the DART impact significantly altered the shape of asteroid Dimorphos, left it tumbling wildly in orbit, and revealed hundreds of surrounding boulders.",
+        "summary": "The Hera spacecraft revealed that NASA's DART impact carved a stadium-sized crater on Dimorphos, reshaped the asteroid, left it tumbling in orbit, and created or exposed hundreds of orbiting boulders.",
+        "finding": "The Hera spacecraft revealed that NASA's DART impact carved a stadium-sized crater on Dimorphos, reshaped the asteroid, left it tumbling in orbit, and created or exposed hundreds of orbiting boulders.",
         "sourceUpdatedAt": "2026-11-26T00:37:05Z"
       },
       "publishedAt": "2026-11-25T22:36:45+00:00",
@@ -316,8 +272,8 @@
         "title": "Australia’s legless geckos evolved like snakes did",
         "url": "https://www.sciencenews.org/article/legless-geckos-evolved-like-snakes",
         "publishedAt": "2026-11-25T15:00:00Z",
-        "summary": "Researchers found that legless pygopod geckos exhibit patterns of dietary specialization and physical body-to-tail ratio diversity more similar to snakes than to other legless lizards.",
-        "finding": "Researchers found that legless pygopod geckos exhibit patterns of dietary specialization and physical body-to-tail ratio diversity more similar to snakes than to other legless lizards.",
+        "summary": "Pygopod geckos evolved dietary specializations and physical diversity patterns in body and tail ratios that closely resemble those of snakes rather than other legless lizards.",
+        "finding": "Pygopod geckos evolved dietary specializations and physical diversity patterns in body and tail ratios that closely resemble those of snakes rather than other legless lizards.",
         "sourceUpdatedAt": "2026-11-25T15:00:00Z"
       },
       "publishedAt": "2026-11-25T10:00:00-05:00",
@@ -331,8 +287,8 @@
         "title": "Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter",
         "url": "https://www.quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125",
         "publishedAt": "2026-11-25T14:00:49Z",
-        "summary": "Physicists are developing diverse experimental approaches to hunt for ultralight dark matter candidates, deploying setups such as nuclear atomic clocks, atom interferometers, and levitating dust-sized magnets.",
-        "finding": "Physicists are developing diverse experimental approaches to hunt for ultralight dark matter candidates, deploying setups such as nuclear atomic clocks, atom interferometers, and levitating dust-sized magnets.",
+        "summary": "Physicists are developing novel experimental setups—such as upgraded haloscopes, nuclear atomic clocks, atom interferometers, and levitated magnets—to search for ultralight dark matter candidates like axions.",
+        "finding": "Physicists are developing novel experimental setups—such as upgraded haloscopes, nuclear atomic clocks, atom interferometers, and levitated magnets—to search for ultralight dark matter candidates like axions.",
         "sourceUpdatedAt": "2026-11-25T14:24:09Z"
       },
       "publishedAt": "2026-11-25T14:00:49+00:00",
@@ -340,108 +296,18 @@
       "datePrecision": "time"
     },
     {
-      "id": "science-319f463cce75ff29",
+      "id": "science-606ac8fb55254a3b",
       "inputFacts": {
-        "id": "science-319f463cce75ff29",
-        "title": "AI may soon change what it means to be a theoretical physicist",
-        "url": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next",
-        "publishedAt": "2026-11-25T12:00:28Z",
-        "summary": "In a theoretical physics benchmark composed of unpublished research problems taking human experts roughly a day each, the AI model GPT-6 Astra correctly answered 49 of 50 problems, even identifying errors in human-provided answers.",
-        "finding": "In a theoretical physics benchmark composed of unpublished research problems taking human experts roughly a day each, the AI model GPT-6 Astra correctly answered 49 of 50 problems, even identifying errors in human-provided answers.",
-        "sourceUpdatedAt": "2026-11-25T14:59:09Z"
+        "id": "science-606ac8fb55254a3b",
+        "title": "NASA’s NG-25 Mission to Launch Pioneering Space Crops Research",
+        "url": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research",
+        "publishedAt": "2026-11-27T14:22:00Z",
+        "summary": "NASA is launching experiments aboard Northrop Grumman's NG-25 mission, including the Ohalo III crop chamber prototype and a fluid-handling system for brain tissue models.",
+        "finding": "NASA is launching experiments aboard Northrop Grumman's NG-25 mission, including the Ohalo III crop chamber prototype and a fluid-handling system for brain tissue models.",
+        "sourceUpdatedAt": "2026-11-28T03:05:44Z"
       },
-      "publishedAt": "2026-11-25T12:00:28+00:00",
-      "publicationEvidence": "2026-11-25T12:00:28+00:00",
-      "datePrecision": "time"
-    },
-    {
-      "id": "science-fe1f49c9c56b287d",
-      "inputFacts": {
-        "id": "science-fe1f49c9c56b287d",
-        "title": "An atom-sized black hole could force an entire star to explode",
-        "url": "https://www.newscientist.com/article/2600427-an-atom-sized-black-hole-could-force-an-entire-star-to-explode",
-        "publishedAt": "2026-11-25T10:00:00Z",
-        "summary": "Simulations indicate that an atom-sized primordial black hole captured by a rapidly spinning star could blast the star apart via powerful plasma jets.",
-        "finding": "Simulations indicate that an atom-sized primordial black hole captured by a rapidly spinning star could blast the star apart via powerful plasma jets.",
-        "sourceUpdatedAt": null
-      },
-      "publishedAt": "2026-11-25T10:00:00+00:00",
-      "publicationEvidence": "2026-11-25T10:00:00+00:00",
-      "datePrecision": "time"
-    },
-    {
-      "id": "science-a267abcaf4cd4686",
-      "inputFacts": {
-        "id": "science-a267abcaf4cd4686",
-        "title": "AI is forcing researchers to confront the possibility of artificial minds",
-        "url": "https://www.newscientist.com/article/2600589-ai-is-forcing-researchers-to-confront-the-possibility-of-artificial-minds",
-        "publishedAt": "2026-11-25T08:00:00Z",
-        "summary": "Advancements in large language models are leading cognitive scientists and philosophers to reconsider whether disembodied minds or thinking entities can exist without physical embodiment.",
-        "finding": "Advancements in large language models are leading cognitive scientists and philosophers to reconsider whether disembodied minds or thinking entities can exist without physical embodiment.",
-        "sourceUpdatedAt": null
-      },
-      "publishedAt": "2026-11-25T08:00:00+00:00",
-      "publicationEvidence": "2026-11-25T08:00:00+00:00",
-      "datePrecision": "time"
-    },
-    {
-      "id": "science-239d5156f08bd8a9",
-      "inputFacts": {
-        "id": "science-239d5156f08bd8a9",
-        "title": "Half of NASA's aging Mars fleet knocked offline by technical issues",
-        "url": "https://arstechnica.com/space/2026/11/half-of-nasas-aging-mars-fleet-knocked-offline-by-technical-issues",
-        "publishedAt": "2026-11-24T22:50:11Z",
-        "summary": "NASA has temporarily suspended science operations for both the Perseverance rover and the Odyssey orbiter due to separate technical issues.",
-        "finding": "NASA has temporarily suspended science operations for both the Perseverance rover and the Odyssey orbiter due to separate technical issues.",
-        "sourceUpdatedAt": "2026-11-25T13:45:51Z"
-      },
-      "publishedAt": "2026-11-24T22:50:11+00:00",
-      "publicationEvidence": "2026-11-24T22:50:11+00:00",
-      "datePrecision": "time"
-    },
-    {
-      "id": "science-81375e384c76e0d8",
-      "inputFacts": {
-        "id": "science-81375e384c76e0d8",
-        "title": "Teams Lock in Mission Architecture for NASA’s SR-1 Freedom",
-        "url": "https://www.nasa.gov/general/nasa-locks-in-sr1-freedom-mission-architecture",
-        "publishedAt": "2026-11-24T21:04:32Z",
-        "summary": "NASA finalized key mission architecture choices for the Space Reactor-1 Freedom spacecraft, adopting a shorter boom and improved shielding ahead of a targeted 2028 launch.",
-        "finding": "NASA finalized key mission architecture choices for the Space Reactor-1 Freedom spacecraft, adopting a shorter boom and improved shielding ahead of a targeted 2028 launch.",
-        "sourceUpdatedAt": "2026-11-24T21:04:33Z"
-      },
-      "publishedAt": "2026-11-24T16:04:32-05:00",
-      "publicationEvidence": "2026-11-24T16:04:32-05:00",
-      "datePrecision": "time"
-    },
-    {
-      "id": "science-c70221070175b6b8",
-      "inputFacts": {
-        "id": "science-c70221070175b6b8",
-        "title": "Two AI companies reveal ‘Earth-shattering’ solutions to major maths problem",
-        "url": "https://www.newscientist.com/article/2600542-two-ai-companies-reveal-earth-shattering-solutions-to-major-maths-problem",
-        "publishedAt": "2026-11-24T16:13:45Z",
-        "summary": "AI systems developed by Anthropic and OpenAI independently generated formalised proofs demonstrating that VNP is not contained within VP, a complexity problem related to P versus NP.",
-        "finding": "AI systems developed by Anthropic and OpenAI independently generated formalised proofs demonstrating that VNP is not contained within VP, a complexity problem related to P versus NP.",
-        "sourceUpdatedAt": "2026-11-24T16:31:27Z"
-      },
-      "publishedAt": "2026-11-24T16:13:45+00:00",
-      "publicationEvidence": "2026-11-24T16:13:45+00:00",
-      "datePrecision": "time"
-    },
-    {
-      "id": "science-61d9ba48b4b585f5",
-      "inputFacts": {
-        "id": "science-61d9ba48b4b585f5",
-        "title": "The mystery of sub-Neptunes – the planets we thought shouldn’t exist",
-        "url": "https://www.newscientist.com/article/2598445-the-mystery-of-sub-neptunes-the-planets-we-thought-shouldnt-exist",
-        "publishedAt": "2026-11-24T16:00:00Z",
-        "summary": "Sub-Neptunes, planets sized between Earth and Neptune, make up about half of confirmed exoplanets with a known radius despite not being predicted by traditional solar system planet formation models.",
-        "finding": "Sub-Neptunes, planets sized between Earth and Neptune, make up about half of confirmed exoplanets with a known radius despite not being predicted by traditional solar system planet formation models.",
-        "sourceUpdatedAt": null
-      },
-      "publishedAt": "2026-11-24T16:00:00+00:00",
-      "publicationEvidence": "2026-11-24T16:00:00+00:00",
+      "publishedAt": "2026-11-27T09:22:00-05:00",
+      "publicationEvidence": "2026-11-27T09:22:00-05:00",
       "datePrecision": "time"
     },
     {
@@ -451,8 +317,8 @@
         "title": "Draining peatlands is responsible for a few percent of our global warming",
         "url": "https://arstechnica.com/science/2026/11/draining-peatlands-is-responsible-for-a-few-percent-of-our-global-warming",
         "publishedAt": "2026-11-26T12:15:42Z",
-        "summary": "Researchers found that historical peatland drainage accounts for about 2.7 percent of the human-caused change in Earth's energy budget in 2020.",
-        "finding": "Researchers found that historical peatland drainage accounts for about 2.7 percent of the human-caused change in Earth's energy budget in 2020.",
+        "summary": "Historical drainage of peatlands since 1800 contributed approximately 2.7 percent of the total human-caused alteration to Earth's energy budget by 2020.",
+        "finding": "Historical drainage of peatlands since 1800 contributed approximately 2.7 percent of the total human-caused alteration to Earth's energy budget by 2020.",
         "sourceUpdatedAt": "2026-11-24T19:46:20Z"
       },
       "publishedAt": "2026-11-26T12:15:42+00:00",
@@ -481,8 +347,8 @@
         "title": "A cosmically close supernova may spill the stellar explosion’s secrets",
         "url": "https://www.sciencenews.org/article/close-supernova-secrets-white-dwarf",
         "publishedAt": "2026-11-25T17:00:00Z",
-        "summary": "Astronomers detected SN 2026ahvu, an unusually close type Ia supernova located 50 million light-years or less from Earth, with preliminary analysis suggesting its progenitor white dwarf was under 100 million years old.",
-        "finding": "Astronomers detected SN 2026ahvu, an unusually close type Ia supernova located 50 million light-years or less from Earth, with preliminary analysis suggesting its progenitor white dwarf was under 100 million years old.",
+        "summary": "Astronomers detected SN 2026ahvu, an exceptionally close type Ia supernova situated approximately 50 million light-years or less from Earth, with early data suggesting its progenitor white dwarf was under 100 million years old.",
+        "finding": "Astronomers detected SN 2026ahvu, an exceptionally close type Ia supernova situated approximately 50 million light-years or less from Earth, with early data suggesting its progenitor white dwarf was under 100 million years old.",
         "sourceUpdatedAt": "2026-11-25T17:00:00Z"
       },
       "publishedAt": "2026-11-25T12:00:00-05:00",
@@ -492,27 +358,27 @@
   ],
   "days": [
     {
-      "date": "2026-11-26",
-      "selectedIds": [
-        "science-61d9ba48b4b585f5",
-        "science-c70221070175b6b8",
-        "science-319f463cce75ff29"
-      ]
-    },
-    {
       "date": "2026-11-27",
       "selectedIds": [
-        "science-319f463cce75ff29",
         "science-610a8dba03b4f860",
-        "science-61d9ba48b4b585f5"
+        "science-94c1eddf1933c77b",
+        "science-2fad27c0c8b8cff8"
       ]
     },
     {
       "date": "2026-11-28",
       "selectedIds": [
-        "science-319f463cce75ff29",
         "science-610a8dba03b4f860",
-        "science-61d9ba48b4b585f5"
+        "science-94c1eddf1933c77b",
+        "science-2fad27c0c8b8cff8"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "selectedIds": [
+        "science-610a8dba03b4f860",
+        "science-94c1eddf1933c77b",
+        "science-2fad27c0c8b8cff8"
       ]
     }
   ]
