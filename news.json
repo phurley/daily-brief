@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.1.0",
-  "generatedAt": "2026-11-28T04:00:39-05:00",
-  "editionDate": "2026-11-28",
+  "generatedAt": "2026-11-29T04:26:25-05:00",
+  "editionDate": "2026-11-29",
   "stories": [
     {
       "id": "1-044m-for-first-responder-mental-health-news-2031-09-30",
@@ -5015,10 +5015,10 @@
     {
       "id": "2026-midterm-elections-u-m-experts-avail-news-2026-10-29",
       "title": "2026 midterm elections: U-M experts available to comment",
-      "summary": "The University of Michigan has released a list of faculty experts available to provide research-based analysis on the 2026 midterm elections. These experts cover topics ranging from political communication and public opinion to electoral rules and the Michigan Senate race.",
+      "summary": "The University of Michigan has released a list of faculty experts available to provide research-based insights and analysis regarding the 2026 midterm elections. These experts cover topics ranging from political communication and public opinion to electoral rules and legislative processes.",
       "url": "https://news.umich.edu/2026-midterm-elections-u-m-experts-available-to-comment/",
       "publishedAt": "2026-10-29T00:00:00-04:00",
-      "addedAt": "2026-11-28T03:58:23-05:00",
+      "addedAt": "2026-11-29T04:09:51-05:00",
       "urgentLocal": false,
       "evidenceQuality": "primary",
       "entities": [
@@ -5028,19 +5028,18 @@
         "Rusty Hills",
         "Michael Traugott",
         "Jenna Bednar",
-        "Mara Cecilia Ostfeld",
+        "Mara Ostfeld",
         "Josh Pasek"
       ],
       "locations": [
-        "Ann Arbor, MI",
-        "Michigan"
+        "Ann Arbor, MI"
       ],
       "localityIndex": 2,
       "topics": [
         "elections",
         "politics",
-        "public policy",
-        "academia"
+        "higher education",
+        "public policy"
       ],
       "source": {
         "name": "Jared Wadley",
@@ -5049,27 +5048,27 @@
       "scoring": {
         "signals": {
           "funny": 0.02,
-          "distinctive": 0.09,
-          "eclectic": 0.1,
-          "technical_science": 0.07,
+          "distinctive": 0.1,
+          "eclectic": 0.09,
+          "technical_science": 0.05,
           "artsy": 0.03,
-          "progressive": 0.17,
+          "progressive": 0.14,
           "outdoors": 0.02,
           "theatre": 0.02,
           "live_music": 0.01,
           "live_comedy": 0.01,
           "farmer_market": 0.01,
           "sporting": 0.01,
-          "recurring": 0.21,
-          "craft_fair_shopping": 0.01,
+          "recurring": 0.15,
+          "craft_fair_shopping": 0.02,
           "religious": 0.02,
-          "large_venue": 0.04,
+          "large_venue": 0.05,
           "substance_recovery": 0.01,
-          "popular_music_cover_band": 0.02,
-          "market_or_shop": 0.01,
+          "popular_music_cover_band": 0.01,
+          "market_or_shop": 0.02,
           "punk_metal_or_rock": 0.01,
           "dance": 0.01,
-          "sales_related": 0.1,
+          "sales_related": 0.05,
           "children_activity": 0.02,
           "running": 0.01,
           "exercise": 0.01,
@@ -6670,6 +6669,68 @@
       "photo": {
         "url": "https://www.mlive.com/resizer/v2/S4H5VBOGN5FDXKYEUQLJDEXXE4.jpg?auth=8ce2e826cc3b27b03719a58a2db8209f81b42e5f02fd317aa49e65bd06d4d677&width=1280&smart=true&quality=90",
         "alt": "Lake St. Clair boat crash victims remembered"
+      }
+    },
+    {
+      "id": "3-lansing-men-arrested-after-police-find-news-2026-11-01",
+      "title": "3 Lansing men arrested after police find gun conversion device during traffic stop",
+      "summary": "Three men from Lansing were arrested following a traffic stop in the Lansing area. Police discovered a gun conversion device during the encounter.",
+      "url": "https://www.mlive.com/news/2026/11/3-lansing-men-arrested-after-police-find-gun-conversion-device-during-traffic-stop.html",
+      "publishedAt": "2026-11-01T00:00:00Z",
+      "addedAt": "2026-11-29T04:09:51-05:00",
+      "urgentLocal": false,
+      "evidenceQuality": "reported",
+      "entities": [
+        "Lansing Police"
+      ],
+      "locations": [
+        "Lansing, MI"
+      ],
+      "localityIndex": 4,
+      "topics": [
+        "crime",
+        "police",
+        "arrests",
+        "traffic stop",
+        "firearms"
+      ],
+      "source": {
+        "name": "Skyla Jewell-Hammie",
+        "publication": "MLive / The Ann Arbor News"
+      },
+      "scoring": {
+        "signals": {
+          "funny": 0.02,
+          "distinctive": 0.23,
+          "eclectic": 0.06,
+          "technical_science": 0.34,
+          "artsy": 0.02,
+          "progressive": 0.04,
+          "outdoors": 0.02,
+          "theatre": 0.01,
+          "live_music": 0.01,
+          "live_comedy": 0.01,
+          "farmer_market": 0.01,
+          "sporting": 0.01,
+          "recurring": 0.06,
+          "craft_fair_shopping": 0.01,
+          "religious": 0.01,
+          "large_venue": 0.02,
+          "substance_recovery": 0.01,
+          "popular_music_cover_band": 0.01,
+          "market_or_shop": 0.01,
+          "punk_metal_or_rock": 0.01,
+          "dance": 0.01,
+          "sales_related": 0.02,
+          "children_activity": 0.01,
+          "running": 0.01,
+          "exercise": 0.01,
+          "employment_related": 0.01
+        }
+      },
+      "photo": {
+        "url": "https://www.mlive.com/resizer/v2/IJG5Q5E5ZFERJAF5PPKYBVLCFE.jpg?auth=b9c58a328fb2c57d3685abf6e005b5a5beffcc4355e99402ac7a3e47f5f7c86f&smart=true&height=1200",
+        "alt": "Police vehicle"
       }
     },
     {
@@ -11130,6 +11191,86 @@
       }
     },
     {
+      "id": "911-emergency-michigan-counties-turning-news-2026-11-03",
+      "title": "911 emergency? Michigan counties turning to voters to keep services running",
+      "summary": "Michigan counties are increasingly asking voters to approve or renew local phone surcharges to fund 911 emergency services amid rising technology and operational costs. While many recent ballot measures have passed, some counties face challenges in securing funding, leading to discussions about the adequacy of current state-mandated surcharge caps.",
+      "url": "https://bridgemi.com/michigan-politics/911-emergency-michigan-counties-turning-to-voters-to-keep-services-running/",
+      "publishedAt": "2026-11-03T00:00:00-05:00",
+      "addedAt": "2026-11-29T04:09:51-05:00",
+      "urgentLocal": false,
+      "evidenceQuality": "reported",
+      "entities": [
+        "Michigan Public Service Commission",
+        "Michigan’s State 911 Committee",
+        "Corey LeCureux",
+        "Grand Traverse County 911 / Central Dispatch",
+        "Jason Hamman",
+        "Jackson County Central Dispatch",
+        "Kim Elkie",
+        "Alpena County Central Dispatch",
+        "Alyshia Dyer"
+      ],
+      "locations": [
+        "Michigan",
+        "Jackson County",
+        "Grand Traverse County",
+        "Alcona County",
+        "Presque Isle County",
+        "Alpena County",
+        "Hillsdale County",
+        "Shiawassee County",
+        "Oscoda County",
+        "Washtenaw County",
+        "Ypsilanti"
+      ],
+      "localityIndex": 2,
+      "topics": [
+        "911 services",
+        "local government",
+        "elections",
+        "public safety",
+        "taxes"
+      ],
+      "source": {
+        "name": "Lauren Gibbons",
+        "publication": "Bridge Michigan"
+      },
+      "scoring": {
+        "signals": {
+          "funny": 0.02,
+          "distinctive": 0.15,
+          "eclectic": 0.11,
+          "technical_science": 0.25,
+          "artsy": 0.02,
+          "progressive": 0.17,
+          "outdoors": 0.02,
+          "theatre": 0.01,
+          "live_music": 0.01,
+          "live_comedy": 0.01,
+          "farmer_market": 0.01,
+          "sporting": 0.01,
+          "recurring": 0.3,
+          "craft_fair_shopping": 0.01,
+          "religious": 0.02,
+          "large_venue": 0.03,
+          "substance_recovery": 0.01,
+          "popular_music_cover_band": 0.02,
+          "market_or_shop": 0.02,
+          "punk_metal_or_rock": 0.01,
+          "dance": 0.01,
+          "sales_related": 0.03,
+          "children_activity": 0.01,
+          "running": 0.01,
+          "exercise": 0.01,
+          "employment_related": 0.02
+        }
+      },
+      "photo": {
+        "url": "https://i0.wp.com/bridgemi.com/wp-content/uploads/2026/11/police-light-shutterstock.webp?fit=1024%2C683&ssl=1",
+        "alt": "police light"
+      }
+    },
+    {
       "id": "a-1947-michigan-sweet-shop-is-being-fore-news-2026-09-23",
       "title": "A 1947 Michigan sweet shop is being foreclosed over unpaid debt, owner claims retaliation",
       "summary": "A Southwest Michigan sweet shop building will go to a sheriff’s sale auction on Sept. 24 as the city moves to foreclose over an unpaid debt. Owner Tom Hitchcock disputes the debt, alleging the city reversed loan terms and claims the action is retaliation for a civil rights lawsuit against the city.",
@@ -11608,14 +11749,15 @@
     {
       "id": "a-court-for-everyone-news-2026-11-12",
       "title": "A Court for Everyone",
-      "summary": "The article discusses the rise of organized basketball games among students at Community High School, noting the impact on the school's social environment.",
+      "summary": "The rise of organized basketball games among students at Community High School is highlighted. The article discusses the importance of these games in the school's social environment.",
       "url": "https://chscommunicator.com/114078/features/2026/11/the-importance-of-basketball-at-community/",
       "publishedAt": "2026-11-12T00:00:00-05:00",
-      "addedAt": "2026-11-28T03:58:23-05:00",
+      "addedAt": "2026-11-29T04:09:51-05:00",
       "urgentLocal": false,
       "evidenceQuality": "reported",
       "entities": [
-        "Jacob Williams"
+        "Jacob Williams",
+        "Community High School"
       ],
       "locations": [
         "Ann Arbor",
@@ -11624,41 +11766,41 @@
       "localityIndex": 2,
       "topics": [
         "sports",
-        "students",
-        "community"
+        "student life",
+        "basketball"
       ],
       "source": {
-        "name": "Edin Colson, Edie Kupetz",
+        "name": "Edin Colson and Edie Kupetz",
         "publication": "The Communicator"
       },
       "scoring": {
         "signals": {
-          "funny": 0.16,
-          "distinctive": 0.16,
-          "eclectic": 0.1,
-          "technical_science": 0.04,
-          "artsy": 0.06,
-          "progressive": 0.35,
-          "outdoors": 0.07,
+          "funny": 0.27,
+          "distinctive": 0.3,
+          "eclectic": 0.31,
+          "technical_science": 0.72,
+          "artsy": 0.47,
+          "progressive": 0.25,
+          "outdoors": 0.09,
           "theatre": 0.02,
           "live_music": 0.02,
           "live_comedy": 0.02,
-          "farmer_market": 0.03,
-          "sporting": 0.54,
-          "recurring": 0.68,
-          "craft_fair_shopping": 0.02,
-          "religious": 0.02,
-          "large_venue": 0.06,
+          "farmer_market": 0.02,
+          "sporting": 0.06,
+          "recurring": 0.34,
+          "craft_fair_shopping": 0.03,
+          "religious": 0.03,
+          "large_venue": 0.05,
           "substance_recovery": 0.01,
           "popular_music_cover_band": 0.02,
           "market_or_shop": 0.02,
           "punk_metal_or_rock": 0.02,
-          "dance": 0.02,
+          "dance": 0.03,
           "sales_related": 0.04,
-          "children_activity": 0.07,
+          "children_activity": 0.04,
           "running": 0.02,
-          "exercise": 0.07,
-          "employment_related": 0.02
+          "exercise": 0.04,
+          "employment_related": 0.03
         }
       },
       "photo": {
@@ -25255,6 +25397,75 @@
       }
     },
     {
+      "id": "an-oakland-county-veteran-was-scammed-ou-news-2026-11-28",
+      "title": "An Oakland County veteran was scammed out of $15k for a new roof. His community is fixing it for free",
+      "summary": "After a Local 4 report highlighted that a Holly veteran was scammed out of $15,000 by a roofing contractor, local business owners and contractors stepped up to help. Seth Sands of Big Poppa’s Pizzeria organized support, leading 180 Contractors and Dump Now to volunteer their services to replace the veteran's roof for free.",
+      "url": "https://www.clickondetroit.com/news/local/2026/11/29/an-oakland-county-veteran-was-scammed-out-of-15k-for-a-new-roof-his-community-is-fixing-it-for-free/",
+      "publishedAt": "2026-11-28T21:50:00-05:00",
+      "addedAt": "2026-11-29T04:09:51-05:00",
+      "urgentLocal": false,
+      "evidenceQuality": "reported",
+      "entities": [
+        "David Myers",
+        "Seth Sands",
+        "Big Poppa’s Pizzeria",
+        "180 Contractors",
+        "Rick Keetch",
+        "Dump Now",
+        "Local 4"
+      ],
+      "locations": [
+        "Holly, MI",
+        "Oakland County"
+      ],
+      "localityIndex": 3,
+      "topics": [
+        "community",
+        "veterans",
+        "scam",
+        "charity",
+        "home repair"
+      ],
+      "source": {
+        "name": "Kyla Russell",
+        "publication": "All About Ann Arbor (WDIV ClickOnDetroit)"
+      },
+      "scoring": {
+        "signals": {
+          "funny": 0.04,
+          "distinctive": 0.6,
+          "eclectic": 0.21,
+          "technical_science": 0.28,
+          "artsy": 0.03,
+          "progressive": 0.5,
+          "outdoors": 0.03,
+          "theatre": 0.01,
+          "live_music": 0.01,
+          "live_comedy": 0.01,
+          "farmer_market": 0.02,
+          "sporting": 0.01,
+          "recurring": 0.04,
+          "craft_fair_shopping": 0.02,
+          "religious": 0.02,
+          "large_venue": 0.03,
+          "substance_recovery": 0.01,
+          "popular_music_cover_band": 0.01,
+          "market_or_shop": 0.02,
+          "punk_metal_or_rock": 0.01,
+          "dance": 0.01,
+          "sales_related": 0.03,
+          "children_activity": 0.02,
+          "running": 0.01,
+          "exercise": 0.01,
+          "employment_related": 0.02
+        }
+      },
+      "photo": {
+        "url": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/video/wdiv/ea5d558c-8816-42c4-8a70-22201d85becc/image.jpg?api_key=clickondetroit_06f87fefb2123598",
+        "alt": "A veteran standing in front of his home."
+      }
+    },
+    {
       "id": "ancillary-staff-in-ell-programs-to-recei-news-2028-06-10",
       "title": "Ancillary Staff in ELL Programs to Receive $5,000 Retention Bonus",
       "summary": "Current ancillary staff with a valid ESL/Bilingual endorsement serving in schools with 50% or higher ELL populations will receive a $5,000 retention bonus, paid in two equal installments in December and June, if they complete both semesters of the school year.",
@@ -26362,6 +26573,136 @@
       "photo": {
         "url": "https://npr.brightspotcdn.com/dims4/default/7224791/2147483647/strip/true/crop/3264x1836+0+0/resize/1200x675!/quality/90/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F03%2Fe5%2F53e1806d4b7f844fafc812acbf24%2Fimg-20260518-190713383-hdr.jpg",
         "alt": "AFSCME members attend the May 18, 2026 Ann Arbor City Council meeting."
+      }
+    },
+    {
+      "id": "ann-arbor-area-community-foundation-cont-news-2026-06-08",
+      "title": "Ann Arbor Area Community Foundation continues its philanthropy in uncertain times",
+      "summary": "Ann Arbor Area Community Foundation President and CEO Shannon Polk discusses the organization's approach to grant-making and local impact investing. The foundation plans to award over $10 million in grants and scholarships in fiscal year 2026 to support residents across all life stages.",
+      "url": "https://www.wemu.org/show/washtenaw-united/2026-06-08/washtenaw-united-ann-arbor-area-community-foundation-continues-its-philanthropy-in-uncertain-times",
+      "publishedAt": "2026-06-08T00:00:00Z",
+      "addedAt": "2026-11-29T04:09:51-05:00",
+      "urgentLocal": false,
+      "evidenceQuality": "reported",
+      "entities": [
+        "David Fair",
+        "Shannon Polk",
+        "Ann Arbor Area Community Foundation",
+        "Apple Playschool",
+        "WEMU"
+      ],
+      "locations": [
+        "Ypsilanti, MI",
+        "Ann Arbor, MI",
+        "Washtenaw County, MI"
+      ],
+      "localityIndex": 2,
+      "topics": [
+        "philanthropy",
+        "community development",
+        "education",
+        "nonprofits",
+        "scholarships"
+      ],
+      "source": {
+        "name": "WEMU 89.1 FM"
+      },
+      "scoring": {
+        "signals": {
+          "funny": 0.04,
+          "distinctive": 0.16,
+          "eclectic": 0.15,
+          "technical_science": 0.04,
+          "artsy": 0.06,
+          "progressive": 0.56,
+          "outdoors": 0.02,
+          "theatre": 0.02,
+          "live_music": 0.02,
+          "live_comedy": 0.02,
+          "farmer_market": 0.02,
+          "sporting": 0.01,
+          "recurring": 0.69,
+          "craft_fair_shopping": 0.04,
+          "religious": 0.03,
+          "large_venue": 0.03,
+          "substance_recovery": 0.01,
+          "popular_music_cover_band": 0.02,
+          "market_or_shop": 0.03,
+          "punk_metal_or_rock": 0.01,
+          "dance": 0.01,
+          "sales_related": 0.12,
+          "children_activity": 0.04,
+          "running": 0.02,
+          "exercise": 0.01,
+          "employment_related": 0.03
+        }
+      },
+      "photo": {
+        "url": "https://npr.brightspotcdn.com/dims4/default/c9d6155/2147483647/strip/true/crop/964x506+0+292/resize/1200x630!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F16%2Fe2%2F1a143ed84eda87da7a8b44d00660%2Fshannon-polk.jpg",
+        "alt": "Shannon Polk"
+      }
+    },
+    {
+      "id": "ann-arbor-area-community-foundation-expa-news-2026-11-28",
+      "title": "Ann Arbor Area Community Foundation expands rural reach, impact investing with new initiative",
+      "summary": "The Ann Arbor Area Community Foundation is launching a new initiative called SEEDS to prioritize rural development and impact investing. WEMU's Patrick Dunn reports on the foundation's efforts to expand its reach.",
+      "url": "https://www.wemu.org/wemu-news/2026-11-28/ann-arbor-area-community-foundation-expands-rural-reach-impact-investing-with-new-initiative",
+      "publishedAt": "2026-11-28T00:00:00-05:00",
+      "addedAt": "2026-11-29T04:09:51-05:00",
+      "urgentLocal": false,
+      "evidenceQuality": "reported",
+      "entities": [
+        "Ann Arbor Area Community Foundation",
+        "SEEDS"
+      ],
+      "locations": [
+        "Manchester",
+        "Ann Arbor"
+      ],
+      "localityIndex": 2,
+      "topics": [
+        "community",
+        "philanthropy",
+        "investing",
+        "rural"
+      ],
+      "source": {
+        "name": "Patrick Dunn",
+        "publication": "WEMU News"
+      },
+      "scoring": {
+        "signals": {
+          "funny": 0.02,
+          "distinctive": 0.25,
+          "eclectic": 0.14,
+          "technical_science": 0.06,
+          "artsy": 0.04,
+          "progressive": 0.77,
+          "outdoors": 0.03,
+          "theatre": 0.01,
+          "live_music": 0.02,
+          "live_comedy": 0.01,
+          "farmer_market": 0.02,
+          "sporting": 0.01,
+          "recurring": 0.07,
+          "craft_fair_shopping": 0.02,
+          "religious": 0.02,
+          "large_venue": 0.04,
+          "substance_recovery": 0.02,
+          "popular_music_cover_band": 0.02,
+          "market_or_shop": 0.02,
+          "punk_metal_or_rock": 0.01,
+          "dance": 0.02,
+          "sales_related": 0.1,
+          "children_activity": 0.02,
+          "running": 0.02,
+          "exercise": 0.01,
+          "employment_related": 0.02
+        }
+      },
+      "photo": {
+        "url": "https://npr.brightspotcdn.com/dims4/default/1c7d641/2147483647/strip/true/crop/800x451+0+74/resize/610x344!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8f%2Ff0%2F2f6c51c0417bb41d5ff4672b7ea2%2Fkaboom-f2e94996-05e7-4881-bd69-5ed924e942b3.jpg",
+        "alt": "The Ann Arbor Area Community Foundation was one of several funders on a new playspace in Manchester."
       }
     },
     {
@@ -39797,6 +40138,65 @@
       }
     },
     {
+      "id": "beach-boys-co-founder-mike-love-dies-age-news-2026-11-29",
+      "title": "Beach Boys co-founder Mike Love dies aged 85",
+      "summary": "Mike Love, a co-founder of the iconic American pop band The Beach Boys, has passed away at the age of 85.",
+      "url": "https://www.wemu.org/npr-national-news/2026-11-29/beach-boys-co-founder-mike-love-dies-aged-85",
+      "publishedAt": "2026-11-29T00:00:00-05:00",
+      "addedAt": "2026-11-29T04:09:51-05:00",
+      "urgentLocal": false,
+      "evidenceQuality": "reported",
+      "entities": [
+        "Mike Love",
+        "The Beach Boys"
+      ],
+      "locations": [],
+      "localityIndex": 2,
+      "topics": [
+        "obituary",
+        "music",
+        "entertainment"
+      ],
+      "source": {
+        "name": "WEMU 89.1 FM",
+        "publication": "NPR News"
+      },
+      "scoring": {
+        "signals": {
+          "funny": 0.03,
+          "distinctive": 0.41,
+          "eclectic": 0.08,
+          "technical_science": 0.03,
+          "artsy": 0.57,
+          "progressive": 0.05,
+          "outdoors": 0.02,
+          "theatre": 0.02,
+          "live_music": 0.04,
+          "live_comedy": 0.01,
+          "farmer_market": 0.01,
+          "sporting": 0.01,
+          "recurring": 0.03,
+          "craft_fair_shopping": 0.01,
+          "religious": 0.03,
+          "large_venue": 0.04,
+          "substance_recovery": 0.01,
+          "popular_music_cover_band": 0.03,
+          "market_or_shop": 0.01,
+          "punk_metal_or_rock": 0.03,
+          "dance": 0.01,
+          "sales_related": 0.02,
+          "children_activity": 0.02,
+          "running": 0.01,
+          "exercise": 0.01,
+          "employment_related": 0.01
+        }
+      },
+      "photo": {
+        "url": "https://npr.brightspotcdn.com/dims4/default/a12b2c5/2147483647/strip/true/crop/3000x1671+0+8/resize/280x156!/quality/90/?url=https%3A%2F%2Fnpr.brightspotcdn.com%2Fdims3%2Fdefault%2Fstrip%2Ffalse%2Fcrop%2F3000x1688%200%20308%2Fresize%2F3000x1688%21%2Fquality%2F85%2Fformat%2Fwebp%2F%3Furl%3Dhttps%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F85%2Fa7%2F284fc05245b7852b413f2df59328%2Fap6610300193.jpg",
+        "alt": "The U.S. Californian Pop band \"The Beach Boys\" are pictured performing on stage in Essen, West Germany, October 30, 1966. From left to right are Bruce Johnston on bass, Al Jardine, guitar, Carl Wilson, guitar and Mike Love, vocals."
+      }
+    },
+    {
       "id": "beautiful-lake-superior-island-saw-visit-news-2026-10-09",
       "title": "Beautiful Lake Superior island saw visitation explode tenfold — now officials want help protecting it",
       "summary": "Hiawatha National Forest is seeking public input to refine management plans for Grand Island National Recreation Area as visitation has increased from 2,000 annually in the 1990s to over 20,000 in recent seasons. A public meeting is scheduled for Oct. 21 to address resource pressures and safety concerns related to black bears associating people with food sources.",
@@ -49831,7 +50231,7 @@
       "summary": "Eastern Michigan University's IT office has scheduled an emergency system downtime for the evening of November 23, 2026. The outage is necessary to implement an urgent security patch.",
       "url": "https://www.easternecho.com/article/2026/11/canvas-downtime-announced-by-emu-for-urgent-security-patch",
       "publishedAt": "2026-11-23T00:00:00-05:00",
-      "addedAt": "2026-11-28T03:58:23-05:00",
+      "addedAt": "2026-11-29T04:09:50-05:00",
       "urgentLocal": true,
       "evidenceQuality": "reported",
       "entities": [
@@ -60875,6 +61275,78 @@
       }
     },
     {
+      "id": "communities-to-weigh-in-on-proposed-sola-news-2026-11-26",
+      "title": "Communities to weigh in on proposed solar farm in northern Michigan",
+      "summary": "Residents in Wexford and Grand Traverse counties are preparing to voice their opinions on the proposed 1,600-acre Shipyard Solar project. The developer, Ranger Power, is holding public meetings as part of the state permitting process following local opposition and a 2023 law that limits local control over large-scale renewable energy projects.",
+      "url": "https://michiganadvance.com/2026/11/26/communities-to-weigh-in-on-proposed-solar-farm-in-northern-michigan/",
+      "publishedAt": "2026-11-26T14:00:00-05:00",
+      "addedAt": "2026-11-29T04:09:51-05:00",
+      "urgentLocal": false,
+      "evidenceQuality": "reported",
+      "entities": [
+        "Ranger Power",
+        "Shipyard Solar",
+        "Joe Porterfield",
+        "Dave Williams",
+        "Michigan Public Service Commission",
+        "Michigan Supreme Court",
+        "Interlochen Public Radio",
+        "Grist"
+      ],
+      "locations": [
+        "Wexford County",
+        "Grand Traverse County",
+        "Wexford Township",
+        "Grant Township"
+      ],
+      "localityIndex": 4,
+      "topics": [
+        "energy",
+        "environment",
+        "solar power",
+        "renewable energy",
+        "land use"
+      ],
+      "source": {
+        "name": "Vivian La - IPR",
+        "publication": "Michigan Advance"
+      },
+      "scoring": {
+        "signals": {
+          "funny": 0.02,
+          "distinctive": 0.22,
+          "eclectic": 0.09,
+          "technical_science": 0.67,
+          "artsy": 0.03,
+          "progressive": 0.54,
+          "outdoors": 0.06,
+          "theatre": 0.01,
+          "live_music": 0.01,
+          "live_comedy": 0.01,
+          "farmer_market": 0.01,
+          "sporting": 0.01,
+          "recurring": 0.13,
+          "craft_fair_shopping": 0.02,
+          "religious": 0.02,
+          "large_venue": 0.05,
+          "substance_recovery": 0.01,
+          "popular_music_cover_band": 0.01,
+          "market_or_shop": 0.02,
+          "punk_metal_or_rock": 0.01,
+          "dance": 0.01,
+          "sales_related": 0.04,
+          "children_activity": 0.02,
+          "running": 0.01,
+          "exercise": 0.01,
+          "employment_related": 0.02
+        }
+      },
+      "photo": {
+        "url": "https://michiganadvance.com/wp-content/uploads/2026/07/image-37-1536x862.png",
+        "alt": "Wexford Township resident Jake Kerby looks out at farmland."
+      }
+    },
+    {
       "id": "community-captain-at-rising-voices-news-2026-11-03",
       "title": "Community Captain at Rising Voices",
       "summary": "Rising Voices is hiring part-time Community Captains to canvass neighborhoods and mobilize voters in Michigan’s Asian American communities ahead of the Nov. 3 election. The role pays $25/hour.",
@@ -64845,13 +65317,14 @@
     {
       "id": "county-commissioners-approve-ypsilanti-p-news-2026-11-25",
       "title": "County commissioners approve Ypsilanti park grant application, consider transportation contract",
-      "summary": "The Washtenaw County Board of Commissioners approved several agenda items during their November 18 meeting. The decisions included a grant application for a park in Ypsilanti and discussions regarding a transportation contract.",
+      "summary": "The Washtenaw County Board of Commissioners approved several agenda items during their November 18 meeting. The decisions include a grant application for a Ypsilanti park and discussions regarding a transportation contract.",
       "url": "https://www.easternecho.com/article/2026/11/county-commissioners-approve-ypsilanti-park-grant-application-consider-transportation-contract",
       "publishedAt": "2026-11-25T00:00:00-05:00",
-      "addedAt": "2026-11-28T03:58:23-05:00",
+      "addedAt": "2026-11-29T04:09:51-05:00",
       "urgentLocal": false,
       "evidenceQuality": "reported",
       "entities": [
+        "Yana McGuire",
         "Washtenaw County Board of Commissioners"
       ],
       "locations": [
@@ -64862,7 +65335,7 @@
       "topics": [
         "government",
         "local news",
-        "parks"
+        "infrastructure"
       ],
       "source": {
         "name": "Yana McGuire",
@@ -64872,19 +65345,19 @@
         "signals": {
           "funny": 0.02,
           "distinctive": 0.1,
-          "eclectic": 0.09,
-          "technical_science": 0.06,
-          "artsy": 0.04,
-          "progressive": 0.23,
-          "outdoors": 0.1,
-          "theatre": 0.01,
-          "live_music": 0.02,
+          "eclectic": 0.08,
+          "technical_science": 0.14,
+          "artsy": 0.03,
+          "progressive": 0.24,
+          "outdoors": 0.07,
+          "theatre": 0.02,
+          "live_music": 0.01,
           "live_comedy": 0.01,
           "farmer_market": 0.02,
           "sporting": 0.01,
           "recurring": 0.73,
           "craft_fair_shopping": 0.02,
-          "religious": 0.01,
+          "religious": 0.02,
           "large_venue": 0.04,
           "substance_recovery": 0.01,
           "popular_music_cover_band": 0.02,
@@ -101072,13 +101545,14 @@
     {
       "id": "eagles-part-ways-with-head-coach-chris-c-news-2026-11-25",
       "title": "Eagles part ways with Head coach Chris Creighton",
-      "summary": "Eastern Michigan University has parted ways with head football coach Chris Creighton. The university is now beginning a national search for his successor.",
+      "summary": "Eastern Michigan University has parted ways with head coach Chris Creighton. The university is now beginning a national search for the program's 38th head coach.",
       "url": "https://www.easternecho.com/section/news",
       "publishedAt": "2026-11-25T00:00:00-05:00",
-      "addedAt": "2026-11-28T03:58:23-05:00",
+      "addedAt": "2026-11-29T04:09:51-05:00",
       "urgentLocal": false,
       "evidenceQuality": "reported",
       "entities": [
+        "Ruby Brannon",
         "Chris Creighton",
         "Eastern Michigan University"
       ],
@@ -101089,7 +101563,7 @@
       "topics": [
         "sports",
         "football",
-        "university"
+        "coaching"
       ],
       "source": {
         "name": "Ruby Brannon",
@@ -101109,20 +101583,20 @@
           "live_comedy": 0.01,
           "farmer_market": 0.01,
           "sporting": 0.07,
-          "recurring": 0.05,
+          "recurring": 0.04,
           "craft_fair_shopping": 0.02,
           "religious": 0.02,
-          "large_venue": 0.11,
+          "large_venue": 0.1,
           "substance_recovery": 0.01,
-          "popular_music_cover_band": 0.01,
-          "market_or_shop": 0.02,
-          "punk_metal_or_rock": 0.01,
+          "popular_music_cover_band": 0.02,
+          "market_or_shop": 0.01,
+          "punk_metal_or_rock": 0.02,
           "dance": 0.01,
           "sales_related": 0.03,
           "children_activity": 0.02,
           "running": 0.01,
-          "exercise": 0.01,
-          "employment_related": 0.1
+          "exercise": 0.02,
+          "employment_related": 0.15
         }
       },
       "photo": {
@@ -101778,6 +102252,67 @@
       "photo": {
         "url": "https://snworksceo.imgix.net/emu/bc11afd3-7ac1-43e5-b16f-10bae0fc5088.sized-1000x1000.jpg?w=300&dpr=2",
         "alt": "eastern-michigan-soccer-against-miami-university-on-oct-11-2026-at-scicluna-field"
+      }
+    },
+    {
+      "id": "eastern-michigan-university-alumna-award-news-2026-11-28",
+      "title": "Eastern Michigan University alumna awarded for philanthropic work",
+      "summary": "An Eastern Michigan University alumna has received an honorable title for her efforts in preventing youth homelessness in the Detroit area. The recognition highlights her significant contributions to the community.",
+      "url": "https://www.easternecho.com/section/news",
+      "publishedAt": "2026-11-28T00:00:00-05:00",
+      "addedAt": "2026-11-29T04:09:51-05:00",
+      "urgentLocal": false,
+      "evidenceQuality": "reported",
+      "entities": [
+        "Eastern Michigan University"
+      ],
+      "locations": [
+        "Detroit",
+        "Ypsilanti"
+      ],
+      "localityIndex": 2,
+      "topics": [
+        "philanthropy",
+        "alumni",
+        "homelessness"
+      ],
+      "source": {
+        "name": "Kate Stephenson",
+        "publication": "Eastern Echo"
+      },
+      "scoring": {
+        "signals": {
+          "funny": 0.03,
+          "distinctive": 0.26,
+          "eclectic": 0.09,
+          "technical_science": 0.03,
+          "artsy": 0.04,
+          "progressive": 0.57,
+          "outdoors": 0.02,
+          "theatre": 0.02,
+          "live_music": 0.02,
+          "live_comedy": 0.01,
+          "farmer_market": 0.02,
+          "sporting": 0.02,
+          "recurring": 0.1,
+          "craft_fair_shopping": 0.02,
+          "religious": 0.03,
+          "large_venue": 0.11,
+          "substance_recovery": 0.02,
+          "popular_music_cover_band": 0.02,
+          "market_or_shop": 0.02,
+          "punk_metal_or_rock": 0.01,
+          "dance": 0.02,
+          "sales_related": 0.05,
+          "children_activity": 0.03,
+          "running": 0.02,
+          "exercise": 0.01,
+          "employment_related": 0.02
+        }
+      },
+      "photo": {
+        "url": "https://d2c076l7bqbhhm.cloudfront.net/9f0fc8d75963ebbda63eb514bcfb6348/dist/img/fb-hidden-icon.png",
+        "alt": "Eastern Echo logo"
       }
     },
     {
@@ -108488,6 +109023,70 @@
       }
     },
     {
+      "id": "emu-alumna-named-one-of-jci-usa-s-10-out-news-2026-11-28",
+      "title": "EMU alumna named one of JCI USA’s 10 Outstanding Americans",
+      "summary": "An Eastern Michigan University alumna has been recognized as one of JCI USA's 10 Outstanding Americans. The honor was awarded in recognition of her philanthropic efforts to prevent youth homelessness in the Detroit area.",
+      "url": "https://www.easternecho.com/article/2026/11/emu-alumna-named-one-of-jci-usa-s-outstanding-americans",
+      "publishedAt": "2026-11-28T00:00:00-05:00",
+      "addedAt": "2026-11-29T04:09:51-05:00",
+      "urgentLocal": false,
+      "evidenceQuality": "reported",
+      "entities": [
+        "Eastern Michigan University",
+        "JCI USA",
+        "Kate Stephenson"
+      ],
+      "locations": [
+        "Ypsilanti, MI",
+        "Detroit, MI"
+      ],
+      "localityIndex": 2,
+      "topics": [
+        "education",
+        "philanthropy",
+        "awards",
+        "alumni"
+      ],
+      "source": {
+        "name": "Kate Stephenson",
+        "publication": "Eastern Echo"
+      },
+      "scoring": {
+        "signals": {
+          "funny": 0.03,
+          "distinctive": 0.56,
+          "eclectic": 0.12,
+          "technical_science": 0.04,
+          "artsy": 0.05,
+          "progressive": 0.57,
+          "outdoors": 0.02,
+          "theatre": 0.02,
+          "live_music": 0.02,
+          "live_comedy": 0.01,
+          "farmer_market": 0.02,
+          "sporting": 0.01,
+          "recurring": 0.59,
+          "craft_fair_shopping": 0.02,
+          "religious": 0.03,
+          "large_venue": 0.28,
+          "substance_recovery": 0.02,
+          "popular_music_cover_band": 0.02,
+          "market_or_shop": 0.02,
+          "punk_metal_or_rock": 0.02,
+          "dance": 0.02,
+          "sales_related": 0.06,
+          "children_activity": 0.03,
+          "running": 0.02,
+          "exercise": 0.01,
+          "employment_related": 0.02
+        }
+      },
+      "photo": {
+        "url": "https://d2c076l7bqbhhm.cloudfront.net/9f0fc8d75963ebbda63eb514bcfb6348/dist/img/fb-hidden-icon.png",
+        "alt": "EMU alumna named one of JCI USA’s 10 Outstanding Americans"
+      }
+    },
+    {
       "id": "emu-announces-location-changes-for-oct-1-news-2026-10-15",
       "title": "EMU announces location changes for Oct. 16 homecoming events",
       "summary": "Due to forecasted high winds, Eastern Michigan University (EMU) has moved its homecoming parade and Ignite the Night event to University Park. The original plans for a large bonfire have been replaced with small fire pits on the Student Center Patio, and the REC/IM Camp Out has also relocated. Glow-in-the-dark activities and other events will proceed as scheduled on Oct. 16.",
@@ -110349,72 +110948,54 @@
     {
       "id": "emu-professor-releases-new-book-on-jazz-news-2026-11-27",
       "title": "EMU professor releases new book on jazz, counterculture, spirituality",
-      "summary": "An Eastern Michigan University professor has published a new book titled 'Jazz, Counterculture, and the Sacred,' which explores the intersection of jazz music, spiritual traditions, and the 1960s counterculture movement. The author examines how various jazz artists incorporated diverse religious influences into their work while connecting their music to the broader struggle for Black equality.",
+      "summary": "Eastern Michigan University Professor David Calonne discusses his latest book, 'Jazz, Counterculture, and the Sacred.' The work explores the intersection of these three cultural themes.",
       "url": "https://www.easternecho.com/article/2026/11/emu-professors-new-book-on-jazz-counterculture-spirituality",
-      "publishedAt": "2026-11-27T12:00:00-05:00",
-      "addedAt": "2026-11-28T03:58:23-05:00",
+      "publishedAt": "2026-11-27T00:00:00-05:00",
+      "addedAt": "2026-11-29T04:09:51-05:00",
       "urgentLocal": false,
       "evidenceQuality": "reported",
       "entities": [
-        "EMU",
-        "Lelaina MacDonald",
-        "Calonne",
-        "Sun Ra",
-        "Charles Mingus",
-        "John Coltrane",
-        "Alice Coltrane",
-        "Nicole Mitchell",
-        "Anthony Braxton",
-        "Don Cherry",
-        "Sonny Rollins",
-        "Beethoven",
-        "Bach",
-        "The Beatles",
-        "The Rolling Stones",
-        "The Beach Boys",
-        "Joan Baez",
-        "Bob Dylan"
+        "Eastern Michigan University",
+        "David Calonne"
       ],
       "locations": [
-        "Ypsilanti, MI",
-        "Los Angeles"
+        "Ypsilanti"
       ],
       "localityIndex": 2,
       "topics": [
+        "books",
         "jazz",
         "spirituality",
-        "literature",
-        "counterculture",
-        "music"
+        "education"
       ],
       "source": {
         "name": "Lelaina MacDonald",
-        "publication": "The Eastern Echo"
+        "publication": "Eastern Echo"
       },
       "scoring": {
         "signals": {
-          "funny": 0.06,
-          "distinctive": 0.28,
-          "eclectic": 0.9,
+          "funny": 0.09,
+          "distinctive": 0.26,
+          "eclectic": 0.85,
           "technical_science": 0.05,
-          "artsy": 0.94,
-          "progressive": 0.86,
+          "artsy": 0.85,
+          "progressive": 0.65,
           "outdoors": 0.02,
           "theatre": 0.02,
           "live_music": 0.03,
           "live_comedy": 0.02,
-          "farmer_market": 0.01,
+          "farmer_market": 0.02,
           "sporting": 0.01,
-          "recurring": 0.05,
+          "recurring": 0.07,
           "craft_fair_shopping": 0.02,
           "religious": 0.04,
-          "large_venue": 0.04,
-          "substance_recovery": 0.01,
-          "popular_music_cover_band": 0.03,
-          "market_or_shop": 0.02,
-          "punk_metal_or_rock": 0.02,
+          "large_venue": 0.05,
+          "substance_recovery": 0.02,
+          "popular_music_cover_band": 0.02,
+          "market_or_shop": 0.03,
+          "punk_metal_or_rock": 0.03,
           "dance": 0.02,
-          "sales_related": 0.28,
+          "sales_related": 0.32,
           "children_activity": 0.03,
           "running": 0.01,
           "exercise": 0.01,
@@ -110422,8 +111003,8 @@
         }
       },
       "photo": {
-        "url": "https://snworksceo.imgix.net/emu/e1e683a1-b13b-496f-a103-186dafc838c5.sized-1000x1000.jpg?w=800&h=600",
-        "alt": "EMU professor releases new book on jazz, counterculture, spirituality"
+        "url": "https://snworksceo.imgix.net/emu/e1e683a1-b13b-496f-a103-186dafc838c5.sized-1000x1000.jpg?w=1500&ar=16%3A9&fit=crop&crop=faces&facepad=3&auto=format",
+        "alt": "Professor David Calonne"
       }
     },
     {
@@ -118325,6 +118906,79 @@
       "photo": {
         "url": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/S2S7N6JHQNGLPNT3Q5ARPJTS2Q.png?api_key=clickondetroit_06f87fefb2123598",
         "alt": "Election results graphic"
+      }
+    },
+    {
+      "id": "farmington-hills-small-businesses-shine-news-2026-11-28",
+      "title": "Farmington Hills small businesses shine on Small Business Saturday",
+      "summary": "Farmington Hills is highlighting its locally owned businesses this Small Business Saturday, emphasizing the community impact of shopping local. Residents can participate in a Michigan Retailers punch card challenge by visiting three local shops for a chance to win a $500 gift card by December 4.",
+      "url": "https://www.clickondetroit.com/news/local/2026/11/28/farmington-hills-small-businesses-shine-on-small-business-saturday/",
+      "publishedAt": "2026-11-28T11:43:00-05:00",
+      "addedAt": "2026-11-29T04:09:51-05:00",
+      "urgentLocal": false,
+      "evidenceQuality": "reported",
+      "entities": [
+        "Amaya Kuznicki",
+        "Ebenezer Adjei",
+        "Farmhouse Coffee and Ice Cream",
+        "Sam Michael’s Menswear",
+        "Art Knitting Mills",
+        "Michigan Retailers",
+        "Theresa Rich",
+        "Elisa Schmid",
+        "Deanna Vow",
+        "Jesse Fenton",
+        "Micheal Shihadeh"
+      ],
+      "locations": [
+        "Farmington Hills",
+        "Oakland County"
+      ],
+      "localityIndex": 3,
+      "topics": [
+        "small business",
+        "shopping",
+        "local economy",
+        "holiday season",
+        "community"
+      ],
+      "source": {
+        "name": "Amaya Kuznicki",
+        "publication": "All About Ann Arbor (WDIV ClickOnDetroit)"
+      },
+      "scoring": {
+        "signals": {
+          "funny": 0.09,
+          "distinctive": 0.16,
+          "eclectic": 0.19,
+          "technical_science": 0.15,
+          "artsy": 0.18,
+          "progressive": 0.17,
+          "outdoors": 0.03,
+          "theatre": 0.01,
+          "live_music": 0.01,
+          "live_comedy": 0.01,
+          "farmer_market": 0.03,
+          "sporting": 0.02,
+          "recurring": 0.56,
+          "craft_fair_shopping": 0.86,
+          "religious": 0.02,
+          "large_venue": 0.03,
+          "substance_recovery": 0.01,
+          "popular_music_cover_band": 0.02,
+          "market_or_shop": 0.5,
+          "punk_metal_or_rock": 0.01,
+          "dance": 0.01,
+          "sales_related": 0.27,
+          "children_activity": 0.03,
+          "running": 0.01,
+          "exercise": 0.01,
+          "employment_related": 0.02
+        }
+      },
+      "photo": {
+        "url": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/NIKZNRZPZVGQTLI2SZI4PTKIPA.jpg?api_key=clickondetroit_06f87fefb2123598",
+        "alt": "Sam Michael's Menswear in Farmington Hills offers casual wear, sportswear and custom clothing for shoppers this Small Business Saturday."
       }
     },
     {
@@ -129200,6 +129854,76 @@
       }
     },
     {
+      "id": "freshman-drummers-give-rhythm-to-local-b-news-2026-11-28",
+      "title": "Freshman Drummers Give Rhythm to Local Bands",
+      "summary": "Three local bands featuring freshman drummers from Skyline High School are making waves in the Ann Arbor music scene. The article profiles Cold Blue, Death Cable, and North of Nowhere, highlighting their origins, musical styles, and upcoming performances.",
+      "url": "https://skylinepost.org/13140/arts-entertainment/skyline-local-arts/freshman-drummers-give-rhythm-to-local-bands/",
+      "publishedAt": "2026-11-28T00:00:00-05:00",
+      "addedAt": "2026-11-29T04:09:50-05:00",
+      "urgentLocal": false,
+      "evidenceQuality": "reported",
+      "entities": [
+        "Cold Blue",
+        "North of Nowhere",
+        "Death Cable",
+        "Skyline High School",
+        "Alex Whipple",
+        "Tom Cackett",
+        "Marshall Fowler",
+        "Ann Arbor Saline School of Music",
+        "Grecken School of Music"
+      ],
+      "locations": [
+        "Ann Arbor, MI",
+        "Saline, MI"
+      ],
+      "localityIndex": 2,
+      "topics": [
+        "music",
+        "local bands",
+        "student life",
+        "arts"
+      ],
+      "source": {
+        "name": "Owen DeVries",
+        "publication": "The Skyline Post"
+      },
+      "scoring": {
+        "signals": {
+          "funny": 0.27,
+          "distinctive": 0.4,
+          "eclectic": 0.35,
+          "technical_science": 0.07,
+          "artsy": 0.97,
+          "progressive": 0.27,
+          "outdoors": 0.02,
+          "theatre": 0.03,
+          "live_music": 0.78,
+          "live_comedy": 0.02,
+          "farmer_market": 0.01,
+          "sporting": 0.02,
+          "recurring": 0.12,
+          "craft_fair_shopping": 0.02,
+          "religious": 0.02,
+          "large_venue": 0.05,
+          "substance_recovery": 0.01,
+          "popular_music_cover_band": 0.09,
+          "market_or_shop": 0.02,
+          "punk_metal_or_rock": 0.56,
+          "dance": 0.02,
+          "sales_related": 0.09,
+          "children_activity": 0.03,
+          "running": 0.01,
+          "exercise": 0.01,
+          "employment_related": 0.02
+        }
+      },
+      "photo": {
+        "url": "https://skylinepost.org/wp-content/uploads/2026/11/Cold-Blue1-1200x676.jpg",
+        "alt": "Cold Blue performs on stage at LIVE in Ann Arbor."
+      }
+    },
+    {
       "id": "friends-of-the-detroit-river-hiring-even-news-2026-12-18",
       "title": "Friends of the Detroit River Hiring Event Coordinator",
       "summary": "Friends of the Detroit River is hiring a full-time event coordinator to plan and deliver programming. The position offers a salary of $50,000 to $58,000 plus benefits, with applications due by December 18.",
@@ -129628,68 +130352,63 @@
     {
       "id": "from-heart-patient-to-parade-artist-mich-news-2026-11-24",
       "title": "From heart patient to parade artist: Michigan woman gives back to hospital that saved her life",
-      "summary": "Kennedy Perkins, a former cardiac patient at C.S. Mott Children’s Hospital, is using her career as a Parade Company artist to give back to the facility that treated her. After undergoing multiple heart surgeries, Perkins is now serving as the grand marshal for the hospital's Thanksgiving parade celebration and has been commissioned to paint a mural in the cardiac unit.",
+      "summary": "Kennedy Perkins, who began painting while recovering from heart surgeries at C.S. Mott Children’s Hospital, is now using her art to support current patients. She aims to bring joy to those facing medical challenges similar to her own.",
       "url": "https://www.clickondetroit.com/features/2026/11/24/from-heart-patient-to-parade-artist-michigan-woman-gives-back-to-hospital-that-saved-her-life/",
-      "publishedAt": "2026-11-24T10:53:00-05:00",
-      "addedAt": "2026-11-26T03:17:06-05:00",
+      "publishedAt": "2026-11-24T00:00:00Z",
+      "addedAt": "2026-11-29T04:09:51-05:00",
       "urgentLocal": false,
       "evidenceQuality": "reported",
       "entities": [
         "Kennedy Perkins",
-        "C.S. Mott Children’s Hospital",
-        "The Parade Company",
-        "Bloomfield Hills High School",
-        "Wayne State University"
+        "C.S. Mott Children’s Hospital"
       ],
       "locations": [
-        "Ann Arbor",
-        "Michigan",
-        "Washtenaw County"
+        "Ann Arbor"
       ],
       "localityIndex": 2,
       "topics": [
-        "healthcare",
+        "health",
         "art",
-        "thanksgiving",
-        "community"
+        "community",
+        "hospital"
       ],
       "source": {
-        "name": "Nick Monacelli",
+        "name": "All About Ann Arbor (WDIV ClickOnDetroit)",
         "publication": "All About Ann Arbor"
       },
       "scoring": {
         "signals": {
-          "funny": 0.4,
-          "distinctive": 0.81,
+          "funny": 0.14,
+          "distinctive": 0.53,
           "eclectic": 0.26,
-          "technical_science": 0.29,
-          "artsy": 0.94,
-          "progressive": 0.35,
-          "outdoors": 0.15,
-          "theatre": 0.03,
+          "technical_science": 0.1,
+          "artsy": 0.47,
+          "progressive": 0.29,
+          "outdoors": 0.1,
+          "theatre": 0.02,
           "live_music": 0.02,
           "live_comedy": 0.02,
-          "farmer_market": 0.02,
-          "sporting": 0.03,
-          "recurring": 0.45,
+          "farmer_market": 0.03,
+          "sporting": 0.05,
+          "recurring": 0.1,
           "craft_fair_shopping": 0.03,
           "religious": 0.03,
-          "large_venue": 0.12,
+          "large_venue": 0.16,
           "substance_recovery": 0.02,
-          "popular_music_cover_band": 0.02,
-          "market_or_shop": 0.02,
+          "popular_music_cover_band": 0.03,
+          "market_or_shop": 0.03,
           "punk_metal_or_rock": 0.02,
           "dance": 0.02,
-          "sales_related": 0.06,
-          "children_activity": 0.26,
+          "sales_related": 0.07,
+          "children_activity": 0.05,
           "running": 0.03,
           "exercise": 0.02,
-          "employment_related": 0.03
+          "employment_related": 0.08
         }
       },
       "photo": {
-        "url": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/video/wdiv/a2037f2a-ebea-41ea-96e5-bc8e7a35bc61/image.jpg?api_key=clickondetroit_06f87fefb2123598",
-        "alt": "Kennedy Perkins"
+        "url": "https://bc.gmg.io/image/upload/q_auto,c_lfill,w_1280,h_720,f_webp/media/video/wdiv/a2037f2a-ebea-41ea-96e5-bc8e7a35bc61/image.jpg?api_key=clickondetroit_06f87fefb2123598",
+        "alt": "Kennedy Perkins painting"
       }
     },
     {
@@ -141822,6 +142541,69 @@
       }
     },
     {
+      "id": "hamtramck-s-planet-ant-seeks-community-s-news-2026-11-24",
+      "title": "Hamtramck’s Planet Ant seeks community support to keep local arts thriving",
+      "summary": "The Planet Ant theatre in Hamtramck is launching a fundraising effort to maintain its operations and support local arts. The campaign aims to ensure the venue continues to serve as a hub for the community.",
+      "url": "https://www.metrotimes.com/arts/hamtramck-planet-ant-theatre-fundraiser/",
+      "publishedAt": "2026-11-24T00:00:00-05:00",
+      "addedAt": "2026-11-29T04:09:50-05:00",
+      "urgentLocal": false,
+      "evidenceQuality": "reported",
+      "entities": [
+        "Planet Ant",
+        "Steve Neavling",
+        "Metro Times"
+      ],
+      "locations": [
+        "Hamtramck"
+      ],
+      "localityIndex": 3,
+      "topics": [
+        "arts",
+        "theatre",
+        "fundraising",
+        "community"
+      ],
+      "source": {
+        "name": "Steve Neavling",
+        "publication": "Metro Times"
+      },
+      "scoring": {
+        "signals": {
+          "funny": 0.19,
+          "distinctive": 0.23,
+          "eclectic": 0.17,
+          "technical_science": 0.04,
+          "artsy": 0.92,
+          "progressive": 0.49,
+          "outdoors": 0.03,
+          "theatre": 0.1,
+          "live_music": 0.03,
+          "live_comedy": 0.09,
+          "farmer_market": 0.02,
+          "sporting": 0.01,
+          "recurring": 0.15,
+          "craft_fair_shopping": 0.03,
+          "religious": 0.02,
+          "large_venue": 0.04,
+          "substance_recovery": 0.01,
+          "popular_music_cover_band": 0.03,
+          "market_or_shop": 0.03,
+          "punk_metal_or_rock": 0.04,
+          "dance": 0.03,
+          "sales_related": 0.35,
+          "children_activity": 0.04,
+          "running": 0.02,
+          "exercise": 0.01,
+          "employment_related": 0.02
+        }
+      },
+      "photo": {
+        "url": "https://www.citybeat.com/wp-content/uploads/2025/06/thunderstruck.png",
+        "alt": "Planet Ant theatre"
+      }
+    },
+    {
       "id": "hamtramck-s-planet-ant-seeks-community-s-news-2026-12-01",
       "title": "Hamtramck’s Planet Ant seeks community support to keep local arts thriving",
       "summary": "Planet Ant Theatre in Hamtramck has launched an end-of-year fundraising campaign with a goal of $30,000 to cover building improvements and operating expenses. The nonprofit, which has supported local artists since 1993, is seeking community donations ahead of Giving Tuesday on December 1.",
@@ -141886,6 +142668,71 @@
       "photo": {
         "url": "https://i0.wp.com/www.metrotimes.com/wp-content/uploads/2026/11/498158014_10162813443658394_2522568670830672955_n.jpg?fit=1024%2C676&amp;ssl=1",
         "alt": "Planet Ant Theatre exterior"
+      }
+    },
+    {
+      "id": "hamtramck-s-planet-ant-theatre-launches-news-2026-12-01",
+      "title": "Hamtramck’s Planet Ant Theatre launches end-of-year fundraiser",
+      "summary": "Planet Ant Theatre, a long-standing nonprofit hub for independent comedy and performing arts in Hamtramck, has launched a $30,000 fundraising campaign. The funds are intended to cover building improvements, including seat replacements and exterior repairs, as well as ongoing operating expenses.",
+      "url": "https://www.metrotimes.com/arts/hamtramck-planet-ant-theatre-fundraiser/",
+      "publishedAt": "2026-12-01T00:00:00-05:00",
+      "addedAt": "2026-11-29T04:09:51-05:00",
+      "urgentLocal": false,
+      "evidenceQuality": "reported",
+      "entities": [
+        "Planet Ant Theatre",
+        "Tim Robinson",
+        "Sam Richardson",
+        "Keegan-Michael Key"
+      ],
+      "locations": [
+        "Hamtramck, MI",
+        "metro Detroit, MI"
+      ],
+      "localityIndex": 3,
+      "topics": [
+        "theater",
+        "fundraising",
+        "comedy",
+        "nonprofit",
+        "arts"
+      ],
+      "source": {
+        "name": "Metro Times"
+      },
+      "scoring": {
+        "signals": {
+          "funny": 0.29,
+          "distinctive": 0.22,
+          "eclectic": 0.31,
+          "technical_science": 0.06,
+          "artsy": 0.78,
+          "progressive": 0.54,
+          "outdoors": 0.02,
+          "theatre": 0.08,
+          "live_music": 0.03,
+          "live_comedy": 0.42,
+          "farmer_market": 0.01,
+          "sporting": 0.01,
+          "recurring": 0.17,
+          "craft_fair_shopping": 0.03,
+          "religious": 0.02,
+          "large_venue": 0.04,
+          "substance_recovery": 0.02,
+          "popular_music_cover_band": 0.02,
+          "market_or_shop": 0.03,
+          "punk_metal_or_rock": 0.03,
+          "dance": 0.02,
+          "sales_related": 0.26,
+          "children_activity": 0.03,
+          "running": 0.01,
+          "exercise": 0.02,
+          "employment_related": 0.02
+        }
+      },
+      "photo": {
+        "url": "https://www.metrotimes.com/wp-content/uploads/2026/11/498158014_10162813443658394_2522568670830672955_n.jpg",
+        "alt": "Hamtramck’s Planet Ant Theatre has been a home for independent comedy and performing arts since 1993."
       }
     },
     {
@@ -144334,6 +145181,73 @@
       "photo": {
         "url": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/26FPGT67DJFPJKHU43XXBLSKT4.jpg?api_key=clickondetroit_06f87fefb2123598",
         "alt": "Top cider mills in Metro Detroit for 2026"
+      }
+    },
+    {
+      "id": "here-s-everything-new-on-cracker-barrel-news-2026-10-20",
+      "title": "Here’s everything new on Cracker Barrel’s Thanksgiving menu",
+      "summary": "Cracker Barrel has unveiled its holiday menu, featuring new items like Cinnamon Swirl Pancakes and a Country Fried Turkey Sandwich alongside returning seasonal favorites. The chain is also offering pre-orderable Heat & Serve Thanksgiving meals available for pickup between November 21 and November 29, 2026.",
+      "url": "https://www.mlive.com/news/2026/10/heres-everything-new-on-cracker-barrels-thanksgiving-menu.html",
+      "publishedAt": "2026-10-20T14:24:00-04:00",
+      "addedAt": "2026-11-29T04:09:50-05:00",
+      "urgentLocal": false,
+      "evidenceQuality": "reported",
+      "entities": [
+        "Cracker Barrel",
+        "Sarah Moore",
+        "Maple Street Biscuit Company",
+        "Biscuit Belly",
+        "Donald Trump"
+      ],
+      "locations": [
+        "Ann Arbor",
+        "Ypsilanti"
+      ],
+      "localityIndex": 2,
+      "topics": [
+        "thanksgiving",
+        "restaurant",
+        "menu",
+        "food",
+        "holiday"
+      ],
+      "source": {
+        "name": "Brandon Champion",
+        "publication": "MLive"
+      },
+      "scoring": {
+        "signals": {
+          "funny": 0.08,
+          "distinctive": 0.17,
+          "eclectic": 0.09,
+          "technical_science": 0.03,
+          "artsy": 0.12,
+          "progressive": 0.08,
+          "outdoors": 0.02,
+          "theatre": 0.01,
+          "live_music": 0.01,
+          "live_comedy": 0.01,
+          "farmer_market": 0.02,
+          "sporting": 0.01,
+          "recurring": 0.51,
+          "craft_fair_shopping": 0.03,
+          "religious": 0.02,
+          "large_venue": 0.03,
+          "substance_recovery": 0.01,
+          "popular_music_cover_band": 0.02,
+          "market_or_shop": 0.08,
+          "punk_metal_or_rock": 0.01,
+          "dance": 0.01,
+          "sales_related": 0.88,
+          "children_activity": 0.03,
+          "running": 0.01,
+          "exercise": 0.01,
+          "employment_related": 0.01
+        }
+      },
+      "photo": {
+        "url": "https://www.mlive.com/resizer/v2/H2FT2JQO3VE6PG7AIAUVX7R4WA.jpg?auth=9d03391c56fa98292395329f8b4424f190d811f2382a6a3899963e67c8c62b80&width=1280&smart=true",
+        "alt": "Cracker Barrel's new Country Fried Turkey Sandwich"
       }
     },
     {
@@ -148067,7 +148981,7 @@
       "summary": "Holy Bones is set to host its sixth annual Krampusmrkt event. The market will take place on November 28 and November 29, 2026.",
       "url": "https://www.easternecho.com/article/2026/11/holy-bones-to-host-sixth-annual-krampusmrkt",
       "publishedAt": "2026-11-23T00:00:00-05:00",
-      "addedAt": "2026-11-28T03:58:23-05:00",
+      "addedAt": "2026-11-29T04:09:51-05:00",
       "urgentLocal": false,
       "evidenceQuality": "reported",
       "entities": [
@@ -148079,8 +148993,9 @@
       "localityIndex": 2,
       "topics": [
         "events",
-        "community",
-        "holiday"
+        "holiday",
+        "market",
+        "community"
       ],
       "source": {
         "name": "Lelaina MacDonald",
@@ -148088,28 +149003,28 @@
       },
       "scoring": {
         "signals": {
-          "funny": 0.72,
+          "funny": 0.69,
           "distinctive": 0.76,
-          "eclectic": 0.53,
-          "technical_science": 0.06,
-          "artsy": 0.72,
+          "eclectic": 0.52,
+          "technical_science": 0.05,
+          "artsy": 0.7,
           "progressive": 0.33,
-          "outdoors": 0.12,
-          "theatre": 0.03,
-          "live_music": 0.06,
+          "outdoors": 0.14,
+          "theatre": 0.04,
+          "live_music": 0.05,
           "live_comedy": 0.03,
-          "farmer_market": 0.07,
+          "farmer_market": 0.08,
           "sporting": 0.02,
-          "recurring": 0.87,
-          "craft_fair_shopping": 0.92,
+          "recurring": 0.89,
+          "craft_fair_shopping": 0.94,
           "religious": 0.08,
           "large_venue": 0.1,
-          "substance_recovery": 0.1,
+          "substance_recovery": 0.08,
           "popular_music_cover_band": 0.04,
-          "market_or_shop": 0.87,
-          "punk_metal_or_rock": 0.2,
+          "market_or_shop": 0.88,
+          "punk_metal_or_rock": 0.18,
           "dance": 0.03,
-          "sales_related": 0.36,
+          "sales_related": 0.35,
           "children_activity": 0.09,
           "running": 0.02,
           "exercise": 0.02,
@@ -148117,8 +149032,8 @@
         }
       },
       "photo": {
-        "url": "https://snworksceo.imgix.net/emu/0a8be460-6c88-46f4-bffa-ce990398bfbb.sized-1000x1000.jpg?w=1500&ar=16%3A9&fit=crop&crop=faces&facepad=3&auto=format",
-        "alt": "A group of people admire items on tables sold by vendors in a brick-walled building."
+        "url": "https://d2c076l7bqbhhm.cloudfront.net/9f0fc8d75963ebbda63eb514bcfb6348/dist/img/fb-hidden-icon.png",
+        "alt": "Holy Bones to host sixth annual Krampusmrkt"
       }
     },
     {
@@ -148181,6 +149096,67 @@
       "photo": {
         "url": "https://irp.cdn-website.com/35c9c290/dms3rep/multi/opt/orion+2-1920w.png",
         "alt": "Canton Public Library logo"
+      }
+    },
+    {
+      "id": "homebuilding-program-news-2026-11-14",
+      "title": "Homebuilding Program",
+      "summary": "Ann Arbor students participate in a yearlong homebuilding program that emphasizes teamwork. The project involves students working together to construct a house.",
+      "url": "https://chscommunicator.com/",
+      "publishedAt": "2026-11-14T00:00:00-05:00",
+      "addedAt": "2026-11-29T04:09:51-05:00",
+      "urgentLocal": false,
+      "evidenceQuality": "reported",
+      "entities": [
+        "Adam Gardner",
+        "Micheal Bailey"
+      ],
+      "locations": [
+        "Ann Arbor"
+      ],
+      "localityIndex": 2,
+      "topics": [
+        "education",
+        "construction",
+        "students"
+      ],
+      "source": {
+        "name": "Jens van der Voo",
+        "publication": "The Communicator"
+      },
+      "scoring": {
+        "signals": {
+          "funny": 0.27,
+          "distinctive": 0.3,
+          "eclectic": 0.31,
+          "technical_science": 0.72,
+          "artsy": 0.47,
+          "progressive": 0.25,
+          "outdoors": 0.09,
+          "theatre": 0.02,
+          "live_music": 0.02,
+          "live_comedy": 0.02,
+          "farmer_market": 0.02,
+          "sporting": 0.06,
+          "recurring": 0.34,
+          "craft_fair_shopping": 0.03,
+          "religious": 0.03,
+          "large_venue": 0.05,
+          "substance_recovery": 0.01,
+          "popular_music_cover_band": 0.02,
+          "market_or_shop": 0.02,
+          "punk_metal_or_rock": 0.02,
+          "dance": 0.03,
+          "sales_related": 0.04,
+          "children_activity": 0.04,
+          "running": 0.02,
+          "exercise": 0.04,
+          "employment_related": 0.03
+        }
+      },
+      "photo": {
+        "url": "https://chscommunicator.com/wp-content/uploads/2026/11/IMG_0897-1200x900.jpg",
+        "alt": "Adam Gardner and Micheal Bailey talk on top of a house they are building together. The house is being built as a yearlong project for the homebuilding program. \"Home building is very much a teamwork-based class.\""
       }
     },
     {
@@ -167466,6 +168442,74 @@
       }
     },
     {
+      "id": "jhen-aiko-announces-ark-to-agartha-a-wes-news-2026-11-17",
+      "title": "Jhené Aiko Announces Ark to Agartha: A Westside Whimsy Experience, a 37-City North American Tour",
+      "summary": "Grammy-nominated singer-songwriter Jhené Aiko has announced a 37-city North American tour in support of her No. 1 album, Westside Whimsy. The tour includes a stop at Little Caesars Arena in Detroit on March 22, 2027, with support from Swae Lee and Karri.",
+      "url": "https://www.313presents.com/news/detail/jhene-aiko-ark-to-agartha-detroit-2027",
+      "publishedAt": "2026-11-17T00:00:00-05:00",
+      "addedAt": "2026-11-29T04:09:51-05:00",
+      "urgentLocal": false,
+      "evidenceQuality": "reported",
+      "entities": [
+        "Jhené Aiko",
+        "Swae Lee",
+        "Karri",
+        "Live Nation",
+        "Verizon",
+        "313 Presents"
+      ],
+      "locations": [
+        "Detroit",
+        "Little Caesars Arena",
+        "North America"
+      ],
+      "localityIndex": 3,
+      "topics": [
+        "music",
+        "concert",
+        "tour",
+        "r&b"
+      ],
+      "source": {
+        "name": "Fox Theatre Detroit",
+        "publication": "313 Presents"
+      },
+      "scoring": {
+        "signals": {
+          "funny": 0.15,
+          "distinctive": 0.46,
+          "eclectic": 0.28,
+          "technical_science": 0.03,
+          "artsy": 0.96,
+          "progressive": 0.24,
+          "outdoors": 0.03,
+          "theatre": 0.04,
+          "live_music": 0.98,
+          "live_comedy": 0.02,
+          "farmer_market": 0.01,
+          "sporting": 0.02,
+          "recurring": 0.05,
+          "craft_fair_shopping": 0.02,
+          "religious": 0.02,
+          "large_venue": 0.95,
+          "substance_recovery": 0.01,
+          "popular_music_cover_band": 0.03,
+          "market_or_shop": 0.03,
+          "punk_metal_or_rock": 0.03,
+          "dance": 0.04,
+          "sales_related": 0.91,
+          "children_activity": 0.02,
+          "running": 0.02,
+          "exercise": 0.02,
+          "employment_related": 0.01
+        }
+      },
+      "photo": {
+        "url": "https://www.313presents.com/assets/img/Jhene-Aiko-2027-600X600-1a861282dc.png",
+        "alt": "More Info for Jhené Aiko"
+      }
+    },
+    {
       "id": "jimmy-hoffa-s-summer-home-now-available-news-2026-10-09",
       "title": "Jimmy Hoffa’s summer home now available for rent on Airbnb, Vrbo",
       "summary": "Called ‘The Hoffa House,’ Jimmy Hoffa’s former lakefront summer home on Square Lake Road in Michigan is now available for short-term rentals. The property, linked to the unsolved mystery of Hoffa’s disappearance over 50 years ago, is filled with historical significance.",
@@ -176504,6 +177548,83 @@
       }
     },
     {
+      "id": "lawmakers-are-reaching-across-the-aisle-news-2026-11-27",
+      "title": "Lawmakers are reaching across the aisle for Michigan’s trails system",
+      "summary": "Lawmakers in the Michigan House and Senate have formed the bipartisan Michigan Trails Caucus to address maintenance challenges and funding issues for the state's extensive trail network. Led by Rep. Parker Fairbairn and Rep. Will Snyder, the caucus aims to educate legislators on trail needs and promote tourism through future legislative action.",
+      "url": "https://michiganadvance.com/2026/11/27/lawmakers-are-reaching-across-the-aisle-for-michigans-trails-system/",
+      "publishedAt": "2026-11-27T06:00:00-05:00",
+      "addedAt": "2026-11-29T04:09:51-05:00",
+      "urgentLocal": false,
+      "evidenceQuality": "reported",
+      "entities": [
+        "Michigan House",
+        "Michigan Senate",
+        "Michigan Trails Caucus",
+        "Parker Fairbairn",
+        "Department of Natural Resources",
+        "Will Snyder",
+        "Laketon Township",
+        "Fruitland Township",
+        "Fred Meijer Berry Junction Trail"
+      ],
+      "locations": [
+        "Michigan",
+        "Harbor Springs",
+        "Muskegon",
+        "Laketon Township",
+        "Fruitland Township",
+        "Sleepy Hollow State Park",
+        "DeWitt",
+        "Saugatuck"
+      ],
+      "localityIndex": 4,
+      "topics": [
+        "recreation",
+        "politics",
+        "tourism",
+        "infrastructure",
+        "environment"
+      ],
+      "source": {
+        "name": "Kyle Davidson",
+        "publication": "Michigan Advance"
+      },
+      "scoring": {
+        "signals": {
+          "funny": 0.03,
+          "distinctive": 0.24,
+          "eclectic": 0.35,
+          "technical_science": 0.1,
+          "artsy": 0.04,
+          "progressive": 0.32,
+          "outdoors": 0.18,
+          "theatre": 0.02,
+          "live_music": 0.01,
+          "live_comedy": 0.01,
+          "farmer_market": 0.02,
+          "sporting": 0.02,
+          "recurring": 0.21,
+          "craft_fair_shopping": 0.02,
+          "religious": 0.02,
+          "large_venue": 0.05,
+          "substance_recovery": 0.01,
+          "popular_music_cover_band": 0.02,
+          "market_or_shop": 0.02,
+          "punk_metal_or_rock": 0.01,
+          "dance": 0.01,
+          "sales_related": 0.06,
+          "children_activity": 0.02,
+          "running": 0.02,
+          "exercise": 0.02,
+          "employment_related": 0.02
+        }
+      },
+      "photo": {
+        "url": "https://michiganadvance.com/wp-content/uploads/2023/11/IMG_3501-1536x1152.jpg",
+        "alt": "Multi-use trail in Sleepy Hollow State Park, DeWitt, Michigan"
+      }
+    },
+    {
       "id": "lawmakers-call-for-federal-data-center-m-news-2026-11-17",
       "title": "Lawmakers call for federal data center moratorium",
       "summary": "U.S. Rep.-elect William Lawrence joined a coalition of advocates calling for a federal moratorium on data center development. The group seeks to establish regulatory guardrails before further expansion.",
@@ -181270,6 +182391,67 @@
       "photo": {
         "url": "https://npr.brightspotcdn.com/dims4/default/2dcb64d/2147483647/strip/true/crop/1058x700+71+0/resize/130x86!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F86%2Ff9%2F98667f0b4e21bfbd06f226606b7d%2Ffinal-mjp.png",
         "alt": "Q came to Michigan in 2025 seeking refuge after facing violence for being trans."
+      }
+    },
+    {
+      "id": "loaded-ar-pistol-seized-by-michigan-stat-news-2026-11-01",
+      "title": "Loaded AR pistol seized by Michigan State Police in Benton Harbor",
+      "summary": "A driver in Benton Harbor may face a felony charge after Michigan State Police discovered a loaded AR pistol during a routine traffic stop. The incident occurred earlier this month.",
+      "url": "https://www.mlive.com/news/2026/11/loaded-ar-pistol-seized-by-michigan-state-police-in-benton-harbor.html",
+      "publishedAt": "2026-11-01T00:00:00Z",
+      "addedAt": "2026-11-29T04:09:51-05:00",
+      "urgentLocal": false,
+      "evidenceQuality": "reported",
+      "entities": [
+        "Michigan State Police"
+      ],
+      "locations": [
+        "Benton Harbor, MI"
+      ],
+      "localityIndex": 4,
+      "topics": [
+        "crime",
+        "police",
+        "traffic stop",
+        "firearms"
+      ],
+      "source": {
+        "name": "Skyla Jewell-Hammie",
+        "publication": "MLive / The Ann Arbor News"
+      },
+      "scoring": {
+        "signals": {
+          "funny": 0.02,
+          "distinctive": 0.21,
+          "eclectic": 0.06,
+          "technical_science": 0.06,
+          "artsy": 0.02,
+          "progressive": 0.05,
+          "outdoors": 0.02,
+          "theatre": 0.01,
+          "live_music": 0.01,
+          "live_comedy": 0.01,
+          "farmer_market": 0.01,
+          "sporting": 0.01,
+          "recurring": 0.06,
+          "craft_fair_shopping": 0.01,
+          "religious": 0.01,
+          "large_venue": 0.02,
+          "substance_recovery": 0.01,
+          "popular_music_cover_band": 0.01,
+          "market_or_shop": 0.01,
+          "punk_metal_or_rock": 0.01,
+          "dance": 0.01,
+          "sales_related": 0.02,
+          "children_activity": 0.01,
+          "running": 0.01,
+          "exercise": 0.01,
+          "employment_related": 0.01
+        }
+      },
+      "photo": {
+        "url": "https://www.mlive.com/resizer/v2/NZPB2OAIYNGHPO7A3FR6IVOFII.jpg?auth=8e3fc4abf9bc448692258c38575adbb068b6e75c847b9149e60d92505423502f&smart=true&height=1200",
+        "alt": "Michigan State Police vehicle"
       }
     },
     {
@@ -213415,56 +214597,52 @@
     {
       "id": "michigan-retailers-optimistic-going-into-news-2026-11-27",
       "title": "Michigan retailers optimistic going into holiday shopping season",
-      "summary": "A new survey from the Michigan Retailers Association indicates that local retailers are optimistic about the holiday shopping season following a slow start to the fall. The data shows a growing consumer preference for experiential gifts, particularly among Gen Z, and predicts a 4.2% growth in retail sales compared to 2025.",
+      "summary": "Retailers across Michigan are expressing optimism as the holiday shopping season begins. The report highlights the current sentiment among business owners in the state.",
       "url": "https://www.michiganpublic.org/economy/2026-11-27/michigan-retailers-optimistic-going-into-holiday-shopping-season",
-      "publishedAt": "2026-11-27T00:00:00Z",
-      "addedAt": "2026-11-28T03:58:23-05:00",
+      "publishedAt": "2026-11-27T00:00:00-05:00",
+      "addedAt": "2026-11-29T04:09:51-05:00",
       "urgentLocal": false,
       "evidenceQuality": "reported",
       "entities": [
-        "Michigan Retailers Association",
-        "Vic Veda",
-        "National Retail Federation"
+        "Michigan"
       ],
       "locations": [
         "Michigan"
       ],
       "localityIndex": 4,
       "topics": [
-        "retail",
         "economy",
-        "holidays",
-        "shopping",
-        "consumer trends"
+        "retail",
+        "holidays"
       ],
       "source": {
         "name": "Steve Carmody",
-        "publication": "Michigan Radio (Michigan Public)"
+        "publication": "Michigan Public"
       },
       "scoring": {
         "signals": {
-          "funny": 0.03,
-          "distinctive": 0.09,
-          "eclectic": 0.1,
-          "technical_science": 0.04,
-          "artsy": 0.04,
-          "progressive": 0.23,
+          "funny": 0.04,
+          "distinctive": 0.07,
+          "eclectic": 0.07,
+          "technical_science": 0.03,
+          "artsy": 0.03,
+          "progressive": 0.07,
           "outdoors": 0.02,
           "theatre": 0.01,
           "live_music": 0.02,
           "live_comedy": 0.01,
-          "farmer_market": 0.02,
+          "farmer_market": 0.03,
           "sporting": 0.01,
-          "recurring": 0.37,
-          "craft_fair_shopping": 0.29,
-          "religious": 0.01,
+          "recurring": 0.56,
+          "craft_fair_shopping": 0.25,
+          "religious": 0.02,
           "large_venue": 0.04,
           "substance_recovery": 0.01,
           "popular_music_cover_band": 0.02,
-          "market_or_shop": 0.2,
+          "market_or_shop": 0.17,
           "punk_metal_or_rock": 0.01,
           "dance": 0.01,
-          "sales_related": 0.13,
+          "sales_related": 0.1,
           "children_activity": 0.02,
           "running": 0.01,
           "exercise": 0.01,
@@ -213472,7 +214650,7 @@
         }
       },
       "photo": {
-        "url": "https://npr.brightspotcdn.com/dims4/default/1b8defd/2147483647/strip/false/crop/5760x3840+0+0/resize/792x528!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F90%2Fbb%2Fce19bedc4b6b8bf115ae72054bdd%2Fadobestock-178568794.jpeg",
+        "url": "https://npr.brightspotcdn.com/dims4/default/e2ea8cf/2147483647/strip/true/crop/5760x3240+0+300/resize/480x270!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F90%2Fbb%2Fce19bedc4b6b8bf115ae72054bdd%2Fadobestock-178568794.jpeg",
         "alt": "Michigan retailers are optimistic going into the 2026 holiday shopping season."
       }
     },
@@ -218945,17 +220123,18 @@
     {
       "id": "michigan-state-parks-offer-outdoor-alter-news-2026-11-27",
       "title": "Michigan state parks offer outdoor alternative to Black Friday craze",
-      "summary": "Michigan state parks are being promoted as a quiet, outdoor alternative to the traditional Black Friday shopping frenzy. While the Department of Natural Resources previously offered free admission on the holiday, officials now emphasize the value of the annual state parks pass for year-round access.",
+      "summary": "Michigan state parks are being promoted as a quiet, outdoor alternative to the traditional Black Friday shopping frenzy. Officials from the Department of Natural Resources suggest that the annual state park pass provides a cost-effective way for families to enjoy nature during the holiday weekend.",
       "url": "https://www.michiganpublic.org/environment-climate-change/2026-11-27/michigan-state-parks-offer-outdoor-alternative-to-black-friday-craze",
       "publishedAt": "2026-11-27T06:00:00-05:00",
-      "addedAt": "2026-11-28T03:58:23-05:00",
+      "addedAt": "2026-11-29T04:09:51-05:00",
       "urgentLocal": false,
       "evidenceQuality": "reported",
       "entities": [
-        "Dustin Dwyer",
         "REI",
         "Michigan Department of Natural Resources",
-        "Tom Bissett"
+        "Tom Bissett",
+        "Dustin Dwyer",
+        "Michigan Public"
       ],
       "locations": [
         "Michigan",
@@ -218974,36 +220153,36 @@
       },
       "scoring": {
         "signals": {
-          "funny": 0.12,
-          "distinctive": 0.22,
+          "funny": 0.14,
+          "distinctive": 0.2,
           "eclectic": 0.17,
           "technical_science": 0.08,
           "artsy": 0.07,
-          "progressive": 0.35,
+          "progressive": 0.33,
           "outdoors": 0.94,
           "theatre": 0.01,
           "live_music": 0.02,
-          "live_comedy": 0.02,
+          "live_comedy": 0.01,
           "farmer_market": 0.02,
           "sporting": 0.02,
-          "recurring": 0.5,
+          "recurring": 0.47,
           "craft_fair_shopping": 0.05,
           "religious": 0.02,
           "large_venue": 0.04,
           "substance_recovery": 0.01,
           "popular_music_cover_band": 0.02,
-          "market_or_shop": 0.06,
-          "punk_metal_or_rock": 0.02,
+          "market_or_shop": 0.05,
+          "punk_metal_or_rock": 0.01,
           "dance": 0.01,
-          "sales_related": 0.31,
-          "children_activity": 0.05,
+          "sales_related": 0.37,
+          "children_activity": 0.12,
           "running": 0.02,
           "exercise": 0.03,
-          "employment_related": 0.02
+          "employment_related": 0.01
         }
       },
       "photo": {
-        "url": "https://npr.brightspotcdn.com/dims4/default/c0c5b95/2147483647/strip/true/crop/1510x849+0+142/resize/1200x675!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2b%2F05%2F6c3eb4734baa8ca03eb47e14ce39%2Fimg-4447.jpg",
+        "url": "https://npr.brightspotcdn.com/dims4/default/0f3ba2a/2147483647/strip/true/crop/1510x793+0+170/resize/1200x630!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2b%2F05%2F6c3eb4734baa8ca03eb47e14ce39%2Fimg-4447.jpg",
         "alt": "Hiking to the Little Sable Point Lighthouse at Silver Lake State Park."
       }
     },
@@ -234261,6 +235440,77 @@
       }
     },
     {
+      "id": "native-lawmaker-helps-native-candidate-m-news-2026-11-28",
+      "title": "Native lawmaker helps Native candidate make history",
+      "summary": "Rep. Sharice Davids of Kansas campaigned in Michigan to support Sean McCann, who has become the first Indigenous person to represent Michigan in the U.S. Congress. McCann, a citizen of the Citizen Potawatomi Nation, flipped Michigan's 4th Congressional District for the Democrats with a focus on engaging Indigenous communities and tribal leaders.",
+      "url": "https://michiganadvance.com/2026/11/28/native-lawmaker-helps-native-candidate-make-history/",
+      "publishedAt": "2026-11-28T09:00:00-05:00",
+      "addedAt": "2026-11-29T04:09:51-05:00",
+      "urgentLocal": false,
+      "evidenceQuality": "reported",
+      "entities": [
+        "Sean McCann",
+        "Sharice Davids",
+        "Citizen Potawatomi Nation",
+        "Ho-Chunk Nation",
+        "Pokagon Band",
+        "Match-e-be-nash-she-wish Band",
+        "Nottawaseppi Huron Band",
+        "Jason Smalley",
+        "U.S. Congress",
+        "ICT"
+      ],
+      "locations": [
+        "Michigan",
+        "Kansas"
+      ],
+      "localityIndex": 4,
+      "topics": [
+        "election 2026",
+        "indigenous affairs",
+        "politics",
+        "congress"
+      ],
+      "source": {
+        "name": "Amelia Schafer",
+        "publication": "Michigan Advance"
+      },
+      "scoring": {
+        "signals": {
+          "funny": 0.03,
+          "distinctive": 0.84,
+          "eclectic": 0.1,
+          "technical_science": 0.03,
+          "artsy": 0.03,
+          "progressive": 0.78,
+          "outdoors": 0.03,
+          "theatre": 0.01,
+          "live_music": 0.01,
+          "live_comedy": 0.01,
+          "farmer_market": 0.01,
+          "sporting": 0.01,
+          "recurring": 0.05,
+          "craft_fair_shopping": 0.02,
+          "religious": 0.02,
+          "large_venue": 0.1,
+          "substance_recovery": 0.01,
+          "popular_music_cover_band": 0.01,
+          "market_or_shop": 0.01,
+          "punk_metal_or_rock": 0.01,
+          "dance": 0.01,
+          "sales_related": 0.04,
+          "children_activity": 0.02,
+          "running": 0.01,
+          "exercise": 0.01,
+          "employment_related": 0.02
+        }
+      },
+      "photo": {
+        "url": "https://michiganadvance.com/wp-content/uploads/2026/11/Screenshot-2026-11-25-075815.png",
+        "alt": "Sean McCann and Sharice Davids posing for a photo during a meeting with tribal leaders."
+      }
+    },
+    {
       "id": "natural-american-cheese-a-midwest-compan-news-2026-10-12",
       "title": "Natural American cheese? A Midwest company has revamped the ooey gooey classic",
       "summary": "Sargento has developed a natural American cheese, hoping to give consumers classic melt without added ingredients.",
@@ -240090,6 +241340,72 @@
           "exercise": 0.01,
           "employment_related": 0.01
         }
+      }
+    },
+    {
+      "id": "no-25-ohio-state-routs-michigan-45-0-as-news-2026-11-28",
+      "title": "No. 25 Ohio State routs Michigan 45-0 as Jeremiah Smith sets Big Ten touchdown record",
+      "summary": "Ohio State's defense held Michigan to 150 yards and secured their largest victory margin ever over the Wolverines. Jeremiah Smith set a new Big Ten touchdown record during the game.",
+      "url": "https://www.michiganpublic.org/sports/2026-11-28/no-25-ohio-state-routs-michigan-45-0-as-jeremiah-smith-sets-big-ten-touchdown-record",
+      "publishedAt": "2026-11-28T00:00:00-05:00",
+      "addedAt": "2026-11-29T04:09:51-05:00",
+      "urgentLocal": false,
+      "evidenceQuality": "reported",
+      "entities": [
+        "Ohio State",
+        "Michigan",
+        "Khary Wilder",
+        "Bryce Underwood",
+        "Jeremiah Smith",
+        "Big Ten"
+      ],
+      "locations": [
+        "Columbus",
+        "Ohio"
+      ],
+      "localityIndex": 4,
+      "topics": [
+        "sports",
+        "football",
+        "ncaa"
+      ],
+      "source": {
+        "name": "The Associated Press",
+        "publication": "Michigan Public"
+      },
+      "scoring": {
+        "signals": {
+          "funny": 0.07,
+          "distinctive": 0.75,
+          "eclectic": 0.05,
+          "technical_science": 0.02,
+          "artsy": 0.03,
+          "progressive": 0.05,
+          "outdoors": 0.27,
+          "theatre": 0.01,
+          "live_music": 0.01,
+          "live_comedy": 0.01,
+          "farmer_market": 0.01,
+          "sporting": 0.99,
+          "recurring": 0.57,
+          "craft_fair_shopping": 0.01,
+          "religious": 0.02,
+          "large_venue": 0.97,
+          "substance_recovery": 0.01,
+          "popular_music_cover_band": 0.01,
+          "market_or_shop": 0.01,
+          "punk_metal_or_rock": 0.01,
+          "dance": 0.01,
+          "sales_related": 0.03,
+          "children_activity": 0.02,
+          "running": 0.01,
+          "exercise": 0.01,
+          "employment_related": 0.01
+        }
+      },
+      "photo": {
+        "url": "https://npr.brightspotcdn.com/dims4/default/ac04464/2147483647/strip/true/crop/5010x2825+0+515/resize/610x344!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F01%2Fe8%2F7a6478ac449f97f8dd5a04ca1a0b%2Fmichigan-ohio-st-football-26332758336406.jpg",
+        "alt": "Ohio State defensive lineman Khary Wilder, left, celebrates sacking Michigan quarterback Bryce Underwood during the second half of an NCAA college football game, Saturday, Nov. 28, 2026, in Columbus, Ohio."
       }
     },
     {
@@ -247467,19 +248783,23 @@
     {
       "id": "opinion-things-to-do-while-home-over-tha-news-2026-11-26",
       "title": "Opinion: Things to do while home over Thanksgiving break",
-      "summary": "A guide offering suggestions for activities to enjoy during the Thanksgiving holiday break.",
+      "summary": "A guide offering suggestions for activities to enjoy during the Thanksgiving break. The article provides various ideas for students and residents to stay occupied while at home.",
       "url": "https://www.easternecho.com/article/2026/11/opinion-things-to-do-while-home-over-thanksgiving-break",
       "publishedAt": "2026-11-26T00:00:00-05:00",
-      "addedAt": "2026-11-28T03:58:23-05:00",
+      "addedAt": "2026-11-29T04:09:51-05:00",
       "urgentLocal": false,
       "evidenceQuality": "opinion",
-      "entities": [],
-      "locations": [],
+      "entities": [
+        "Lelaina MacDonald"
+      ],
+      "locations": [
+        "Ypsilanti, MI"
+      ],
       "localityIndex": 2,
       "topics": [
-        "lifestyle",
         "thanksgiving",
-        "holidays"
+        "lifestyle",
+        "opinion"
       ],
       "source": {
         "name": "Lelaina MacDonald",
@@ -247487,19 +248807,19 @@
       },
       "scoring": {
         "signals": {
-          "funny": 0.47,
-          "distinctive": 0.06,
-          "eclectic": 0.12,
+          "funny": 0.41,
+          "distinctive": 0.07,
+          "eclectic": 0.17,
           "technical_science": 0.04,
           "artsy": 0.16,
-          "progressive": 0.07,
+          "progressive": 0.09,
           "outdoors": 0.07,
-          "theatre": 0.01,
+          "theatre": 0.02,
           "live_music": 0.02,
           "live_comedy": 0.02,
           "farmer_market": 0.03,
           "sporting": 0.02,
-          "recurring": 0.23,
+          "recurring": 0.2,
           "craft_fair_shopping": 0.03,
           "religious": 0.03,
           "large_venue": 0.04,
@@ -247509,15 +248829,15 @@
           "punk_metal_or_rock": 0.02,
           "dance": 0.02,
           "sales_related": 0.05,
-          "children_activity": 0.1,
+          "children_activity": 0.08,
           "running": 0.02,
-          "exercise": 0.02,
+          "exercise": 0.03,
           "employment_related": 0.02
         }
       },
       "photo": {
-        "url": "https://snworksceo.imgix.net/emu/64a3ad6b-49cc-42f2-b6d4-8c907a3797ce.sized-1000x1000.jpg?w=1500&ar=16%3A9&fit=crop&crop=faces&facepad=3&auto=format",
-        "alt": "Fall leaves and a tire swing"
+        "url": "https://d2c076l7bqbhhm.cloudfront.net/9f0fc8d75963ebbda63eb514bcfb6348/dist/img/fb-hidden-icon.png",
+        "alt": "The Eastern Echo"
       }
     },
     {
@@ -276246,28 +277566,33 @@
     {
       "id": "scarred-identity-spotlights-creative-exp-news-2026-11-27",
       "title": "'Scarred Identity' spotlights creative expressions of women in prison",
-      "summary": "The College in Prison program at Eastern Michigan University has launched a creative writing exhibition titled \"Scarred Identity.\" The project is a partnership with IHM Sisters and YpsiWrites.",
+      "summary": "The Eastern Michigan University College in Prison program has launched 'Scarred Identity,' a creative writing exhibition featuring work by incarcerated students at the Women's Huron Valley Correctional Facility. The exhibition, which debuted at IHM Sisters in Monroe, serves as a platform for students to share their voices and includes a tribute to late writing club member Zella Hoath.",
       "url": "https://www.easternecho.com/article/2026/11/scarred-identity-spotlights-creative-expressions-of-women-in-prison",
-      "publishedAt": "2026-11-27T00:00:00-05:00",
-      "addedAt": "2026-11-28T03:58:23-05:00",
+      "publishedAt": "2026-11-27T08:00:00-05:00",
+      "addedAt": "2026-11-29T04:09:51-05:00",
       "urgentLocal": false,
       "evidenceQuality": "reported",
       "entities": [
-        "Shirikiana Draper",
-        "Angela Fisher",
         "Eastern Michigan University",
+        "College in Prison program",
         "IHM Sisters",
-        "YpsiWrites"
+        "YpsiWrites",
+        "Women's Huron Valley Correctional Facility",
+        "Christine Hume",
+        "Zella Hoath",
+        "The Eastern Echo"
       ],
       "locations": [
-        "Monroe, MI",
-        "Ypsilanti, MI"
+        "Ypsilanti, MI",
+        "Monroe, MI"
       ],
       "localityIndex": 2,
       "topics": [
-        "arts",
         "education",
-        "prison reform"
+        "arts",
+        "prison reform",
+        "creative writing",
+        "community"
       ],
       "source": {
         "name": "Katherine Tatomir",
@@ -276275,37 +277600,37 @@
       },
       "scoring": {
         "signals": {
-          "funny": 0.05,
-          "distinctive": 0.77,
-          "eclectic": 0.35,
-          "technical_science": 0.05,
+          "funny": 0.04,
+          "distinctive": 0.8,
+          "eclectic": 0.29,
+          "technical_science": 0.04,
           "artsy": 0.98,
           "progressive": 0.9,
           "outdoors": 0.02,
-          "theatre": 0.04,
-          "live_music": 0.02,
+          "theatre": 0.03,
+          "live_music": 0.01,
           "live_comedy": 0.02,
-          "farmer_market": 0.02,
+          "farmer_market": 0.01,
           "sporting": 0.01,
-          "recurring": 0.12,
-          "craft_fair_shopping": 0.03,
-          "religious": 0.06,
-          "large_venue": 0.04,
+          "recurring": 0.11,
+          "craft_fair_shopping": 0.02,
+          "religious": 0.07,
+          "large_venue": 0.03,
           "substance_recovery": 0.02,
           "popular_music_cover_band": 0.02,
           "market_or_shop": 0.02,
-          "punk_metal_or_rock": 0.02,
+          "punk_metal_or_rock": 0.01,
           "dance": 0.02,
-          "sales_related": 0.09,
+          "sales_related": 0.06,
           "children_activity": 0.02,
           "running": 0.01,
-          "exercise": 0.02,
-          "employment_related": 0.03
+          "exercise": 0.01,
+          "employment_related": 0.02
         }
       },
       "photo": {
-        "url": "https://snworksceo.imgix.net/emu/77c712cb-2360-4bd9-9697-d65552419d00.sized-1000x1000.jpg?w=1500&ar=16%3A9&fit=crop&crop=faces&facepad=3&auto=format",
-        "alt": "Shirikiana Draper poses next to student Angela Fisher's writing piece at the opening of Scarred Identity, the creative writing exhibition of EMU's College in Prison program."
+        "url": "https://snworksceo.imgix.net/emu/77c712cb-2360-4bd9-9697-d65552419d00.sized-1000x1000.jpg?w=800&h=600",
+        "alt": "Scarred Identity exhibition"
       }
     },
     {
@@ -281686,10 +283011,10 @@
     {
       "id": "sheronda-rogers-shares-her-unexpected-lo-news-2026-11-19",
       "title": "Sheronda Rogers Shares her Unexpected Love for Driving Public Buses for The Ride",
-      "summary": "Sheronda Rogers discusses her experience driving public buses for The Ride in Ann Arbor. She balances her demanding job with a morning prayer routine for safety and peace.",
+      "summary": "Sheronda Rogers discusses her experience driving public buses for The Ride in Ann Arbor. She balances her professional responsibilities with a personal morning prayer routine.",
       "url": "https://chscommunicator.com/114550/features/2026/11/through-hesitance-and-confidence/",
       "publishedAt": "2026-11-19T00:00:00-05:00",
-      "addedAt": "2026-11-28T03:58:23-05:00",
+      "addedAt": "2026-11-29T04:09:51-05:00",
       "urgentLocal": false,
       "evidenceQuality": "reported",
       "entities": [
@@ -281712,32 +283037,32 @@
       },
       "scoring": {
         "signals": {
-          "funny": 0.16,
-          "distinctive": 0.36,
-          "eclectic": 0.15,
-          "technical_science": 0.12,
-          "artsy": 0.09,
-          "progressive": 0.21,
-          "outdoors": 0.03,
+          "funny": 0.27,
+          "distinctive": 0.3,
+          "eclectic": 0.31,
+          "technical_science": 0.72,
+          "artsy": 0.47,
+          "progressive": 0.25,
+          "outdoors": 0.09,
           "theatre": 0.02,
           "live_music": 0.02,
           "live_comedy": 0.02,
           "farmer_market": 0.02,
-          "sporting": 0.02,
-          "recurring": 0.17,
-          "craft_fair_shopping": 0.02,
-          "religious": 0.05,
-          "large_venue": 0.04,
-          "substance_recovery": 0.02,
+          "sporting": 0.06,
+          "recurring": 0.34,
+          "craft_fair_shopping": 0.03,
+          "religious": 0.03,
+          "large_venue": 0.05,
+          "substance_recovery": 0.01,
           "popular_music_cover_band": 0.02,
           "market_or_shop": 0.02,
           "punk_metal_or_rock": 0.02,
-          "dance": 0.02,
-          "sales_related": 0.05,
-          "children_activity": 0.03,
+          "dance": 0.03,
+          "sales_related": 0.04,
+          "children_activity": 0.04,
           "running": 0.02,
-          "exercise": 0.02,
-          "employment_related": 0.04
+          "exercise": 0.04,
+          "employment_related": 0.03
         }
       },
       "photo": {
@@ -284660,6 +285985,66 @@
       "photo": {
         "url": "https://npr.brightspotcdn.com/dims4/default/1ff0ad3/2147483647/strip/true/crop/1920x1008+0+136/resize/1200x630!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcc%2F9d%2Ff76b87cb4747992ae71d22b76dc6%2Fpexels-gustavo-fring-6284998.jpg",
         "alt": "A man in a brown jacket holds wrapped gifts near a spruce tree in a winter setting."
+      }
+    },
+    {
+      "id": "small-business-saturday-trend-has-big-be-news-2026-11-28",
+      "title": "Small business Saturday trend has big benefits for Michigan economy, group says",
+      "summary": "The Small Business Association of Michigan reports that shopping at small businesses helps keep more money within local communities. The trend is highlighted as having significant positive impacts on the state's economy.",
+      "url": "https://www.michiganpublic.org/economy/2026-11-28/small-business-saturday-trend-has-big-benefits-for-michigan-economy-group-says",
+      "publishedAt": "2026-11-28T00:00:00-05:00",
+      "addedAt": "2026-11-29T04:09:51-05:00",
+      "urgentLocal": false,
+      "evidenceQuality": "reported",
+      "entities": [
+        "Small Business Association of Michigan"
+      ],
+      "locations": [
+        "Michigan"
+      ],
+      "localityIndex": 4,
+      "topics": [
+        "economy",
+        "small business",
+        "shopping"
+      ],
+      "source": {
+        "name": "Dustin Dwyer",
+        "publication": "Michigan Public"
+      },
+      "scoring": {
+        "signals": {
+          "funny": 0.03,
+          "distinctive": 0.09,
+          "eclectic": 0.09,
+          "technical_science": 0.03,
+          "artsy": 0.05,
+          "progressive": 0.24,
+          "outdoors": 0.02,
+          "theatre": 0.02,
+          "live_music": 0.02,
+          "live_comedy": 0.01,
+          "farmer_market": 0.05,
+          "sporting": 0.01,
+          "recurring": 0.63,
+          "craft_fair_shopping": 0.47,
+          "religious": 0.02,
+          "large_venue": 0.05,
+          "substance_recovery": 0.01,
+          "popular_music_cover_band": 0.02,
+          "market_or_shop": 0.4,
+          "punk_metal_or_rock": 0.02,
+          "dance": 0.02,
+          "sales_related": 0.36,
+          "children_activity": 0.02,
+          "running": 0.01,
+          "exercise": 0.01,
+          "employment_related": 0.03
+        }
+      },
+      "photo": {
+        "url": "https://npr.brightspotcdn.com/dims4/default/4229621/2147483647/strip/true/crop/4032x2246+0+389/resize/280x156!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fb0%2F89%2Fc27cc2764cbf91f1f9b28fa4aa6d%2Fimg-1269.jpg",
+        "alt": "a wall of jewelry hangs on a black wall."
       }
     },
     {
@@ -305786,6 +307171,67 @@
       }
     },
     {
+      "id": "the-echo-q-a-series-zachary-lewis-focuse-news-2026-11-28",
+      "title": "The Echo Q&A Series: Zachary Lewis focuses on the competitive side of gaming",
+      "summary": "The Eastern Echo interviews Zachary Lewis, the esports coordinator for Eastern Michigan University. The discussion centers on the competitive landscape of collegiate gaming.",
+      "url": "https://www.easternecho.com/article/2026/11/the-echo-q-a-series-zachary-lewis-focuses-on-the-competitive-side-of-gaming",
+      "publishedAt": "2026-11-28T00:00:00-05:00",
+      "addedAt": "2026-11-29T04:09:51-05:00",
+      "urgentLocal": false,
+      "evidenceQuality": "reported",
+      "entities": [
+        "Eastern Michigan University",
+        "Zachary Lewis"
+      ],
+      "locations": [
+        "Ypsilanti"
+      ],
+      "localityIndex": 2,
+      "topics": [
+        "esports",
+        "gaming",
+        "education"
+      ],
+      "source": {
+        "name": "Jan Hernandez",
+        "publication": "Eastern Echo"
+      },
+      "scoring": {
+        "signals": {
+          "funny": 0.12,
+          "distinctive": 0.22,
+          "eclectic": 0.19,
+          "technical_science": 0.46,
+          "artsy": 0.12,
+          "progressive": 0.26,
+          "outdoors": 0.02,
+          "theatre": 0.02,
+          "live_music": 0.02,
+          "live_comedy": 0.02,
+          "farmer_market": 0.01,
+          "sporting": 0.15,
+          "recurring": 0.82,
+          "craft_fair_shopping": 0.02,
+          "religious": 0.02,
+          "large_venue": 0.07,
+          "substance_recovery": 0.01,
+          "popular_music_cover_band": 0.02,
+          "market_or_shop": 0.02,
+          "punk_metal_or_rock": 0.02,
+          "dance": 0.02,
+          "sales_related": 0.07,
+          "children_activity": 0.03,
+          "running": 0.02,
+          "exercise": 0.01,
+          "employment_related": 0.04
+        }
+      },
+      "photo": {
+        "url": "https://snworksceo.imgix.net/emu/1286e7e3-e888-4882-af54-06fd0df52ee9.sized-1000x1000.jpg?w=1500&ar=16%3A9&fit=crop&crop=faces&facepad=3&auto=format",
+        "alt": "Esports gaming lounge"
+      }
+    },
+    {
       "id": "the-economy-propelled-democrats-to-victo-news-2026-11-06",
       "title": "The economy propelled Democrats to victory. What can they actually do about it?",
       "summary": "Following recent election results, political analysts discuss the legislative and economic challenges facing the Democratic party.",
@@ -307209,6 +308655,67 @@
       "photo": {
         "url": "https://chscommunicator.com/wp-content/uploads/2026/11/Screenshot-2026-10-30-at-9.37.38-AM-900x1200.png",
         "alt": "An image of the coffee sold at Curious."
+      }
+    },
+    {
+      "id": "the-law-didn-t-do-anything-protesters-re-news-2026-11-28",
+      "title": "‘The law didn’t do anything.’ Protesters resume usual posts outside Ann Arbor synagogue",
+      "summary": "A new Ann Arbor ordinance intended to protect places of worship from harassment went into effect this week. Despite the new law, protesters continued their demonstrations outside the Beth Israel Congregation on Saturday, Nov. 28.",
+      "url": "https://www.mlive.com/news/ann-arbor/2026/11/the-law-didnt-do-anything-protesters-resume-usual-posts-outside-ann-arbor-synagogue.html",
+      "publishedAt": "2026-11-28T00:00:00-05:00",
+      "addedAt": "2026-11-29T04:09:51-05:00",
+      "urgentLocal": false,
+      "evidenceQuality": "reported",
+      "entities": [
+        "Beth Israel Congregation"
+      ],
+      "locations": [
+        "Ann Arbor, MI"
+      ],
+      "localityIndex": 2,
+      "topics": [
+        "protest",
+        "law",
+        "religion",
+        "local government"
+      ],
+      "source": {
+        "name": "Ryan Stanton",
+        "publication": "MLive / The Ann Arbor News"
+      },
+      "scoring": {
+        "signals": {
+          "funny": 0.03,
+          "distinctive": 0.35,
+          "eclectic": 0.15,
+          "technical_science": 0.03,
+          "artsy": 0.04,
+          "progressive": 0.49,
+          "outdoors": 0.57,
+          "theatre": 0.02,
+          "live_music": 0.01,
+          "live_comedy": 0.01,
+          "farmer_market": 0.02,
+          "sporting": 0.01,
+          "recurring": 0.74,
+          "craft_fair_shopping": 0.02,
+          "religious": 0.05,
+          "large_venue": 0.03,
+          "substance_recovery": 0.01,
+          "popular_music_cover_band": 0.01,
+          "market_or_shop": 0.01,
+          "punk_metal_or_rock": 0.02,
+          "dance": 0.01,
+          "sales_related": 0.02,
+          "children_activity": 0.02,
+          "running": 0.01,
+          "exercise": 0.01,
+          "employment_related": 0.02
+        }
+      },
+      "photo": {
+        "url": "https://www.mlive.com/resizer/v2/XUV7KGXFYNDFJNFBZCMKJONSVE.jpeg?auth=0c6e928e979e2bc7aaf5ddc1b9b06d878c8d1307cc8c7c2b912ffb652c00173b&smart=true&height=1200",
+        "alt": "Protesters outside Beth Israel Congregation"
       }
     },
     {
@@ -311532,10 +313039,10 @@
     {
       "id": "the-style-cycle-news-2026-11-13",
       "title": "The Style Cycle",
-      "summary": "A feature on student fashion and style trends observed at the University of Michigan undergraduate library.",
+      "summary": "A feature on student fashion trends observed at the University of Michigan undergraduate library.",
       "url": "https://chscommunicator.com/114361/features/2026/11/the-style-cycle/",
       "publishedAt": "2026-11-13T00:00:00-05:00",
-      "addedAt": "2026-11-28T03:58:23-05:00",
+      "addedAt": "2026-11-29T04:09:51-05:00",
       "urgentLocal": false,
       "evidenceQuality": "reported",
       "entities": [
@@ -311549,41 +313056,41 @@
       "localityIndex": 2,
       "topics": [
         "fashion",
-        "lifestyle",
-        "students"
+        "student life",
+        "trends"
       ],
       "source": {
-        "name": "Sadie Jacobson, Oliver Swinko",
+        "name": "Sadie Jacobson and Oliver Swinko",
         "publication": "The Communicator"
       },
       "scoring": {
         "signals": {
-          "funny": 0.43,
-          "distinctive": 0.17,
-          "eclectic": 0.2,
-          "technical_science": 0.05,
-          "artsy": 0.65,
-          "progressive": 0.26,
-          "outdoors": 0.03,
+          "funny": 0.27,
+          "distinctive": 0.3,
+          "eclectic": 0.31,
+          "technical_science": 0.72,
+          "artsy": 0.47,
+          "progressive": 0.25,
+          "outdoors": 0.09,
           "theatre": 0.02,
           "live_music": 0.02,
           "live_comedy": 0.02,
           "farmer_market": 0.02,
-          "sporting": 0.02,
-          "recurring": 0.28,
+          "sporting": 0.06,
+          "recurring": 0.34,
           "craft_fair_shopping": 0.03,
-          "religious": 0.02,
+          "religious": 0.03,
           "large_venue": 0.05,
-          "substance_recovery": 0.02,
-          "popular_music_cover_band": 0.03,
-          "market_or_shop": 0.03,
-          "punk_metal_or_rock": 0.03,
-          "dance": 0.02,
-          "sales_related": 0.06,
-          "children_activity": 0.02,
-          "running": 0.01,
-          "exercise": 0.02,
-          "employment_related": 0.02
+          "substance_recovery": 0.01,
+          "popular_music_cover_band": 0.02,
+          "market_or_shop": 0.02,
+          "punk_metal_or_rock": 0.02,
+          "dance": 0.03,
+          "sales_related": 0.04,
+          "children_activity": 0.04,
+          "running": 0.02,
+          "exercise": 0.04,
+          "employment_related": 0.03
         }
       },
       "photo": {
@@ -314894,7 +316401,7 @@
       "summary": "A profile of University of Michigan photographer Dieu-Nalio Chery, who has pursued photography since childhood. The article explores his dedication to his craft and his perspective as a journalist.",
       "url": "https://chscommunicator.com/114390/features/2026/11/through-the-camera-lens-with-dieu-nalio-chery/",
       "publishedAt": "2026-11-17T00:00:00-05:00",
-      "addedAt": "2026-11-28T03:58:23-05:00",
+      "addedAt": "2026-11-29T04:09:51-05:00",
       "urgentLocal": false,
       "evidenceQuality": "reported",
       "entities": [
@@ -314911,37 +316418,37 @@
         "profiles"
       ],
       "source": {
-        "name": "Oliver Skerlos, Zia Walker",
+        "name": "Oliver Skerlos and Zia Walker",
         "publication": "The Communicator"
       },
       "scoring": {
         "signals": {
-          "funny": 0.07,
-          "distinctive": 0.24,
-          "eclectic": 0.16,
-          "technical_science": 0.54,
-          "artsy": 0.85,
+          "funny": 0.27,
+          "distinctive": 0.3,
+          "eclectic": 0.31,
+          "technical_science": 0.72,
+          "artsy": 0.47,
           "progressive": 0.25,
-          "outdoors": 0.03,
+          "outdoors": 0.09,
           "theatre": 0.02,
           "live_music": 0.02,
           "live_comedy": 0.02,
           "farmer_market": 0.02,
-          "sporting": 0.01,
-          "recurring": 0.14,
-          "craft_fair_shopping": 0.02,
-          "religious": 0.02,
+          "sporting": 0.06,
+          "recurring": 0.34,
+          "craft_fair_shopping": 0.03,
+          "religious": 0.03,
           "large_venue": 0.05,
-          "substance_recovery": 0.02,
+          "substance_recovery": 0.01,
           "popular_music_cover_band": 0.02,
           "market_or_shop": 0.02,
           "punk_metal_or_rock": 0.02,
-          "dance": 0.02,
-          "sales_related": 0.06,
-          "children_activity": 0.03,
+          "dance": 0.03,
+          "sales_related": 0.04,
+          "children_activity": 0.04,
           "running": 0.02,
-          "exercise": 0.01,
-          "employment_related": 0.02
+          "exercise": 0.04,
+          "employment_related": 0.03
         }
       },
       "photo": {
@@ -317541,6 +319048,73 @@
       "photo": {
         "url": "https://substackcdn.com/image/fetch/$s_!gvFh!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F09242323-c9bb-4e46-b000-145301c7f836_1080x1080.png",
         "alt": "Treasurer Bob Doroshewitz"
+      }
+    },
+    {
+      "id": "treating-homelessness-as-a-crime-doesn-t-news-2026-11-27",
+      "title": "Treating homelessness as a crime doesn’t work",
+      "summary": "The Michigan League for Public Policy argues that criminalizing homelessness is ineffective and fails to address the underlying economic causes of housing instability. The commentary calls for increased investment in affordable housing and supportive services rather than punitive measures.",
+      "url": "https://michiganadvance.com/2026/11/27/treating-homelessness-as-a-crime-doesnt-work/",
+      "publishedAt": "2026-11-27T07:00:00-05:00",
+      "addedAt": "2026-11-29T04:09:51-05:00",
+      "urgentLocal": false,
+      "evidenceQuality": "opinion",
+      "entities": [
+        "Michigan League for Public Policy",
+        "U.S. Supreme Court",
+        "Lansing City Council"
+      ],
+      "locations": [
+        "Michigan",
+        "Detroit",
+        "Owosso",
+        "Lansing"
+      ],
+      "localityIndex": 3,
+      "topics": [
+        "homelessness",
+        "housing",
+        "social policy",
+        "criminal justice",
+        "poverty"
+      ],
+      "source": {
+        "name": "Julie Cassidy",
+        "publication": "Michigan Advance"
+      },
+      "scoring": {
+        "signals": {
+          "funny": 0.02,
+          "distinctive": 0.09,
+          "eclectic": 0.15,
+          "technical_science": 0.04,
+          "artsy": 0.04,
+          "progressive": 0.87,
+          "outdoors": 0.02,
+          "theatre": 0.02,
+          "live_music": 0.01,
+          "live_comedy": 0.02,
+          "farmer_market": 0.02,
+          "sporting": 0.01,
+          "recurring": 0.13,
+          "craft_fair_shopping": 0.02,
+          "religious": 0.02,
+          "large_venue": 0.05,
+          "substance_recovery": 0.02,
+          "popular_music_cover_band": 0.02,
+          "market_or_shop": 0.02,
+          "punk_metal_or_rock": 0.02,
+          "dance": 0.01,
+          "sales_related": 0.04,
+          "children_activity": 0.02,
+          "running": 0.01,
+          "exercise": 0.01,
+          "employment_related": 0.02
+        }
+      },
+      "photo": {
+        "url": "https://michiganadvance.com/wp-content/uploads/2026/06/IMG_3316-1536x1081.jpg",
+        "alt": "Man sleeping on the street outside the Fort Cass People Mover Station in Detroit, Michigan in June 2026"
       }
     },
     {
@@ -343126,10 +344700,10 @@
     {
       "id": "what-s-in-your-bag-news-2026-11-16",
       "title": "What’s in Your Bag?",
-      "summary": "An exploration of student backpack choices and personalization. The article highlights how students select bags that reflect their personal style and functional needs.",
+      "summary": "An exploration of student style through the lens of their backpacks. The piece highlights how students personalize their bags to reflect their individual personalities.",
       "url": "https://chscommunicator.com/114322/features/2026/11/whats-in-your-bag/",
       "publishedAt": "2026-11-16T00:00:00-05:00",
-      "addedAt": "2026-11-28T03:58:23-05:00",
+      "addedAt": "2026-11-29T04:09:51-05:00",
       "urgentLocal": false,
       "evidenceQuality": "reported",
       "entities": [
@@ -343140,42 +344714,42 @@
       ],
       "localityIndex": 2,
       "topics": [
-        "lifestyle",
-        "students",
-        "fashion"
+        "fashion",
+        "student life",
+        "personal style"
       ],
       "source": {
-        "name": "Rosemary Churchville, Luke Gery",
+        "name": "Rosemary Churchville and Luke Gery",
         "publication": "The Communicator"
       },
       "scoring": {
         "signals": {
-          "funny": 0.36,
-          "distinctive": 0.12,
-          "eclectic": 0.21,
-          "technical_science": 0.05,
-          "artsy": 0.45,
-          "progressive": 0.15,
-          "outdoors": 0.03,
+          "funny": 0.27,
+          "distinctive": 0.3,
+          "eclectic": 0.31,
+          "technical_science": 0.72,
+          "artsy": 0.47,
+          "progressive": 0.25,
+          "outdoors": 0.09,
           "theatre": 0.02,
           "live_music": 0.02,
           "live_comedy": 0.02,
           "farmer_market": 0.02,
-          "sporting": 0.02,
-          "recurring": 0.18,
-          "craft_fair_shopping": 0.07,
-          "religious": 0.02,
-          "large_venue": 0.06,
+          "sporting": 0.06,
+          "recurring": 0.34,
+          "craft_fair_shopping": 0.03,
+          "religious": 0.03,
+          "large_venue": 0.05,
           "substance_recovery": 0.01,
-          "popular_music_cover_band": 0.03,
-          "market_or_shop": 0.04,
-          "punk_metal_or_rock": 0.03,
-          "dance": 0.02,
-          "sales_related": 0.12,
-          "children_activity": 0.08,
+          "popular_music_cover_band": 0.02,
+          "market_or_shop": 0.02,
+          "punk_metal_or_rock": 0.02,
+          "dance": 0.03,
+          "sales_related": 0.04,
+          "children_activity": 0.04,
           "running": 0.02,
-          "exercise": 0.02,
-          "employment_related": 0.02
+          "exercise": 0.04,
+          "employment_related": 0.03
         }
       },
       "photo": {
@@ -352481,66 +354055,63 @@
     {
       "id": "why-university-of-michigan-could-owe-tre-news-2026-11-24",
       "title": "Why University of Michigan could owe Trev Alberts $17.2M after backing out of AD hiring",
-      "summary": "The University of Michigan faces a potential $17.2 million financial dispute with Trev Alberts after withdrawing from an agreement to hire him as athletic director. The conflict hinges on whether the university's decision to terminate the memorandum of understanding due to a failed background check constitutes a termination for cause or a breach of contract.",
+      "summary": "The University of Michigan faces a potential $17.2 million payout after reversing its decision to hire Trev Alberts as athletic director. The situation raises legal questions regarding the enforceability of the previously agreed-upon contract.",
       "url": "https://www.clickondetroit.com/news/local/2026/11/24/why-university-of-michigan-could-owe-trev-alberts-172m-after-backing-out-of-ad-hiring/",
       "publishedAt": "2026-11-24T00:00:00Z",
-      "addedAt": "2026-11-26T03:17:06-05:00",
+      "addedAt": "2026-11-29T04:09:51-05:00",
       "urgentLocal": false,
       "evidenceQuality": "reported",
       "entities": [
         "University of Michigan",
-        "Trev Alberts",
-        "Texas A&M"
+        "Trev Alberts"
       ],
       "locations": [
-        "Ann Arbor",
-        "Ypsilanti",
-        "Michigan"
+        "Ann Arbor"
       ],
       "localityIndex": 2,
       "topics": [
-        "sports",
         "university of michigan",
-        "legal dispute",
-        "hiring",
-        "contracts"
+        "sports",
+        "legal",
+        "hiring"
       ],
       "source": {
-        "name": "All About Ann Arbor (WDIV ClickOnDetroit)"
+        "name": "All About Ann Arbor (WDIV ClickOnDetroit)",
+        "publication": "All About Ann Arbor"
       },
       "scoring": {
         "signals": {
-          "funny": 0.02,
-          "distinctive": 0.45,
-          "eclectic": 0.08,
-          "technical_science": 0.03,
-          "artsy": 0.02,
-          "progressive": 0.06,
-          "outdoors": 0.01,
-          "theatre": 0.01,
-          "live_music": 0.01,
-          "live_comedy": 0.01,
-          "farmer_market": 0.01,
-          "sporting": 0.02,
-          "recurring": 0.03,
-          "craft_fair_shopping": 0.01,
-          "religious": 0.01,
-          "large_venue": 0.04,
-          "substance_recovery": 0.01,
-          "popular_music_cover_band": 0.01,
-          "market_or_shop": 0.01,
-          "punk_metal_or_rock": 0.01,
-          "dance": 0.01,
-          "sales_related": 0.03,
-          "children_activity": 0.01,
-          "running": 0.01,
-          "exercise": 0.01,
-          "employment_related": 0.04
+          "funny": 0.14,
+          "distinctive": 0.53,
+          "eclectic": 0.26,
+          "technical_science": 0.1,
+          "artsy": 0.47,
+          "progressive": 0.29,
+          "outdoors": 0.1,
+          "theatre": 0.02,
+          "live_music": 0.02,
+          "live_comedy": 0.02,
+          "farmer_market": 0.03,
+          "sporting": 0.05,
+          "recurring": 0.1,
+          "craft_fair_shopping": 0.03,
+          "religious": 0.03,
+          "large_venue": 0.16,
+          "substance_recovery": 0.02,
+          "popular_music_cover_band": 0.03,
+          "market_or_shop": 0.03,
+          "punk_metal_or_rock": 0.02,
+          "dance": 0.02,
+          "sales_related": 0.07,
+          "children_activity": 0.05,
+          "running": 0.03,
+          "exercise": 0.02,
+          "employment_related": 0.08
         }
       },
       "photo": {
-        "url": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/AJUA6NQSKFB6BLLYR2NNB3B4IQ.jpg?api_key=clickondetroit_06f87fefb2123598",
-        "alt": "Trev Alberts"
+        "url": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/MAMLMDJYWFFP7JLSLR43K5X5DI.jpg?api_key=clickondetroit_06f87fefb2123598",
+        "alt": "University of Michigan logo"
       }
     },
     {
@@ -358426,18 +359997,14 @@
     {
       "id": "ypsi-artisans-holiday-market-finding-way-news-2026-11-27",
       "title": "Ypsi Artisans Holiday Market finding ways to help local vendors succeed",
-      "summary": "The Ypsi Freighthouse in Ypsilanti’s Depot Town is hosting the Ypsi Artisans Holiday Market to connect local vendors and nonprofits with the community during Small Business Saturday. Market creator Angela Scott is working to support vendors following the introduction of a new registration fee required to use the venue.",
+      "summary": "The Ypsi Freighthouse in Ypsilanti is hosting the Ypsi Artisans Holiday Market, providing a space for local vendors and nonprofits to connect with the community during Small Business Saturday. Ana Longoria reports on the event's efforts to support local success.",
       "url": "https://www.wemu.org/wemu-news/2026-11-27/ypsi-artisans-holiday-market-finding-ways-to-help-local-vendors-succeed",
-      "publishedAt": "2026-11-27T08:46:00-05:00",
-      "addedAt": "2026-11-28T03:58:23-05:00",
+      "publishedAt": "2026-11-27T00:00:00-05:00",
+      "addedAt": "2026-11-29T04:09:51-05:00",
       "urgentLocal": false,
       "evidenceQuality": "reported",
       "entities": [
-        "Ypsi Artisans Holiday Market",
-        "Ypsi Freighthouse",
-        "Angela Scott",
-        "Ana Longoria",
-        "WEMU"
+        "Ypsi Freighthouse"
       ],
       "locations": [
         "Ypsilanti",
@@ -358446,46 +360013,46 @@
       "localityIndex": 2,
       "topics": [
         "small business",
-        "holiday market",
-        "local economy",
-        "community events"
+        "holiday",
+        "market",
+        "community"
       ],
       "source": {
         "name": "Ana Longoria",
-        "publication": "WEMU 89.1 FM"
+        "publication": "WEMU News"
       },
       "scoring": {
         "signals": {
           "funny": 0.1,
           "distinctive": 0.31,
-          "eclectic": 0.2,
-          "technical_science": 0.14,
-          "artsy": 0.86,
-          "progressive": 0.53,
+          "eclectic": 0.22,
+          "technical_science": 0.11,
+          "artsy": 0.87,
+          "progressive": 0.51,
           "outdoors": 0.06,
           "theatre": 0.02,
           "live_music": 0.03,
           "live_comedy": 0.02,
           "farmer_market": 0.06,
           "sporting": 0.01,
-          "recurring": 0.21,
+          "recurring": 0.25,
           "craft_fair_shopping": 0.97,
           "religious": 0.02,
           "large_venue": 0.07,
           "substance_recovery": 0.01,
-          "popular_music_cover_band": 0.02,
-          "market_or_shop": 0.97,
+          "popular_music_cover_band": 0.03,
+          "market_or_shop": 0.96,
           "punk_metal_or_rock": 0.02,
           "dance": 0.02,
-          "sales_related": 0.26,
-          "children_activity": 0.05,
+          "sales_related": 0.33,
+          "children_activity": 0.04,
           "running": 0.01,
           "exercise": 0.01,
           "employment_related": 0.03
         }
       },
       "photo": {
-        "url": "https://npr.brightspotcdn.com/dims4/default/120efe2/2147483647/strip/true/crop/3024x1701+0+1166/resize/1200x675!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb7%2Fc9%2Fa14c459a4c87bfcaa8ffb06dd840%2F1020.jpg",
+        "url": "https://npr.brightspotcdn.com/dims4/default/2c00ea0/2147483647/strip/true/crop/3024x1685+0+1174/resize/280x156!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb7%2Fc9%2Fa14c459a4c87bfcaa8ffb06dd840%2F1020.jpg",
         "alt": "Inside the 2025 Ypsi Artisans Holiday Market."
       }
     },
@@ -360397,7 +361964,7 @@
       "summary": "A panel hosted by Ypsilanti Township at the Eastern Michigan University Student Center featured speakers who criticized the planned construction of a data center by the University of Michigan and Los Alamos National Laboratory. The discussion took place following the project's recent approval.",
       "url": "https://www.easternecho.com/article/2026/11/ypsilanti-township-data-center-discussion-panel-criticizes-recent-u-m-approval",
       "publishedAt": "2026-11-23T00:00:00-05:00",
-      "addedAt": "2026-11-28T03:58:23-05:00",
+      "addedAt": "2026-11-29T04:09:50-05:00",
       "urgentLocal": false,
       "evidenceQuality": "reported",
       "entities": [
@@ -360413,7 +361980,8 @@
       "topics": [
         "politics",
         "development",
-        "education"
+        "education",
+        "technology"
       ],
       "source": {
         "name": "Kate Stephenson",
@@ -360423,19 +361991,19 @@
         "signals": {
           "funny": 0.03,
           "distinctive": 0.34,
-          "eclectic": 0.18,
-          "technical_science": 0.76,
+          "eclectic": 0.26,
+          "technical_science": 0.89,
           "artsy": 0.04,
-          "progressive": 0.34,
+          "progressive": 0.29,
           "outdoors": 0.02,
           "theatre": 0.02,
           "live_music": 0.01,
-          "live_comedy": 0.02,
+          "live_comedy": 0.01,
           "farmer_market": 0.01,
           "sporting": 0.01,
-          "recurring": 0.1,
-          "craft_fair_shopping": 0.02,
-          "religious": 0.01,
+          "recurring": 0.09,
+          "craft_fair_shopping": 0.01,
+          "religious": 0.02,
           "large_venue": 0.08,
           "substance_recovery": 0.01,
           "popular_music_cover_band": 0.01,
@@ -360443,10 +362011,10 @@
           "punk_metal_or_rock": 0.01,
           "dance": 0.01,
           "sales_related": 0.03,
-          "children_activity": 0.02,
+          "children_activity": 0.01,
           "running": 0.01,
           "exercise": 0.01,
-          "employment_related": 0.01
+          "employment_related": 0.02
         }
       },
       "photo": {
