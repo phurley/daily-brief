@@ -1,14 +1,14 @@
 {
   "schemaVersion": "1.0.0",
   "section": "science",
-  "generatedAt": "2026-11-29T06:27:53.232130-05:00",
+  "generatedAt": "2026-11-30T07:08:04.166505-05:00",
   "stories": [
     {
       "id": "science-94c1eddf1933c77b",
       "title": "Particles not seen before have been observed in a quantum simulator",
-      "summary": "Researchers observed signatures of paraparticles, a previously theoretical class of particles, emerging within a quantum simulator using 16 superconducting qubits. This experiment provides a proof of concept that paraparticles are not just theoretical curiosities, building on recent mathematical breakthroughs that suggested their experimental detectability.",
-      "finding": "Researchers observed signatures of paraparticles, a previously theoretical class of particles, emerging within a quantum simulator using 16 superconducting qubits. This experiment provides a proof of concept that paraparticles are not just theoretical curiosities, building on recent mathematical breakthroughs that suggested their experimental detectability.",
-      "significance": "This provides proof-of-concept experimental evidence for a class of particles beyond traditional bosons and fermions, complicating current views of the quantum world.",
+      "summary": "Researchers observed signatures of paraparticles, a previously theoretical class of particles, emerging within a quantum simulator using 16 superconducting qubits. The experiment involved connecting qubits into pairs that behaved like paraparticles, confirming their existence through swapping, collision, and piling tests. This work provides a proof of concept for paraparticles.",
+      "finding": "Researchers observed signatures of paraparticles, a previously theoretical class of particles, emerging within a quantum simulator using 16 superconducting qubits. The experiment involved connecting qubits into pairs that behaved like paraparticles, confirming their existence through swapping, collision, and piling tests. This work provides a proof of concept for paraparticles.",
+      "significance": "The work offers experimental proof of concept for paraparticles, demonstrating they are not just theoretical curiosities and expanding the known classes beyond standard bosons and fermions.",
       "caveat": "The source does not specify material limitations; independent verification is not established.",
       "url": "https://www.newscientist.com/article/2600979-particles-not-seen-before-have-been-observed-in-a-quantum-simulator",
       "primarySourceUrl": "https://www.newscientist.com/article/2600979-particles-not-seen-before-have-been-observed-in-a-quantum-simulator",
@@ -19,8 +19,8 @@
       "sourceQuality": 1,
       "publishedAt": "2026-11-27T09:00:00+00:00",
       "firstSeenAt": "2026-11-27T11:00:47.402580Z",
-      "checkedAt": "2026-11-27T11:00:47.402580Z",
-      "verifiedAt": "2026-11-27T11:00:47.402580Z",
+      "checkedAt": "2026-11-30T11:01:01.157087Z",
+      "verifiedAt": "2026-11-30T11:01:01.157087Z",
       "evidenceType": "preprint",
       "topics": [
         "physics"
@@ -34,31 +34,31 @@
       ],
       "milestoneStatus": "unknown",
       "paperUrl": "https://doi.org/10.48550/arXiv.2611.03908",
-      "sourceUpdatedAt": "2026-11-27T10:57:32Z",
+      "sourceUpdatedAt": "2026-11-30T10:44:56Z",
       "editorial": {
         "state": "verified",
-        "reviewedAt": "2026-11-27T06:42:34.747797-05:00",
-        "expiresAt": "2026-11-30T06:42:34.747797-05:00",
+        "reviewedAt": "2026-11-30T07:08:04.166505-05:00",
+        "expiresAt": "2026-12-03T07:08:04.166505-05:00",
         "inputFacts": {
           "id": "science-94c1eddf1933c77b",
           "title": "Particles not seen before have been observed in a quantum simulator",
           "url": "https://www.newscientist.com/article/2600979-particles-not-seen-before-have-been-observed-in-a-quantum-simulator",
           "publishedAt": "2026-11-27T09:00:00Z",
-          "summary": "Researchers have observed signatures of emergent paraparticles using a 16-qubit superconducting quantum simulator.",
-          "finding": "Researchers have observed signatures of emergent paraparticles using a 16-qubit superconducting quantum simulator.",
-          "sourceUpdatedAt": "2026-11-27T10:57:32Z"
+          "summary": "Researchers observed signatures of emergent paraparticles inside a 16-qubit quantum simulator using superconducting circuits.",
+          "finding": "Researchers observed signatures of emergent paraparticles inside a 16-qubit quantum simulator using superconducting circuits.",
+          "sourceUpdatedAt": "2026-11-30T10:44:56Z"
         },
         "policyKey": "fae75a7c8c5de67ba8af31f88f9db6437b6d3257b9d2241afffcfba51d83d1b6",
         "publicationEvidence": "2026-11-27T09:00:00+00:00",
         "datePrecision": "time",
-        "sourceHash": "83b6fbcf3c6f699172861378813f39e2de8e9d5c123b144455e8c79004233d0d",
+        "sourceHash": "e3e307430b5c5025d6fbf3b9003962b163e04d6c548a166b258971ad6374c19f",
         "relevance": 4,
         "novelty": 5,
         "reason": "This is a significant new finding in quantum physics, demonstrating the experimental observation of a previously theoretical particle type using a quantum simulator.",
         "storyKey": "paraparticles-quantum-simulator",
         "localConnection": "",
         "grounded": true,
-        "groundingReason": "The article confirms that researchers observed signatures of paraparticles emerging within a quantum simulator using 16 superconducting qubits, providing a proof of concept that they are not merely theoretical curiosities, building on recent mathematical breakthroughs."
+        "groundingReason": "The article describes a new experimental observation of paraparticles using a quantum simulator, which is a significant scientific finding. All claims in the summary are directly supported by the article, including the number of qubits, the nature of the experiment (swapping, collision, piling tests), and the conclusion that it provides a proof of concept."
       }
     },
     {
@@ -197,9 +197,9 @@
         "title": "Particles not seen before have been observed in a quantum simulator",
         "url": "https://www.newscientist.com/article/2600979-particles-not-seen-before-have-been-observed-in-a-quantum-simulator",
         "publishedAt": "2026-11-27T09:00:00Z",
-        "summary": "Researchers have observed signatures of emergent paraparticles using a 16-qubit superconducting quantum simulator.",
-        "finding": "Researchers have observed signatures of emergent paraparticles using a 16-qubit superconducting quantum simulator.",
-        "sourceUpdatedAt": "2026-11-27T10:57:32Z"
+        "summary": "Researchers observed signatures of emergent paraparticles inside a 16-qubit quantum simulator using superconducting circuits.",
+        "finding": "Researchers observed signatures of emergent paraparticles inside a 16-qubit quantum simulator using superconducting circuits.",
+        "sourceUpdatedAt": "2026-11-30T10:44:56Z"
       },
       "publishedAt": "2026-11-27T09:00:00+00:00",
       "publicationEvidence": "2026-11-27T09:00:00+00:00",
@@ -339,32 +339,9 @@
       "publishedAt": "2026-11-26T12:00:00+00:00",
       "publicationEvidence": "2026-11-26T12:00:00+00:00",
       "datePrecision": "time"
-    },
-    {
-      "id": "science-c5dde3cab31bec2d",
-      "inputFacts": {
-        "id": "science-c5dde3cab31bec2d",
-        "title": "A cosmically close supernova may spill the stellar explosion’s secrets",
-        "url": "https://www.sciencenews.org/article/close-supernova-secrets-white-dwarf",
-        "publishedAt": "2026-11-25T17:00:00Z",
-        "summary": "Astronomers detected SN 2026ahvu, an exceptionally close type Ia supernova situated approximately 50 million light-years or less from Earth, with early data suggesting its progenitor white dwarf was under 100 million years old.",
-        "finding": "Astronomers detected SN 2026ahvu, an exceptionally close type Ia supernova situated approximately 50 million light-years or less from Earth, with early data suggesting its progenitor white dwarf was under 100 million years old.",
-        "sourceUpdatedAt": "2026-11-25T17:00:00Z"
-      },
-      "publishedAt": "2026-11-25T12:00:00-05:00",
-      "publicationEvidence": "2026-11-25T12:00:00-05:00",
-      "datePrecision": "time"
     }
   ],
   "days": [
-    {
-      "date": "2026-11-28",
-      "selectedIds": [
-        "science-610a8dba03b4f860",
-        "science-94c1eddf1933c77b",
-        "science-2fad27c0c8b8cff8"
-      ]
-    },
     {
       "date": "2026-11-29",
       "selectedIds": [
@@ -375,6 +352,14 @@
     },
     {
       "date": "2026-11-30",
+      "selectedIds": [
+        "science-610a8dba03b4f860",
+        "science-94c1eddf1933c77b",
+        "science-2fad27c0c8b8cff8"
+      ]
+    },
+    {
+      "date": "2026-12-01",
       "selectedIds": [
         "science-610a8dba03b4f860",
         "science-94c1eddf1933c77b",

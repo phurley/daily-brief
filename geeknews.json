@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-29T11:01:01.667989Z",
-  "editionDate": "2026-11-29",
+  "generatedAt": "2026-11-30T11:01:01.157087Z",
+  "editionDate": "2026-11-30",
   "starshipEstimatedLaunch": {
     "status": "targeted",
     "estimateLabel": "No earlier than September 18, 2026",
@@ -20,6 +20,102 @@
     ]
   },
   "stories": [
+    {
+      "id": "science-c9102bce3d8c2e6d",
+      "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+      "summary": "Northrop Grumman's Cygnus XL cargo spacecraft launched carrying approximately 11,000 pounds of science experiments, technology demonstrations, and supplies to the International Space Station.",
+      "finding": "Northrop Grumman's Cygnus XL cargo spacecraft launched carrying approximately 11,000 pounds of science experiments, technology demonstrations, and supplies to the International Space Station.",
+      "significance": "The mission delivers experiments to research cancer and osteoarthritis treatments, muscle loss, radiation sensing, and food production for future exploration missions.",
+      "caveat": "The source does not specify material limitations; independent verification is not established.",
+      "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25",
+      "primarySourceUrl": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25",
+      "source": {
+        "name": "NASA"
+      },
+      "sourceGroup": "NASA",
+      "sourceQuality": 2,
+      "publishedAt": "2026-11-29T20:17:39Z",
+      "firstSeenAt": "2026-11-30T11:01:01.157087Z",
+      "checkedAt": "2026-11-30T11:01:01.157087Z",
+      "verifiedAt": "2026-11-30T11:01:01.157087Z",
+      "evidenceType": "mission-milestone",
+      "topics": [
+        "technology"
+      ],
+      "entities": [
+        "NASA",
+        "Northrop Grumman",
+        "Cygnus XL",
+        "International Space Station",
+        "Falcon 9"
+      ],
+      "milestoneStatus": "completed"
+    },
+    {
+      "id": "science-0d8ae52d968ee722",
+      "title": "Early humans collected strange stones 500,000 years ago. Scientists may know why",
+      "summary": "Researchers hypothesize that early humans gathered non-functional objects such as colorful stones and fossils as personal keepsakes up to 500,000 years ago, which may have helped drive the evolution of autobiographical memory.",
+      "finding": "Researchers hypothesize that early humans gathered non-functional objects such as colorful stones and fossils as personal keepsakes up to 500,000 years ago, which may have helped drive the evolution of autobiographical memory.",
+      "significance": "This behavior suggests that collecting keepsakes functioned as external memory aids, shaping social trust, cooperation, and the cognitive development of personal identity.",
+      "caveat": "The proposed link between collected items and memory evolution remains a hypothesis, as archaeological finds cannot prove that every collected object was intentionally kept as a souvenir.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
+      "primarySourceUrl": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
+      "source": {
+        "name": "ScienceDaily"
+      },
+      "sourceGroup": "ScienceDaily",
+      "sourceQuality": 1,
+      "publishedAt": "2026-11-29T13:37:04Z",
+      "firstSeenAt": "2026-11-30T11:01:01.157087Z",
+      "checkedAt": "2026-11-30T11:01:01.157087Z",
+      "verifiedAt": "2026-11-30T11:01:01.157087Z",
+      "evidenceType": "peer-reviewed-research",
+      "topics": [
+        "biology",
+        "social-science"
+      ],
+      "entities": [
+        "Tel Aviv University",
+        "Yoav Ram",
+        "Ran Barkai",
+        "Oxford University",
+        "Qesem Cave"
+      ],
+      "milestoneStatus": "unknown",
+      "paperUrl": "http://dx.doi.org/10.1002/evan.70051"
+    },
+    {
+      "id": "science-ffa32598ef05b967",
+      "title": "Ice at Mars’ north pole is far cleaner than scientists thought",
+      "summary": "Exposed older ice at Mars' north pole is cleaner than previously thought, containing about 3% dust by mass rather than earlier estimates of up to 25%.",
+      "finding": "Exposed older ice at Mars' north pole is cleaner than previously thought, containing about 3% dust by mass rather than earlier estimates of up to 25%.",
+      "significance": "Cleaner ice alters understanding of Martian polar thermal properties and provides better records of the planet's past climate and extreme ice ages.",
+      "caveat": "The source does not specify material limitations; independent verification is not established.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm",
+      "primarySourceUrl": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm",
+      "source": {
+        "name": "ScienceDaily"
+      },
+      "sourceGroup": "ScienceDaily",
+      "sourceQuality": 1,
+      "publishedAt": "2026-11-29T12:55:28Z",
+      "firstSeenAt": "2026-11-30T11:01:01.157087Z",
+      "checkedAt": "2026-11-30T11:01:01.157087Z",
+      "verifiedAt": "2026-11-30T11:01:01.157087Z",
+      "evidenceType": "peer-reviewed-research",
+      "topics": [
+        "astronomy"
+      ],
+      "entities": [
+        "University of Washington",
+        "Aditya Khuller",
+        "Pari Mohan",
+        "Steve Warren",
+        "Mars"
+      ],
+      "milestoneStatus": "unknown",
+      "paperUrl": "http://dx.doi.org/10.1038/s44453-026-00054-9"
+    },
     {
       "id": "science-a377fa52c9ffff6f",
       "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
@@ -221,9 +317,9 @@
     {
       "id": "science-94c1eddf1933c77b",
       "title": "Particles not seen before have been observed in a quantum simulator",
-      "summary": "Researchers have observed signatures of emergent paraparticles using a 16-qubit superconducting quantum simulator.",
-      "finding": "Researchers have observed signatures of emergent paraparticles using a 16-qubit superconducting quantum simulator.",
-      "significance": "This provides proof-of-concept experimental evidence for a class of particles beyond traditional bosons and fermions, complicating current views of the quantum world.",
+      "summary": "Researchers observed signatures of emergent paraparticles inside a 16-qubit quantum simulator using superconducting circuits.",
+      "finding": "Researchers observed signatures of emergent paraparticles inside a 16-qubit quantum simulator using superconducting circuits.",
+      "significance": "The work offers experimental proof of concept for paraparticles, demonstrating they are not just theoretical curiosities and expanding the known classes beyond standard bosons and fermions.",
       "caveat": "The source does not specify material limitations; independent verification is not established.",
       "url": "https://www.newscientist.com/article/2600979-particles-not-seen-before-have-been-observed-in-a-quantum-simulator",
       "primarySourceUrl": "https://www.newscientist.com/article/2600979-particles-not-seen-before-have-been-observed-in-a-quantum-simulator",
@@ -234,8 +330,8 @@
       "sourceQuality": 1,
       "publishedAt": "2026-11-27T09:00:00Z",
       "firstSeenAt": "2026-11-27T11:00:47.402580Z",
-      "checkedAt": "2026-11-27T11:00:47.402580Z",
-      "verifiedAt": "2026-11-27T11:00:47.402580Z",
+      "checkedAt": "2026-11-30T11:01:01.157087Z",
+      "verifiedAt": "2026-11-30T11:01:01.157087Z",
       "evidenceType": "preprint",
       "topics": [
         "physics"
@@ -249,7 +345,7 @@
       ],
       "milestoneStatus": "unknown",
       "paperUrl": "https://doi.org/10.48550/arXiv.2611.03908",
-      "sourceUpdatedAt": "2026-11-27T10:57:32Z"
+      "sourceUpdatedAt": "2026-11-30T10:44:56Z"
     },
     {
       "id": "science-f0b4551a4162361d",
@@ -421,7 +517,7 @@
       "sourceQuality": 1,
       "publishedAt": "2026-11-26T12:00:00Z",
       "firstSeenAt": "2026-11-27T11:00:47.402580Z",
-      "checkedAt": "2026-11-27T11:00:47.402580Z",
+      "checkedAt": "2026-11-30T11:01:01.157087Z",
       "verifiedAt": "2026-11-27T11:00:47.402580Z",
       "evidenceType": "peer-reviewed-research",
       "topics": [
@@ -1019,10 +1115,10 @@
     {
       "id": "science-ecc1858996f77b7f",
       "title": "How brewers can protect beers from smoke-tainted hops",
-      "summary": "Researchers found that the impact of smoke-tainted hops on beer flavor depends on timing and quantity; tainted hops added during wort boiling produced virtually no discernible sensory difference compared to untainted hops, unlike dry-hopping.",
-      "finding": "Researchers found that the impact of smoke-tainted hops on beer flavor depends on timing and quantity; tainted hops added during wort boiling produced virtually no discernible sensory difference compared to untainted hops, unlike dry-hopping.",
-      "significance": "Brewers could potentially mitigate the economic fallout of wildfire smoke on hop crops by utilizing affected hops during boiling or blending them at controlled ratios below 50 percent.",
-      "caveat": "Further research is required to verify precise blending ratios, test hops exposed to smoke under active field conditions, and evaluate broader consumer acceptance.",
+      "summary": "Researchers found that adding smoke-tainted hops during wort boiling produces beer indistinguishable from untainted brews, whereas dry-hopping with them imparts smoky off-flavors unless kept below 50 percent.",
+      "finding": "Researchers found that adding smoke-tainted hops during wort boiling produces beer indistinguishable from untainted brews, whereas dry-hopping with them imparts smoky off-flavors unless kept below 50 percent.",
+      "significance": "This finding offers practical strategies for brewers to salvage wildfire-exposed hops, potentially reducing substantial economic losses for the Pacific Northwest hop industry.",
+      "caveat": "Further research is required to verify exact blending ratios, replicate results, test hops exposed in field conditions while metabolically active, and assess wider consumer acceptance.",
       "url": "https://arstechnica.com/science/2026/11/how-brewers-can-protect-beers-from-smoke-tainted-hops",
       "primarySourceUrl": "https://arstechnica.com/science/2026/11/how-brewers-can-protect-beers-from-smoke-tainted-hops",
       "source": {
@@ -1032,17 +1128,17 @@
       "sourceQuality": 1,
       "publishedAt": "2026-11-24T18:18:37Z",
       "firstSeenAt": "2026-11-25T11:00:07.165954Z",
-      "checkedAt": "2026-11-26T11:01:02.025983Z",
-      "verifiedAt": "2026-11-26T11:01:02.025983Z",
+      "checkedAt": "2026-11-30T11:01:01.157087Z",
+      "verifiedAt": "2026-11-30T11:01:01.157087Z",
       "evidenceType": "peer-reviewed-research",
       "topics": [
         "technology"
       ],
       "entities": [
         "Oregon State University",
+        "Journal of the American Society of Brewing Chemists",
         "Thomas Shellhammer",
-        "Cade Jobe",
-        "Journal of the American Society of Brewing Chemists"
+        "Cade Jobe"
       ],
       "milestoneStatus": "unknown",
       "paperUrl": "https://www.tandfonline.com/doi/full/10.1080/03610470.2026.2749166",
@@ -1084,10 +1180,10 @@
     {
       "id": "science-8d5fdf717370cb37",
       "title": "Homo erectus lived in the rainforest alongside Denisovans",
-      "summary": "Teeth from caves in southern China reveal Homo erectus survived on mainland Asia between 324,000 and 184,000 years ago, inhabited dense tropical rainforests, and likely coexisted near Denisovans.",
-      "finding": "Teeth from caves in southern China reveal Homo erectus survived on mainland Asia between 324,000 and 184,000 years ago, inhabited dense tropical rainforests, and likely coexisted near Denisovans.",
-      "significance": "The discovery closes a multi-hundred-thousand-year fossil gap in mainland Asia and challenges the view that only Homo sapiens could adapt to dense tropical rainforest environments.",
-      "caveat": "It remains unknown whether adaptations to rainforests were unique to late-surviving southern Chinese populations, and Denisovan tooth identification could not be confirmed completely.",
+      "summary": "Analyses of fossil teeth from southern China show Homo erectus inhabited mainland Asia until 324,000 to 184,000 years ago, surviving in dense tropical rainforests and likely coexisting near Denisovans.",
+      "finding": "Analyses of fossil teeth from southern China show Homo erectus inhabited mainland Asia until 324,000 to 184,000 years ago, surviving in dense tropical rainforests and likely coexisting near Denisovans.",
+      "significance": "The findings challenge assumptions that only Homo sapiens could adapt to tropical rainforests and demonstrate that mainland Homo erectus survived at least 60,000 years later than previously known.",
+      "caveat": "It remains unverified whether rainforest adaptations were unique to late-surviving populations in southern China, requiring further stable isotope research across other Middle Pleistocene sites.",
       "url": "https://arstechnica.com/science/2026/11/homo-erectus-lived-in-the-rainforest-alongside-denisovans",
       "primarySourceUrl": "https://arstechnica.com/science/2026/11/homo-erectus-lived-in-the-rainforest-alongside-denisovans",
       "source": {
@@ -1097,18 +1193,18 @@
       "sourceQuality": 1,
       "publishedAt": "2026-11-24T16:01:19Z",
       "firstSeenAt": "2026-11-25T11:00:07.165954Z",
-      "checkedAt": "2026-11-27T11:00:47.402580Z",
-      "verifiedAt": "2026-11-27T11:00:47.402580Z",
+      "checkedAt": "2026-11-30T11:01:01.157087Z",
+      "verifiedAt": "2026-11-30T11:01:01.157087Z",
       "evidenceType": "peer-reviewed-research",
       "topics": [
         "biology"
       ],
       "entities": [
         "Homo erectus",
-        "University of Copenhagen",
-        "Macquarie University",
-        "Frido Welker",
-        "Kira Westaway"
+        "Denisovans",
+        "Baxian Cave",
+        "Naxian Cave",
+        "Frido Welker"
       ],
       "milestoneStatus": "unknown",
       "paperUrl": "https://dx.doi.org/10.1038/s41586-026-11155-6%20",
@@ -1194,7 +1290,7 @@
       "sourceQuality": 1,
       "publishedAt": "2026-11-24T14:00:00Z",
       "firstSeenAt": "2026-11-25T11:00:07.165954Z",
-      "checkedAt": "2026-11-27T11:00:47.402580Z",
+      "checkedAt": "2026-11-30T11:01:01.157087Z",
       "verifiedAt": "2026-11-27T11:00:47.402580Z",
       "evidenceType": "peer-reviewed-research",
       "topics": [
@@ -1453,7 +1549,7 @@
       "sourceQuality": 1,
       "publishedAt": "2026-11-23T21:01:59Z",
       "firstSeenAt": "2026-11-24T11:01:01.050443Z",
-      "checkedAt": "2026-11-27T11:00:47.402580Z",
+      "checkedAt": "2026-11-30T11:01:01.157087Z",
       "verifiedAt": "2026-11-27T11:00:47.402580Z",
       "evidenceType": "unknown",
       "topics": [
@@ -1472,10 +1568,10 @@
     {
       "id": "science-98e5dcba7250096e",
       "title": "BepiColombo safely in Mercury orbit despite unexpected challenge",
-      "summary": "BepiColombo achieved Mercury orbit insertion and entered a stable 75-hour orbit despite a thruster burn interruption caused by a software glitch.",
-      "finding": "BepiColombo achieved Mercury orbit insertion and entered a stable 75-hour orbit despite a thruster burn interruption caused by a software glitch.",
-      "significance": "This marks an eight-year transit completion and the first time a spacecraft has entered orbit around another planet using weak stability capture.",
-      "caveat": "The initial thruster burn shut down early due to an attitude guidance and thruster control software issue, achieving only about 77% of its planned velocity change.",
+      "summary": "BepiColombo successfully achieved orbit insertion around Mercury using weak stability capture, despite an attitude guidance and thruster software issue causing the burn to end prematurely.",
+      "finding": "BepiColombo successfully achieved orbit insertion around Mercury using weak stability capture, despite an attitude guidance and thruster software issue causing the burn to end prematurely.",
+      "significance": "This marks a rare planetary orbit capture using weak stability capture and sets the spacecraft on track for science orbiter separation and eventual scientific operations.",
+      "caveat": "The thruster burn ended prematurely at roughly 77% of planned velocity change, placing the spacecraft in a 75-hour orbit rather than the targeted 58-hour orbit.",
       "url": "https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge",
       "primarySourceUrl": "https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge",
       "source": {
@@ -1485,8 +1581,8 @@
       "sourceQuality": 2,
       "publishedAt": "2026-11-23T18:00:00Z",
       "firstSeenAt": "2026-11-25T11:00:07.165954Z",
-      "checkedAt": "2026-11-26T11:01:02.025983Z",
-      "verifiedAt": "2026-11-26T11:01:02.025983Z",
+      "checkedAt": "2026-11-30T11:01:01.157087Z",
+      "verifiedAt": "2026-11-30T11:01:01.157087Z",
       "evidenceType": "mission-milestone",
       "topics": [
         "astronomy",
@@ -1494,10 +1590,10 @@
       ],
       "entities": [
         "BepiColombo",
+        "Mercury",
         "ESOC",
         "Airbus",
-        "ESA",
-        "Japan Aerospace Exploration Agency"
+        "JAXA"
       ],
       "milestoneStatus": "completed"
     },
@@ -1609,7 +1705,7 @@
       "sourceQuality": 1,
       "publishedAt": "2026-11-23T16:00:00Z",
       "firstSeenAt": "2026-11-24T11:01:01.050443Z",
-      "checkedAt": "2026-11-27T11:00:47.402580Z",
+      "checkedAt": "2026-11-30T11:01:01.157087Z",
       "verifiedAt": "2026-11-27T11:00:47.402580Z",
       "evidenceType": "peer-reviewed-research",
       "topics": [
@@ -1660,9 +1756,9 @@
     {
       "id": "science-ab70143f3666dd5e",
       "title": "Hera’s Didymos asteroid in eclipse",
-      "summary": "The Hera spacecraft captured an image of a solar eclipse on asteroid Didymos, where its smaller moonlet Dimorphos cast a shadow across the parent body's surface.",
-      "finding": "The Hera spacecraft captured an image of a solar eclipse on asteroid Didymos, where its smaller moonlet Dimorphos cast a shadow across the parent body's surface.",
-      "significance": "The observation provides close-up visual data of the Didymos binary asteroid system to help evaluate the outcome of the DART impact for planetary defense.",
+      "summary": "The European Space Agency's Hera spacecraft captured an eclipse in deep space showing the asteroid moonlet Dimorphos casting its shadow across its parent asteroid Didymos.",
+      "finding": "The European Space Agency's Hera spacecraft captured an eclipse in deep space showing the asteroid moonlet Dimorphos casting its shadow across its parent asteroid Didymos.",
+      "significance": "Observing these celestial mechanics at small scales and low gravity aids Hera's investigation of the Didymos system following NASA's DART impact, advancing planetary defence techniques.",
       "caveat": "The source does not specify material limitations; independent verification is not established.",
       "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-didymos-asteroid-in-eclipse",
       "primarySourceUrl": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-didymos-asteroid-in-eclipse",
@@ -1673,17 +1769,17 @@
       "sourceQuality": 2,
       "publishedAt": "2026-11-23T14:10:46Z",
       "firstSeenAt": "2026-11-25T11:00:07.165954Z",
-      "checkedAt": "2026-11-26T11:01:02.025983Z",
-      "verifiedAt": "2026-11-26T11:01:02.025983Z",
+      "checkedAt": "2026-11-30T11:01:01.157087Z",
+      "verifiedAt": "2026-11-30T11:01:01.157087Z",
       "evidenceType": "agency-announcement",
       "topics": [
         "astronomy",
         "technology"
       ],
       "entities": [
+        "European Space Agency",
         "Hera",
         "Didymos",
-        "European Space Agency",
         "Dimorphos",
         "Asteroid Framing Camera"
       ],
@@ -2177,10 +2273,10 @@
     {
       "id": "science-782cb492ea3529a6",
       "title": "“Race realism” isn’t realistic—and it isn’t good science",
-      "summary": "Modern genetics and evolutionary biology show human genetic variation does not correspond to racial categories and fails to support claims of innate cognitive differences between racial groups.",
-      "finding": "Modern genetics and evolutionary biology show human genetic variation does not correspond to racial categories and fails to support claims of innate cognitive differences between racial groups.",
-      "significance": "The findings directly challenge pseudoscientific race realism and hereditarian narratives used to justify political discrimination and racial hierarchies.",
-      "caveat": "The source does not specify material limitations; independent verification is not established.",
+      "summary": "Genetics, anthropology, and evolutionary biology do not support claims of innate cognitive differences between socially defined racial groups, with mainstream consensus showing human groups share equivalent cognitive abilities.",
+      "finding": "Genetics, anthropology, and evolutionary biology do not support claims of innate cognitive differences between socially defined racial groups, with mainstream consensus showing human groups share equivalent cognitive abilities.",
+      "significance": "Countering pseudoscientific race realism helps dismantle flawed methodologies that fuel misinformation, racial bias, and discriminatory political narratives.",
+      "caveat": "Intelligence remains difficult to define and measure, and common metrics like IQ tests reflect environmental factors, education, and limited cognitive dimensions rather than broader traits like social intelligence.",
       "url": "https://arstechnica.com/science/2026/11/race-realism-isnt-realistic-and-it-isnt-good-science",
       "primarySourceUrl": "https://arstechnica.com/science/2026/11/race-realism-isnt-realistic-and-it-isnt-good-science",
       "source": {
@@ -2190,21 +2286,22 @@
       "sourceQuality": 1,
       "publishedAt": "2026-11-21T12:01:13Z",
       "firstSeenAt": "2026-11-22T11:01:01.016238Z",
-      "checkedAt": "2026-11-27T11:00:47.402580Z",
-      "verifiedAt": "2026-11-27T11:00:47.402580Z",
-      "evidenceType": "explanatory-background",
+      "checkedAt": "2026-11-30T11:01:01.157087Z",
+      "verifiedAt": "2026-11-30T11:01:01.157087Z",
+      "evidenceType": "peer-reviewed-research",
       "topics": [
         "biology",
         "social-science"
       ],
       "entities": [
         "Richard Lewontin",
-        "World Economic Forum",
+        "Flynn effect",
         "Nathan Cofnas",
-        "Jason Arday",
-        "Donald Trump"
+        "Cambridge University",
+        "Ghent University"
       ],
       "milestoneStatus": "unknown",
+      "paperUrl": "https://www.cambridge.org/core/journals/evolutionary-human-sciences/article/how-the-social-brain-hypothesis-undermines-hereditarianism/676DB4A3CC09116E9994FE3E0D96A39E",
       "sourceUpdatedAt": "2026-11-20T21:26:04Z"
     },
     {
@@ -2562,10 +2659,10 @@
     {
       "id": "science-4745835fdb4923e5",
       "title": "Network Researchers Nail Down Theory of ‘Perfect Resilience’",
-      "summary": "Researchers proved that exactly four minimal graph structures prevent a communication network from achieving perfect resilience under local routing rules.",
-      "finding": "Researchers proved that exactly four minimal graph structures prevent a communication network from achieving perfect resilience under local routing rules.",
-      "significance": "The proof settles a decade-old computer science problem and yields a fast algorithm to create routing rules ensuring reliable packet delivery in networks that lack these four structures.",
-      "caveat": "Preprint / working paper; peer review is not established. Because the four forbidden structures are simple, many dense real-world networks contain them, and the model does not account for packet speed or network congestion.",
+      "summary": "Researchers proved that exactly four minimal network structures obstruct perfect resilience, showing that networks lacking these structures can always use local routing rules to deliver packets despite link failures.",
+      "finding": "Researchers proved that exactly four minimal network structures obstruct perfect resilience, showing that networks lacking these structures can always use local routing rules to deliver packets despite link failures.",
+      "significance": "The result fully resolves a long-standing question regarding which network architectures can reliably deliver data using only locally accessible information without getting trapped in routing loops.",
+      "caveat": "Preprint / working paper; peer review is not established. Because the four forbidden structures are simple, many dense, highly connected real-world networks contain them as minors, and the proposed routing rules do not account for transmission speed or network congestion.",
       "url": "https://www.quantamagazine.org/network-researchers-nail-down-theory-of-perfect-resilience-20261120",
       "primarySourceUrl": "https://www.quantamagazine.org/network-researchers-nail-down-theory-of-perfect-resilience-20261120",
       "source": {
@@ -2575,18 +2672,18 @@
       "sourceQuality": 1,
       "publishedAt": "2026-11-20T14:50:41Z",
       "firstSeenAt": "2026-11-22T11:01:01.016238Z",
-      "checkedAt": "2026-11-28T11:01:00.669630Z",
-      "verifiedAt": "2026-11-28T11:01:00.669630Z",
+      "checkedAt": "2026-11-30T11:01:01.157087Z",
+      "verifiedAt": "2026-11-30T11:01:01.157087Z",
       "evidenceType": "preprint",
       "topics": [
         "technology"
       ],
       "entities": [
-        "Technical University of Berlin",
+        "Symposium on Theory of Computing",
+        "Michael Schapira",
         "Hebrew University of Jerusalem",
-        "University of Illinois, Urbana-Champaign",
-        "Stefan Schmid",
-        "Matthias Bentert"
+        "Brighten Godfrey",
+        "Stefan Schmid"
       ],
       "milestoneStatus": "unknown",
       "paperUrl": "https://arxiv.org/abs/2602.03827",
@@ -3061,7 +3158,7 @@
       "sourceQuality": 2,
       "publishedAt": "2026-11-19T12:00:00Z",
       "firstSeenAt": "2026-11-20T11:01:01.132205Z",
-      "checkedAt": "2026-11-27T11:00:47.402580Z",
+      "checkedAt": "2026-11-30T11:01:01.157087Z",
       "verifiedAt": "2026-11-20T11:01:01.132205Z",
       "evidenceType": "agency-announcement",
       "topics": [
@@ -3205,9 +3302,9 @@
     {
       "id": "science-729d18e502d3da0d",
       "title": "Watch live: Hera’s first images of post-impact asteroid Dimorphos",
-      "summary": "The European Space Agency's Hera spacecraft has arrived at the binary asteroid system Didymos and Dimorphos following its two-year journey.",
-      "finding": "The European Space Agency's Hera spacecraft has arrived at the binary asteroid system Didymos and Dimorphos following its two-year journey.",
-      "significance": "Hera will collect close-up data to understand the effects of the DART kinetic impact, aiding planetary defense techniques.",
+      "summary": "The European Space Agency's Hera spacecraft has arrived at the binary asteroid system Didymos and Dimorphos following a two-year journey through deep space.",
+      "finding": "The European Space Agency's Hera spacecraft has arrived at the binary asteroid system Didymos and Dimorphos following a two-year journey through deep space.",
+      "significance": "Hera will collect close-up data on Dimorphos following NASA's DART impact, helping validate kinetic impact techniques for planetary defense.",
       "caveat": "The source does not specify material limitations; independent verification is not established.",
       "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/watch-live-hera-s-first-images-of-post-impact-asteroid-dimorphos",
       "primarySourceUrl": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/watch-live-hera-s-first-images-of-post-impact-asteroid-dimorphos",
@@ -3218,8 +3315,8 @@
       "sourceQuality": 2,
       "publishedAt": "2026-11-19T10:10:00Z",
       "firstSeenAt": "2026-11-20T11:01:01.132205Z",
-      "checkedAt": "2026-11-27T11:00:47.402580Z",
-      "verifiedAt": "2026-11-27T11:00:47.402580Z",
+      "checkedAt": "2026-11-30T11:01:01.157087Z",
+      "verifiedAt": "2026-11-30T11:01:01.157087Z",
       "evidenceType": "mission-milestone",
       "topics": [
         "astronomy",
@@ -3227,10 +3324,10 @@
       ],
       "entities": [
         "Hera",
+        "DART",
         "Dimorphos",
         "Didymos",
-        "European Space Agency",
-        "DART"
+        "European Space Agency"
       ],
       "milestoneStatus": "completed"
     },
@@ -4009,10 +4106,10 @@
     {
       "id": "science-ec8551b58464f4d5",
       "title": "What Makes Up the Cosmos? A 20-Year Survey Hints That Something Is Missing.",
-      "summary": "Final results from the Dark Energy Survey combined with other cosmic datasets show a preference for a weakening dark energy model over the standard Lambda-CDM model.",
-      "finding": "Final results from the Dark Energy Survey combined with other cosmic datasets show a preference for a weakening dark energy model over the standard Lambda-CDM model.",
-      "significance": "A changing dark energy value challenges the standard model of cosmology, hinting that current theories of cosmic expansion and vacuum energy are incomplete.",
-      "caveat": "Preprint / working paper; peer review is not established. The preference for an evolving dark energy is at the three-sigma level, which falls short of the five-sigma threshold required to confirm a discovery.",
+      "summary": "Final results from the Dark Energy Survey combined with other cosmological data show a three-sigma preference for dark energy that weakens over time rather than remaining constant.",
+      "finding": "Final results from the Dark Energy Survey combined with other cosmological data show a three-sigma preference for dark energy that weakens over time rather than remaining constant.",
+      "significance": "The mismatch challenges the standard Lambda-CDM cosmological model, hinting that fundamental assumptions regarding dark energy and cosmic expansion may need revision.",
+      "caveat": "Preprint / working paper; peer review is not established. The observed statistical preference is three-sigma, which falls short of the five-sigma threshold physicists require to claim a definitive discovery.",
       "url": "https://www.quantamagazine.org/what-makes-up-the-cosmos-a-20-year-survey-hints-that-something-is-missing-20261116",
       "primarySourceUrl": "https://www.quantamagazine.org/what-makes-up-the-cosmos-a-20-year-survey-hints-that-something-is-missing-20261116",
       "source": {
@@ -4022,8 +4119,8 @@
       "sourceQuality": 1,
       "publishedAt": "2026-11-16T15:15:33Z",
       "firstSeenAt": "2026-11-18T11:01:02.145560Z",
-      "checkedAt": "2026-11-27T11:00:47.402580Z",
-      "verifiedAt": "2026-11-27T11:00:47.402580Z",
+      "checkedAt": "2026-11-30T11:01:01.157087Z",
+      "verifiedAt": "2026-11-30T11:01:01.157087Z",
       "evidenceType": "preprint",
       "topics": [
         "astronomy",
@@ -4034,7 +4131,7 @@
         "Dark Energy Spectroscopic Instrument",
         "Joshua Frieman",
         "Simone Ferraro",
-        "Sujeong Lee"
+        "Fermi National Accelerator Laboratory"
       ],
       "milestoneStatus": "unknown",
       "paperUrl": "https://arxiv.org/abs/2605.27221",
@@ -5712,156 +5809,57 @@
       "milestoneStatus": "unknown",
       "paperUrl": "http://dx.doi.org/10.1038/s41558-026-02821-8",
       "sourceUpdatedAt": "2026-11-10T16:41:09Z"
-    },
-    {
-      "id": "science-72dedef1aeda3d1c",
-      "title": "What terrifying sleep paralysis demons reveal about the mind-body connection",
-      "summary": "Sleep paralysis involves waking consciousness blending with REM sleep brain states, with cultural beliefs, environment, and priming strongly influencing the frequency, duration, and hallucinated imagery of episodes.",
-      "finding": "Sleep paralysis involves waking consciousness blending with REM sleep brain states, with cultural beliefs, environment, and priming strongly influencing the frequency, duration, and hallucinated imagery of episodes.",
-      "significance": "Understanding the neurobiology and psychological priming behind sleep paralysis offers insights into consciousness, the mind-body connection, and potential cognitive techniques to reduce distressing episodes.",
-      "caveat": "The neurological explanations for why people see specific hallucinations remain theoretical, and the four-step intervention was tested in only six people.",
-      "url": "https://www.newscientist.com/article/2596521-what-terrifying-sleep-paralysis-demons-reveal-about-the-mind-body-connection",
-      "primarySourceUrl": "https://www.newscientist.com/article/2596521-what-terrifying-sleep-paralysis-demons-reveal-about-the-mind-body-connection",
-      "source": {
-        "name": "New Scientist"
-      },
-      "sourceGroup": "New Scientist",
-      "sourceQuality": 1,
-      "publishedAt": "2026-11-10T16:00:00Z",
-      "firstSeenAt": "2026-11-11T11:00:46.709649Z",
-      "checkedAt": "2026-11-11T11:00:46.709649Z",
-      "verifiedAt": "2026-11-11T11:00:46.709649Z",
-      "evidenceType": "peer-reviewed-research",
-      "topics": [
-        "biology",
-        "health",
-        "social-science"
-      ],
-      "entities": [
-        "Baland Jalal",
-        "Harvard University",
-        "The American University in Cairo",
-        "David Hinton"
-      ],
-      "milestoneStatus": "unknown",
-      "paperUrl": "https://link.springer.com/article/10.1007/s11013-013-9327-x#Sec3"
-    },
-    {
-      "id": "science-6c2824fb2757db42",
-      "title": "The Case for a Bubble at Life’s Start",
-      "summary": "The lipid-first model proposes that self-enclosed lipid bubbles served as initial compartments that could transmit compositional information and undergo natural selection prior to modern genetic systems.",
-      "finding": "The lipid-first model proposes that self-enclosed lipid bubbles served as initial compartments that could transmit compositional information and undergo natural selection prior to modern genetic systems.",
-      "significance": "Compartmentalization offers a solution to how dilute primordial chemical systems could concentrate reagents and undergo early evolutionary processes before the emergence of DNA or RNA.",
-      "caveat": "Critics point to an absence of experimental proof that lipid-only systems evolve, poorly understood prebiotic lipid synthesis, and analyses suggesting compositional replication is too inaccurate for selection.",
-      "url": "https://www.quantamagazine.org/the-case-for-a-bubble-at-lifes-start-20261110",
-      "primarySourceUrl": "https://www.quantamagazine.org/the-case-for-a-bubble-at-lifes-start-20261110",
-      "source": {
-        "name": "Quanta Magazine"
-      },
-      "sourceGroup": "Quanta Magazine",
-      "sourceQuality": 1,
-      "publishedAt": "2026-11-10T15:08:35Z",
-      "firstSeenAt": "2026-11-11T11:00:46.709649Z",
-      "checkedAt": "2026-11-15T11:01:01.250099Z",
-      "verifiedAt": "2026-11-15T11:01:01.250099Z",
-      "evidenceType": "explanatory-background",
-      "topics": [
-        "biology",
-        "chemistry"
-      ],
-      "entities": [
-        "Bruce Damer",
-        "Doron Lancet",
-        "Daniel Segrè",
-        "David Deamer",
-        "Jack Szostak"
-      ],
-      "milestoneStatus": "unknown",
-      "sourceUpdatedAt": "2026-11-12T16:28:48Z"
-    },
-    {
-      "id": "science-a085fbe1095eb29d",
-      "title": "Science to restore speech is moving fast. Here’s what’s next",
-      "summary": "Brain-computer interfaces and decoding algorithms are advancing toward direct brain-to-voice translation, with recent testing reaching about 95 percent accuracy for listeners.",
-      "finding": "Brain-computer interfaces and decoding algorithms are advancing toward direct brain-to-voice translation, with recent testing reaching about 95 percent accuracy for listeners.",
-      "significance": "This technology enables paralyzed individuals who have lost the ability to speak to regain communication, potentially conducting faster and more natural conversations.",
-      "caveat": "Very few participants have received such speech-decoding implants to date, and current systems are still undergoing initial testing and require further refinement.",
-      "url": "https://www.sciencenews.org/article/talk-less-lose-voice-deep-end-podcast",
-      "primarySourceUrl": "https://www.sciencenews.org/article/talk-less-lose-voice-deep-end-podcast",
-      "source": {
-        "name": "Science News"
-      },
-      "sourceGroup": "Science News",
-      "sourceQuality": 1,
-      "publishedAt": "2026-11-10T14:00:00Z",
-      "firstSeenAt": "2026-11-11T11:00:46.709649Z",
-      "checkedAt": "2026-11-15T11:01:01.250099Z",
-      "verifiedAt": "2026-11-15T11:01:01.250099Z",
-      "evidenceType": "preprint",
-      "topics": [
-        "technology",
-        "health"
-      ],
-      "entities": [
-        "Casey Harrell",
-        "Leigh Hochberg",
-        "BrainGate",
-        "Paradromics",
-        "Matthew Willsey"
-      ],
-      "milestoneStatus": "unknown",
-      "sourceUpdatedAt": "2026-11-10T14:00:00Z"
     }
   ],
   "scienceInterests": [],
   "selection": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "selectedIds": [
-      "science-606ac8fb55254a3b",
+      "science-c9102bce3d8c2e6d",
+      "science-0d8ae52d968ee722",
       "science-f94555e807e5c09a",
       "science-e205f809a395dc57",
-      "science-2f60d24207b6324a",
       "science-610a8dba03b4f860",
       "science-95f59a69a76e0c0a"
     ],
     "reasons": {
-      "science-606ac8fb55254a3b": {
-        "score": 32,
+      "science-c9102bce3d8c2e6d": {
+        "score": 33,
         "source": "NASA",
+        "topic": "technology",
+        "publishedAt": "2026-11-29T20:17:39Z",
+        "interestMatch": false
+      },
+      "science-0d8ae52d968ee722": {
+        "score": 31,
+        "source": "ScienceDaily",
         "topic": "biology",
-        "publishedAt": "2026-11-27T14:22:00Z",
+        "publishedAt": "2026-11-29T13:37:04Z",
         "interestMatch": false
       },
       "science-f94555e807e5c09a": {
-        "score": 31,
+        "score": 30,
         "source": "ESA",
         "topic": "earth-science",
         "publishedAt": "2026-11-26T13:00:00Z",
         "interestMatch": false
       },
       "science-e205f809a395dc57": {
-        "score": 30,
+        "score": 29,
         "source": "New Scientist",
         "topic": "health",
         "publishedAt": "2026-11-27T14:00:00Z",
         "interestMatch": false
       },
-      "science-2f60d24207b6324a": {
-        "score": 30,
-        "source": "ScienceDaily",
-        "topic": "chemistry",
-        "publishedAt": "2026-11-27T09:52:24Z",
-        "interestMatch": false
-      },
       "science-610a8dba03b4f860": {
-        "score": 28,
+        "score": 27,
         "source": "Ars Technica Science",
         "topic": "astronomy",
         "publishedAt": "2026-11-25T22:36:45Z",
         "interestMatch": false
       },
       "science-95f59a69a76e0c0a": {
-        "score": 28,
+        "score": 27,
         "source": "Quanta Magazine",
         "topic": "physics",
         "publishedAt": "2026-11-25T14:00:49Z",
