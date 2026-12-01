@@ -1,23 +1,23 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-30T11:01:01.157087Z",
+  "generatedAt": "2026-12-01T11:01:00.854812Z",
   "status": "partial",
   "lastSuccessfulCheckAt": "2026-11-27T11:00:47.402580Z",
-  "documentGeneratedAt": "2026-11-30T11:01:01.157087Z",
-  "newestVerifiedStoryAt": "2026-11-29T20:17:39Z",
+  "documentGeneratedAt": "2026-12-01T11:01:00.854812Z",
+  "newestVerifiedStoryAt": "2026-12-01T11:00:00Z",
   "sources": {
     "nasa": {
       "name": "NASA",
       "staleAfterHours": 36,
-      "lastAttemptAt": "2026-11-30T11:01:01.157087Z",
-      "lastSuccessAt": "2026-11-30T11:01:01.157087Z",
-      "lastNewStoryAt": "2026-11-30T11:01:01.157087Z",
+      "lastAttemptAt": "2026-12-01T11:01:00.854812Z",
+      "lastSuccessAt": "2026-12-01T11:01:00.854812Z",
+      "lastNewStoryAt": "2026-12-01T11:01:00.854812Z",
       "errors": [],
       "candidateCount": 10,
-      "acceptedCount": 1,
-      "deferredCount": 2,
-      "rejectedCount": 3,
-      "lastFullAttemptAt": "2026-11-30T11:01:01.157087Z",
+      "acceptedCount": 3,
+      "deferredCount": 3,
+      "rejectedCount": 1,
+      "lastFullAttemptAt": "2026-12-01T11:01:00.854812Z",
       "failedUrls": [],
       "feedFailed": false,
       "retryCount": 0,
@@ -26,49 +26,57 @@
     "jpl": {
       "name": "NASA JPL",
       "staleAfterHours": 36,
-      "lastAttemptAt": "2026-11-30T11:01:01.157087Z",
-      "lastSuccessAt": "2026-11-30T11:01:01.157087Z",
+      "lastAttemptAt": "2026-12-01T11:01:00.854812Z",
+      "lastSuccessAt": "2026-12-01T11:01:00.854812Z",
       "lastNewStoryAt": "2026-11-28T11:01:00.669630Z",
-      "errors": [],
+      "errors": [
+        "https://www.nasa.gov/solar-system/planets/mars/nasa-funded-study-details-one-of-oldest-mars-meteorites-ever-found/: ValueError: caveatQuote not present in article"
+      ],
       "candidateCount": 10,
       "acceptedCount": 2,
       "deferredCount": 0,
-      "rejectedCount": 4,
-      "lastFullAttemptAt": "2026-11-30T11:01:01.157087Z",
-      "failedUrls": [],
+      "rejectedCount": 5,
+      "lastFullAttemptAt": "2026-12-01T11:01:00.854812Z",
+      "failedUrls": [
+        "https://www.nasa.gov/solar-system/planets/mars/nasa-funded-study-details-one-of-oldest-mars-meteorites-ever-found/"
+      ],
       "feedFailed": false,
-      "retryCount": 0,
-      "nextRetryAt": null
+      "retryCount": 1,
+      "nextRetryAt": "2026-12-01T12:01:00.854812Z"
     },
     "esa": {
       "name": "ESA",
       "staleAfterHours": 36,
-      "lastAttemptAt": "2026-11-30T11:01:01.157087Z",
-      "lastSuccessAt": "2026-11-30T11:01:01.157087Z",
+      "lastAttemptAt": "2026-12-01T11:01:00.854812Z",
+      "lastSuccessAt": "2026-12-01T11:01:00.854812Z",
       "lastNewStoryAt": "2026-11-27T11:00:47.402580Z",
-      "errors": [],
+      "errors": [
+        "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact: ValueError: caveatQuote not present in article"
+      ],
       "candidateCount": 15,
       "acceptedCount": 3,
       "deferredCount": 7,
       "rejectedCount": 0,
-      "lastFullAttemptAt": "2026-11-30T11:01:01.157087Z",
-      "failedUrls": [],
+      "lastFullAttemptAt": "2026-12-01T11:01:00.854812Z",
+      "failedUrls": [
+        "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact"
+      ],
       "feedFailed": false,
-      "retryCount": 0,
-      "nextRetryAt": null
+      "retryCount": 1,
+      "nextRetryAt": "2026-12-01T12:01:00.854812Z"
     },
     "nsf": {
       "name": "NSF",
       "staleAfterHours": 36,
-      "lastAttemptAt": "2026-11-30T11:01:01.157087Z",
-      "lastSuccessAt": "2026-11-30T11:01:01.157087Z",
-      "lastNewStoryAt": "2026-11-25T11:00:07.165954Z",
+      "lastAttemptAt": "2026-12-01T11:01:00.854812Z",
+      "lastSuccessAt": "2026-12-01T11:01:00.854812Z",
+      "lastNewStoryAt": "2026-12-01T11:01:00.854812Z",
       "errors": [],
       "candidateCount": 15,
-      "acceptedCount": 0,
-      "deferredCount": 0,
+      "acceptedCount": 3,
+      "deferredCount": 1,
       "rejectedCount": 9,
-      "lastFullAttemptAt": "2026-11-30T11:01:01.157087Z",
+      "lastFullAttemptAt": "2026-12-01T11:01:00.854812Z",
       "failedUrls": [],
       "feedFailed": false,
       "retryCount": 0,
@@ -77,15 +85,15 @@
     "umich": {
       "name": "University of Michigan News",
       "staleAfterHours": 36,
-      "lastAttemptAt": "2026-11-30T11:01:01.157087Z",
-      "lastSuccessAt": "2026-11-30T11:01:01.157087Z",
+      "lastAttemptAt": "2026-12-01T11:01:00.854812Z",
+      "lastSuccessAt": "2026-12-01T11:01:00.854812Z",
       "lastNewStoryAt": "2026-11-05T11:24:38.846856Z",
       "errors": [],
       "candidateCount": 20,
-      "acceptedCount": 0,
+      "acceptedCount": 2,
       "deferredCount": 12,
-      "rejectedCount": 4,
-      "lastFullAttemptAt": "2026-11-30T11:01:01.157087Z",
+      "rejectedCount": 2,
+      "lastFullAttemptAt": "2026-12-01T11:01:00.854812Z",
       "failedUrls": [],
       "feedFailed": false,
       "retryCount": 0,
@@ -94,55 +102,59 @@
     "sciencedaily": {
       "name": "ScienceDaily",
       "staleAfterHours": 36,
-      "lastAttemptAt": "2026-11-30T11:01:01.157087Z",
-      "lastSuccessAt": "2026-11-30T11:01:01.157087Z",
-      "lastNewStoryAt": "2026-11-30T11:01:01.157087Z",
-      "lastFullAttemptAt": "2026-11-30T11:01:01.157087Z",
+      "lastAttemptAt": "2026-12-01T11:01:00.854812Z",
+      "lastSuccessAt": "2026-12-01T11:01:00.854812Z",
+      "lastNewStoryAt": "2026-12-01T11:01:00.854812Z",
+      "lastFullAttemptAt": "2026-12-01T11:01:00.854812Z",
       "errors": [
-        "https://www.sciencedaily.com/releases/2026/11/261128014301.htm: ValueError: feed publication date not corroborated by article",
-        "https://www.sciencedaily.com/releases/2026/11/261128014306.htm: ValueError: feed publication date not corroborated by article"
+        "https://www.sciencedaily.com/releases/2026/11/261129014721.htm: ValueError: feed publication date not corroborated by article",
+        "https://www.sciencedaily.com/releases/2026/11/261128193125.htm: ValueError: feed publication date not corroborated by article"
       ],
       "failedUrls": [
-        "https://www.sciencedaily.com/releases/2026/11/261128014301.htm",
-        "https://www.sciencedaily.com/releases/2026/11/261128014306.htm"
+        "https://www.sciencedaily.com/releases/2026/11/261129014721.htm",
+        "https://www.sciencedaily.com/releases/2026/11/261128193125.htm"
       ],
       "feedFailed": false,
       "candidateCount": 60,
       "acceptedCount": 2,
-      "deferredCount": 55,
+      "deferredCount": 54,
       "rejectedCount": 0,
-      "retryCount": 2,
-      "nextRetryAt": "2026-11-30T13:01:01.157087Z"
+      "retryCount": 3,
+      "nextRetryAt": "2026-12-01T15:01:00.854812Z"
     },
     "quanta": {
       "name": "Quanta Magazine",
       "staleAfterHours": 36,
-      "lastAttemptAt": "2026-11-30T11:01:01.157087Z",
-      "lastSuccessAt": "2026-11-30T11:01:01.157087Z",
+      "lastAttemptAt": "2026-12-01T11:01:00.854812Z",
+      "lastSuccessAt": "2026-12-01T11:01:00.854812Z",
       "lastNewStoryAt": "2026-11-26T11:01:02.025983Z",
-      "lastFullAttemptAt": "2026-11-30T11:01:01.157087Z",
-      "errors": [],
-      "failedUrls": [],
+      "lastFullAttemptAt": "2026-12-01T11:01:00.854812Z",
+      "errors": [
+        "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/: Timeout: Failed to perform, curl: (28) Operation timed out after 84050 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
+      ],
+      "failedUrls": [
+        "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/"
+      ],
       "feedFailed": false,
       "candidateCount": 5,
       "acceptedCount": 2,
       "deferredCount": 0,
-      "rejectedCount": 0,
-      "retryCount": 0,
-      "nextRetryAt": null
+      "rejectedCount": 1,
+      "retryCount": 1,
+      "nextRetryAt": "2026-12-01T12:01:00.854812Z"
     },
     "sciencenews": {
       "name": "Science News",
       "staleAfterHours": 36,
-      "lastAttemptAt": "2026-11-30T11:01:01.157087Z",
-      "lastSuccessAt": "2026-11-30T11:01:01.157087Z",
-      "lastNewStoryAt": "2026-11-26T11:01:02.025983Z",
-      "lastFullAttemptAt": "2026-11-30T11:01:01.157087Z",
+      "lastAttemptAt": "2026-12-01T11:01:00.854812Z",
+      "lastSuccessAt": "2026-12-01T11:01:00.854812Z",
+      "lastNewStoryAt": "2026-12-01T11:01:00.854812Z",
+      "lastFullAttemptAt": "2026-12-01T11:01:00.854812Z",
       "errors": [],
       "failedUrls": [],
       "feedFailed": false,
       "candidateCount": 20,
-      "acceptedCount": 0,
+      "acceptedCount": 4,
       "deferredCount": 12,
       "rejectedCount": 0,
       "retryCount": 0,
@@ -151,67 +163,68 @@
     "ars-science": {
       "name": "Ars Technica Science",
       "staleAfterHours": 36,
-      "lastAttemptAt": "2026-11-30T11:01:01.157087Z",
-      "lastSuccessAt": "2026-11-30T11:01:01.157087Z",
+      "lastAttemptAt": "2026-12-01T11:01:00.854812Z",
+      "lastSuccessAt": "2026-12-01T11:01:00.854812Z",
       "lastNewStoryAt": "2026-11-27T11:00:47.402580Z",
-      "lastFullAttemptAt": "2026-11-30T11:01:01.157087Z",
-      "errors": [],
-      "failedUrls": [],
+      "lastFullAttemptAt": "2026-12-01T11:01:00.854812Z",
+      "errors": [
+        "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/: ValueError: completed finding conflicts with prospective supporting evidence"
+      ],
+      "failedUrls": [
+        "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/"
+      ],
       "feedFailed": false,
       "candidateCount": 20,
-      "acceptedCount": 3,
+      "acceptedCount": 2,
       "deferredCount": 12,
       "rejectedCount": 0,
-      "retryCount": 0,
-      "nextRetryAt": null
+      "retryCount": 1,
+      "nextRetryAt": "2026-12-01T12:01:00.854812Z"
     },
     "newscientist": {
       "name": "New Scientist",
       "staleAfterHours": 36,
-      "lastAttemptAt": "2026-11-30T11:01:01.157087Z",
-      "lastSuccessAt": "2026-11-30T11:01:01.157087Z",
-      "lastNewStoryAt": "2026-11-28T11:01:00.669630Z",
-      "lastFullAttemptAt": "2026-11-30T11:01:01.157087Z",
-      "errors": [
-        "https://www.newscientist.com/article/2601111-crispr-is-now-being-used-to-control-genes-instead-of-editing-them/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS: ValueError: evidenceQuote not present in article"
-      ],
-      "failedUrls": [
-        "https://www.newscientist.com/article/2601111-crispr-is-now-being-used-to-control-genes-instead-of-editing-them/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
-      ],
+      "lastAttemptAt": "2026-12-01T11:01:00.854812Z",
+      "lastSuccessAt": "2026-12-01T11:01:00.854812Z",
+      "lastNewStoryAt": "2026-12-01T11:01:00.854812Z",
+      "lastFullAttemptAt": "2026-12-01T11:01:00.854812Z",
+      "errors": [],
+      "failedUrls": [],
       "feedFailed": false,
       "candidateCount": 10,
-      "acceptedCount": 1,
-      "deferredCount": 3,
-      "rejectedCount": 1,
-      "retryCount": 3,
-      "nextRetryAt": "2026-11-30T15:01:01.157087Z"
+      "acceptedCount": 4,
+      "deferredCount": 5,
+      "rejectedCount": 0,
+      "retryCount": 0,
+      "nextRetryAt": null
     }
   },
-  "error": "Incomplete source checks: sciencedaily, newscientist",
+  "error": "Incomplete source checks: jpl, esa, sciencedaily, quanta, ars-science",
   "metrics": {
     "verifiedStories": 180,
     "sourceCounts": {
-      "Ars Technica Science": 22,
+      "Ars Technica Science": 21,
       "ESA": 14,
-      "NASA": 23,
-      "NASA JPL": 2,
-      "NSF": 2,
-      "New Scientist": 33,
-      "Quanta Magazine": 7,
-      "Science News": 28,
-      "ScienceDaily": 49
+      "NASA": 22,
+      "NASA JPL": 1,
+      "NSF": 3,
+      "New Scientist": 36,
+      "Quanta Magazine": 6,
+      "Science News": 27,
+      "ScienceDaily": 50
     },
     "topicCounts": {
-      "astronomy": 54,
-      "biology": 55,
+      "astronomy": 53,
+      "biology": 56,
       "chemistry": 3,
       "earth-science": 38,
-      "health": 32,
-      "physics": 31,
+      "health": 34,
+      "materials-science": 1,
+      "physics": 33,
       "social-science": 19,
       "technology": 62
     },
-    "newestStoryAgeHours": 14.72,
-    "maxPublicationLagHours": 423.64
+    "newestStoryAgeHours": 0.02,
+    "maxPublicationLagHours": 168.02
   }
 }

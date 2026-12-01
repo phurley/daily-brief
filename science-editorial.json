@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "section": "science",
-  "generatedAt": "2026-11-30T07:08:04.166505-05:00",
+  "generatedAt": "2026-12-01T08:46:16.254547-05:00",
   "stories": [
     {
       "id": "science-94c1eddf1933c77b",
@@ -62,61 +62,60 @@
       }
     },
     {
-      "id": "science-610a8dba03b4f860",
-      "title": "European spacecraft finds chaotic scene after asteroid deflection experiment",
-      "summary": "The European Space Agency's Hera spacecraft, following up on NASA's DART mission, has found Dimorphos tumbling wildly and surrounded by hundreds of boulders after the asteroid deflection experiment. The impact created a stadium-sized crater, nearly as large as the 151-meter asteroid itself, and significantly altered its shape. Scientists are studying the debris to understand its origin and implications for planetary defense.",
-      "finding": "The European Space Agency's Hera spacecraft, following up on NASA's DART mission, has found Dimorphos tumbling wildly and surrounded by hundreds of boulders after the asteroid deflection experiment. The impact created a stadium-sized crater, nearly as large as the 151-meter asteroid itself, and significantly altered its shape. Scientists are studying the debris to understand its origin and implications for planetary defense.",
-      "significance": "Understanding these physical consequences helps scientists calibrate predictive models to evaluate planetary defense strategies for deflecting threatening near-Earth asteroids.",
-      "caveat": "Scientists caution they need more information to confirm whether the observed boulder field was caused by the impact or represents relics from the ancient formation of the asteroid system.",
-      "url": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup",
-      "primarySourceUrl": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup",
+      "id": "science-c9f9bac1e23bb76f",
+      "title": "Seabird ‘spies’ could help spot ships that aren’t broadcasting their location",
+      "summary": "Researchers used audio and GPS data from tagged northern gannets and Balearic shearwaters to detect vessels, finding that up to 20% of detected vessels were not broadcasting their location. This method could help identify unreported fishing activity and improve assessments of bycatch risk, though the study had a small sample size and did not differentiate vessel types.",
+      "finding": "Researchers used audio and GPS data from tagged northern gannets and Balearic shearwaters to detect vessels, finding that up to 20% of detected vessels were not broadcasting their location. This method could help identify unreported fishing activity and improve assessments of bycatch risk, though the study had a small sample size and did not differentiate vessel types.",
+      "significance": "This approach could improve bycatch risk assessments and help reveal dark vessel activity associated with illegal, unreported, and unregulated fishing.",
+      "caveat": "The study was limited by a small sample size, produced false positives and false negatives, did not differentiate vessel size, and provided minimal information on vessel activities.",
+      "url": "https://www.newscientist.com/article/2600830-seabird-spies-could-help-spot-ships-that-arent-broadcasting-their-location",
+      "primarySourceUrl": "https://www.newscientist.com/article/2600830-seabird-spies-could-help-spot-ships-that-arent-broadcasting-their-location",
       "source": {
-        "name": "Ars Technica Science"
+        "name": "New Scientist"
       },
-      "sourceGroup": "Ars Technica Science",
+      "sourceGroup": "New Scientist",
       "sourceQuality": 1,
-      "publishedAt": "2026-11-25T22:36:45+00:00",
+      "publishedAt": "2026-11-25T19:00:00+00:00",
       "firstSeenAt": "2026-11-26T11:01:02.025983Z",
-      "checkedAt": "2026-11-29T11:01:01.667989Z",
-      "verifiedAt": "2026-11-29T11:01:01.667989Z",
-      "evidenceType": "agency-announcement",
+      "checkedAt": "2026-11-26T11:01:02.025983Z",
+      "verifiedAt": "2026-11-26T11:01:02.025983Z",
+      "evidenceType": "peer-reviewed-research",
       "topics": [
-        "astronomy",
+        "biology",
         "technology"
       ],
       "entities": [
-        "European Space Agency",
-        "Hera",
-        "NASA",
-        "DART",
-        "Dimorphos"
+        "University of Oxford",
+        "BirdLife International",
+        "Oceana",
+        "Science Advances"
       ],
       "milestoneStatus": "unknown",
-      "sourceUpdatedAt": "2026-11-26T00:37:05Z",
+      "paperUrl": "https://dx.doi.org/10.1126/sciadv.aeh2224",
       "editorial": {
         "state": "verified",
         "reviewedAt": "2026-11-29T06:27:53.232130-05:00",
         "expiresAt": "2026-12-02T06:27:53.232130-05:00",
         "inputFacts": {
-          "id": "science-610a8dba03b4f860",
-          "title": "European spacecraft finds chaotic scene after asteroid deflection experiment",
-          "url": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup",
-          "publishedAt": "2026-11-25T22:36:45Z",
-          "summary": "The Hera spacecraft found that NASA's DART impact left asteroid Dimorphos tumbling wildly, altered its global shape with a stadium-sized crater, and revealed hundreds of surrounding boulders.",
-          "finding": "The Hera spacecraft found that NASA's DART impact left asteroid Dimorphos tumbling wildly, altered its global shape with a stadium-sized crater, and revealed hundreds of surrounding boulders.",
-          "sourceUpdatedAt": "2026-11-26T00:37:05Z"
+          "id": "science-c9f9bac1e23bb76f",
+          "title": "Seabird ‘spies’ could help spot ships that aren’t broadcasting their location",
+          "url": "https://www.newscientist.com/article/2600830-seabird-spies-could-help-spot-ships-that-arent-broadcasting-their-location",
+          "publishedAt": "2026-11-25T19:00:00Z",
+          "summary": "Researchers demonstrated that seabirds tagged with mini audio recorders and GPS trackers can detect marine vessels that are not broadcasting their tracking data.",
+          "finding": "Researchers demonstrated that seabirds tagged with mini audio recorders and GPS trackers can detect marine vessels that are not broadcasting their tracking data.",
+          "sourceUpdatedAt": null
         },
         "policyKey": "fae75a7c8c5de67ba8af31f88f9db6437b6d3257b9d2241afffcfba51d83d1b6",
-        "publicationEvidence": "2026-11-25T22:36:45+00:00",
+        "publicationEvidence": "2026-11-25T19:00:00+00:00",
         "datePrecision": "time",
-        "sourceHash": "e1e7483acca407b46ee9a198f1b4b28b23cb934411bde9fb6e121e4c514d8cfb",
-        "relevance": 5,
+        "sourceHash": "fe00cc6e28ce9d960a1d609b29218fb28ea99135bfeb9c28d4bd0ac6376df501",
+        "relevance": 4,
         "novelty": 4,
-        "reason": "New findings from a follow-up mission to a significant planetary defense experiment, revealing unexpected and substantial consequences of the impact, are highly relevant and novel for science interests.",
-        "storyKey": "hera-dimorphos-dart-impact-findings",
+        "reason": "This study presents a novel application of bio-logging technology to address a significant environmental and criminology issue (illegal fishing) with potential for broader ecological monitoring.",
+        "storyKey": "seabird-vessel-detection",
         "localConnection": "",
         "grounded": true,
-        "groundingReason": "The European Space Agency's Hera spacecraft has provided new, direct observations of Dimorphos following the DART mission, revealing its wild tumbling, a stadium-sized crater that significantly altered its shape, and a surrounding field of hundreds of boulders. These are new findings that advance understanding of asteroid deflection and planetary defense."
+        "groundingReason": "The article supports all claims in the summary, including the methodology, the finding of up to 20% untracked vessels, and the limitations regarding sample size and vessel type differentiation. The study presents a new finding regarding the use of seabird audio and GPS data to detect untracked vessels, which is a technical advance in monitoring marine activity and assessing bycatch risk."
       }
     },
     {
@@ -176,21 +175,6 @@
   ],
   "corrections": [
     {
-      "id": "science-e205f809a395dc57",
-      "inputFacts": {
-        "id": "science-e205f809a395dc57",
-        "title": "Vagus nerve stimulation slows growth and spread of pancreatic cancer",
-        "url": "https://www.newscientist.com/article/2601187-vagus-nerve-stimulation-slows-growth-and-spread-of-pancreatic-cancer",
-        "publishedAt": "2026-11-27T14:00:00Z",
-        "summary": "An electrical implant stimulating the vagus nerve slowed pancreatic tumour growth and spread in mice, while also increasing susceptibility to anti-PD1 immunotherapy.",
-        "finding": "An electrical implant stimulating the vagus nerve slowed pancreatic tumour growth and spread in mice, while also increasing susceptibility to anti-PD1 immunotherapy.",
-        "sourceUpdatedAt": "2026-11-27T14:01:37Z"
-      },
-      "publishedAt": "2026-11-27T14:00:00+00:00",
-      "publicationEvidence": "2026-11-27T14:00:00+00:00",
-      "datePrecision": "time"
-    },
-    {
       "id": "science-94c1eddf1933c77b",
       "inputFacts": {
         "id": "science-94c1eddf1933c77b",
@@ -203,21 +187,6 @@
       },
       "publishedAt": "2026-11-27T09:00:00+00:00",
       "publicationEvidence": "2026-11-27T09:00:00+00:00",
-      "datePrecision": "time"
-    },
-    {
-      "id": "science-610a8dba03b4f860",
-      "inputFacts": {
-        "id": "science-610a8dba03b4f860",
-        "title": "European spacecraft finds chaotic scene after asteroid deflection experiment",
-        "url": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup",
-        "publishedAt": "2026-11-25T22:36:45Z",
-        "summary": "The Hera spacecraft found that NASA's DART impact left asteroid Dimorphos tumbling wildly, altered its global shape with a stadium-sized crater, and revealed hundreds of surrounding boulders.",
-        "finding": "The Hera spacecraft found that NASA's DART impact left asteroid Dimorphos tumbling wildly, altered its global shape with a stadium-sized crater, and revealed hundreds of surrounding boulders.",
-        "sourceUpdatedAt": "2026-11-26T00:37:05Z"
-      },
-      "publishedAt": "2026-11-25T22:36:45+00:00",
-      "publicationEvidence": "2026-11-25T22:36:45+00:00",
       "datePrecision": "time"
     },
     {
@@ -266,18 +235,93 @@
       "datePrecision": "time"
     },
     {
-      "id": "science-e3e5f0996b4fbd70",
+      "id": "science-97ad048332d7c330",
       "inputFacts": {
-        "id": "science-e3e5f0996b4fbd70",
-        "title": "Australia’s legless geckos evolved like snakes did",
-        "url": "https://www.sciencenews.org/article/legless-geckos-evolved-like-snakes",
-        "publishedAt": "2026-11-25T15:00:00Z",
-        "summary": "Pygopod geckos evolved dietary specializations and physical diversity patterns in body and tail ratios that closely resemble those of snakes rather than other legless lizards.",
-        "finding": "Pygopod geckos evolved dietary specializations and physical diversity patterns in body and tail ratios that closely resemble those of snakes rather than other legless lizards.",
-        "sourceUpdatedAt": "2026-11-25T15:00:00Z"
+        "id": "science-97ad048332d7c330",
+        "title": "We could keep CO2 locked up by pumping fizzy water underground",
+        "url": "https://www.newscientist.com/article/2601110-we-could-keep-co2-locked-up-by-pumping-fizzy-water-underground",
+        "publishedAt": "2026-12-01T11:00:00Z",
+        "summary": "A pilot trial demonstrated the injection and underground storage of 990 kilograms of carbon dioxide fully dissolved in subsurface water without apparent leakage.",
+        "finding": "A pilot trial demonstrated the injection and underground storage of 990 kilograms of carbon dioxide fully dissolved in subsurface water without apparent leakage.",
+        "sourceUpdatedAt": null
       },
-      "publishedAt": "2026-11-25T10:00:00-05:00",
-      "publicationEvidence": "2026-11-25T10:00:00-05:00",
+      "publishedAt": "2026-12-01T11:00:00+00:00",
+      "publicationEvidence": "2026-12-01T11:00:00+00:00",
+      "datePrecision": "time"
+    },
+    {
+      "id": "science-48e1192a2517be33",
+      "inputFacts": {
+        "id": "science-48e1192a2517be33",
+        "title": "November was the first-ever month to breach 2°C warming benchmark",
+        "url": "https://www.newscientist.com/article/2601517-november-was-the-first-ever-month-to-breach-2c-warming-benchmark",
+        "publishedAt": "2026-12-01T06:00:00Z",
+        "summary": "Data from Copernicus shows that the global average surface air temperature from November 1 to 29 reached 2.05°C above pre-industrial levels, marking the first month to exceed the 2°C threshold.",
+        "finding": "Data from Copernicus shows that the global average surface air temperature from November 1 to 29 reached 2.05°C above pre-industrial levels, marking the first month to exceed the 2°C threshold.",
+        "sourceUpdatedAt": "2026-12-01T10:32:43Z"
+      },
+      "publishedAt": "2026-12-01T06:00:00+00:00",
+      "publicationEvidence": "2026-12-01T06:00:00+00:00",
+      "datePrecision": "time"
+    },
+    {
+      "id": "science-bbf9c5ad957f51bb",
+      "inputFacts": {
+        "id": "science-bbf9c5ad957f51bb",
+        "title": "APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact",
+        "publishedAt": "2026-12-01T05:05:00Z",
+        "summary": "Images from the Hera mission reveal that asteroid Dimorphos has a new flattened region roughly the size of a stadium following the DART impact.",
+        "finding": "Images from the Hera mission reveal that asteroid Dimorphos has a new flattened region roughly the size of a stadium following the DART impact.",
+        "sourceUpdatedAt": "2026-12-01T05:05:00Z"
+      },
+      "publishedAt": "2026-12-01T00:05:00-05:00",
+      "publicationEvidence": "2026-12-01T00:05:00-05:00",
+      "datePrecision": "time"
+    },
+    {
+      "id": "science-1c15f7b86c5e152d",
+      "inputFacts": {
+        "id": "science-1c15f7b86c5e152d",
+        "title": "A nuclear explosion in space could devastate most of Earth’s satellites",
+        "url": "https://www.sciencenews.org/article/space-nuclear-explosion-satellites",
+        "publishedAt": "2026-11-30T16:00:00Z",
+        "summary": "Simulations indicate that a one-megaton nuclear explosion in space could produce radiation that disables over 99 percent of low Earth orbit satellites within 15 days.",
+        "finding": "Simulations indicate that a one-megaton nuclear explosion in space could produce radiation that disables over 99 percent of low Earth orbit satellites within 15 days.",
+        "sourceUpdatedAt": "2026-11-30T16:00:00Z"
+      },
+      "publishedAt": "2026-11-30T11:00:00-05:00",
+      "publicationEvidence": "2026-11-30T11:00:00-05:00",
+      "datePrecision": "time"
+    },
+    {
+      "id": "science-ac7a023bab21e3e7",
+      "inputFacts": {
+        "id": "science-ac7a023bab21e3e7",
+        "title": "Podcast: Can CRISPR change the future of food?",
+        "url": "https://www.nsf.gov/news/podcast-can-crispr-change-future-food",
+        "publishedAt": "2026-11-30T14:12:32Z",
+        "summary": "Researcher Yiping Qi developed a CRISPR-combo system aimed at transforming perennial crops.",
+        "finding": "Researcher Yiping Qi developed a CRISPR-combo system aimed at transforming perennial crops.",
+        "sourceUpdatedAt": "2026-11-30T14:12:32Z"
+      },
+      "publishedAt": "2026-11-30T09:12:32-05:00",
+      "publicationEvidence": "2026-11-30T09:12:32-0500",
+      "datePrecision": "time"
+    },
+    {
+      "id": "science-231cadebbf3f4f90",
+      "inputFacts": {
+        "id": "science-231cadebbf3f4f90",
+        "title": "Semaglutide could help manage obesity in young children",
+        "url": "https://www.sciencenews.org/article/semaglutide-obesity-young-children-bmi",
+        "publishedAt": "2026-11-30T14:00:00Z",
+        "summary": "In a Phase III clinical trial of children ages 6 to 11 with obesity, weekly semaglutide injections led to an average BMI decrease of 9.4 percent after two years, compared to an 8.4 percent increase with placebo.",
+        "finding": "In a Phase III clinical trial of children ages 6 to 11 with obesity, weekly semaglutide injections led to an average BMI decrease of 9.4 percent after two years, compared to an 8.4 percent increase with placebo.",
+        "sourceUpdatedAt": "2026-11-30T23:14:08Z"
+      },
+      "publishedAt": "2026-11-30T09:00:00-05:00",
+      "publicationEvidence": "2026-11-30T09:00:00-05:00",
       "datePrecision": "time"
     },
     {
@@ -287,8 +331,8 @@
         "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
         "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud",
         "publishedAt": "2026-11-29T05:05:00Z",
-        "summary": "Barnard 68 is a dark molecular cloud roughly 500 light-years away that is likely to collapse and form a new star system.",
-        "finding": "Barnard 68 is a dark molecular cloud roughly 500 light-years away that is likely to collapse and form a new star system.",
+        "summary": "Barnard 68 is a nearby dark molecular cloud roughly 500 light-years away and half a light-year across that is likely to collapse and form a new star system.",
+        "finding": "Barnard 68 is a nearby dark molecular cloud roughly 500 light-years away and half a light-year across that is likely to collapse and form a new star system.",
         "sourceUpdatedAt": "2026-11-29T05:05:00Z"
       },
       "publishedAt": "2026-11-29T00:05:00-05:00",
@@ -311,59 +355,44 @@
       "datePrecision": "time"
     },
     {
-      "id": "science-fdb09ed1f29c79af",
+      "id": "science-e205f809a395dc57",
       "inputFacts": {
-        "id": "science-fdb09ed1f29c79af",
-        "title": "Draining peatlands is responsible for a few percent of our global warming",
-        "url": "https://arstechnica.com/science/2026/11/draining-peatlands-is-responsible-for-a-few-percent-of-our-global-warming",
-        "publishedAt": "2026-11-26T12:15:42Z",
-        "summary": "Historical drainage of peatlands since 1800 accounts for approximately 2.7 percent of the human-caused change in Earth's energy budget as of 2020.",
-        "finding": "Historical drainage of peatlands since 1800 accounts for approximately 2.7 percent of the human-caused change in Earth's energy budget as of 2020.",
-        "sourceUpdatedAt": "2026-11-24T19:46:20Z"
+        "id": "science-e205f809a395dc57",
+        "title": "Vagus nerve stimulation slows growth and spread of pancreatic cancer",
+        "url": "https://www.newscientist.com/article/2601187-vagus-nerve-stimulation-slows-growth-and-spread-of-pancreatic-cancer",
+        "publishedAt": "2026-11-27T14:00:00Z",
+        "summary": "An electrical implant stimulating the vagus nerve slowed pancreatic tumour growth and spread in mice, while also increasing susceptibility to anti-PD1 immunotherapy.",
+        "finding": "An electrical implant stimulating the vagus nerve slowed pancreatic tumour growth and spread in mice, while also increasing susceptibility to anti-PD1 immunotherapy.",
+        "sourceUpdatedAt": "2026-11-27T14:01:37Z"
       },
-      "publishedAt": "2026-11-26T12:15:42+00:00",
-      "publicationEvidence": "2026-11-26T12:15:42+00:00",
-      "datePrecision": "time"
-    },
-    {
-      "id": "science-e7fbc7ba98c95709",
-      "inputFacts": {
-        "id": "science-e7fbc7ba98c95709",
-        "title": "Ultracold atoms could help unravel a major flaw in quantum theory",
-        "url": "https://www.newscientist.com/article/2600718-ultracold-atoms-could-help-unravel-a-major-flaw-in-quantum-theory",
-        "publishedAt": "2026-11-26T12:00:00Z",
-        "summary": "Researchers have proposed an experiment using ultracold atoms falling onto a detector to measure arrival-time distributions, aiming to resolve quantum theory's debate over calculating particle transit times.",
-        "finding": "Researchers have proposed an experiment using ultracold atoms falling onto a detector to measure arrival-time distributions, aiming to resolve quantum theory's debate over calculating particle transit times.",
-        "sourceUpdatedAt": null
-      },
-      "publishedAt": "2026-11-26T12:00:00+00:00",
-      "publicationEvidence": "2026-11-26T12:00:00+00:00",
+      "publishedAt": "2026-11-27T14:00:00+00:00",
+      "publicationEvidence": "2026-11-27T14:00:00+00:00",
       "datePrecision": "time"
     }
   ],
   "days": [
     {
-      "date": "2026-11-29",
-      "selectedIds": [
-        "science-610a8dba03b4f860",
-        "science-94c1eddf1933c77b",
-        "science-2fad27c0c8b8cff8"
-      ]
-    },
-    {
       "date": "2026-11-30",
       "selectedIds": [
-        "science-610a8dba03b4f860",
         "science-94c1eddf1933c77b",
-        "science-2fad27c0c8b8cff8"
+        "science-2fad27c0c8b8cff8",
+        "science-c9f9bac1e23bb76f"
       ]
     },
     {
       "date": "2026-12-01",
       "selectedIds": [
-        "science-610a8dba03b4f860",
         "science-94c1eddf1933c77b",
-        "science-2fad27c0c8b8cff8"
+        "science-2fad27c0c8b8cff8",
+        "science-c9f9bac1e23bb76f"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "selectedIds": [
+        "science-94c1eddf1933c77b",
+        "science-2fad27c0c8b8cff8",
+        "science-c9f9bac1e23bb76f"
       ]
     }
   ]

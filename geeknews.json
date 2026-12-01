@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-30T11:01:01.157087Z",
-  "editionDate": "2026-11-30",
+  "generatedAt": "2026-12-01T11:01:00.854812Z",
+  "editionDate": "2026-12-01",
   "starshipEstimatedLaunch": {
     "status": "targeted",
     "estimateLabel": "No earlier than September 18, 2026",
@@ -20,6 +20,363 @@
     ]
   },
   "stories": [
+    {
+      "id": "science-97ad048332d7c330",
+      "title": "We could keep CO2 locked up by pumping fizzy water underground",
+      "summary": "A pilot trial demonstrated the injection and underground storage of 990 kilograms of carbon dioxide fully dissolved in subsurface water without apparent leakage.",
+      "finding": "A pilot trial demonstrated the injection and underground storage of 990 kilograms of carbon dioxide fully dissolved in subsurface water without apparent leakage.",
+      "significance": "Dissolving CO2 in pumped subsurface water could enable localized, onshore carbon storage in permeable rock without requiring deep offshore drilling or caprocks.",
+      "caveat": "Wells must be drilled below potable water sources to avoid acidification, raising potential costs, and tracking dissolved CO2 remains difficult.",
+      "url": "https://www.newscientist.com/article/2601110-we-could-keep-co2-locked-up-by-pumping-fizzy-water-underground",
+      "primarySourceUrl": "https://www.newscientist.com/article/2601110-we-could-keep-co2-locked-up-by-pumping-fizzy-water-underground",
+      "source": {
+        "name": "New Scientist"
+      },
+      "sourceGroup": "New Scientist",
+      "sourceQuality": 1,
+      "publishedAt": "2026-12-01T11:00:00Z",
+      "firstSeenAt": "2026-12-01T11:01:00.854812Z",
+      "checkedAt": "2026-12-01T11:01:00.854812Z",
+      "verifiedAt": "2026-12-01T11:01:00.854812Z",
+      "evidenceType": "unknown",
+      "topics": [
+        "technology",
+        "earth-science"
+      ],
+      "entities": [
+        "Backwater",
+        "Norway",
+        "SINTEF",
+        "Rory Leslie",
+        "University of Edinburgh"
+      ],
+      "milestoneStatus": "unknown"
+    },
+    {
+      "id": "science-48e1192a2517be33",
+      "title": "November was the first-ever month to breach 2°C warming benchmark",
+      "summary": "Data from Copernicus shows that the global average surface air temperature from November 1 to 29 reached 2.05°C above pre-industrial levels, marking the first month to exceed the 2°C threshold.",
+      "finding": "Data from Copernicus shows that the global average surface air temperature from November 1 to 29 reached 2.05°C above pre-industrial levels, marking the first month to exceed the 2°C threshold.",
+      "significance": "The milestone, driven by greenhouse gas emissions and an intense El Niño, highlights unprecedented global heat anomalies and raises concerns about accelerating climate change and ecosystem stress.",
+      "caveat": "Briefly exceeding the 2°C warming mark does not breach the Paris Agreement target, which is calculated using a long-term average.",
+      "url": "https://www.newscientist.com/article/2601517-november-was-the-first-ever-month-to-breach-2c-warming-benchmark",
+      "primarySourceUrl": "https://www.newscientist.com/article/2601517-november-was-the-first-ever-month-to-breach-2c-warming-benchmark",
+      "source": {
+        "name": "New Scientist"
+      },
+      "sourceGroup": "New Scientist",
+      "sourceQuality": 1,
+      "publishedAt": "2026-12-01T06:00:00Z",
+      "firstSeenAt": "2026-12-01T11:01:00.854812Z",
+      "checkedAt": "2026-12-01T11:01:00.854812Z",
+      "verifiedAt": "2026-12-01T11:01:00.854812Z",
+      "evidenceType": "agency-announcement",
+      "topics": [
+        "earth-science"
+      ],
+      "entities": [
+        "Copernicus",
+        "New Scientist",
+        "University of Melbourne",
+        "Berkeley Earth"
+      ],
+      "milestoneStatus": "unknown",
+      "sourceUpdatedAt": "2026-12-01T10:32:43Z"
+    },
+    {
+      "id": "science-bbf9c5ad957f51bb",
+      "title": "APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact",
+      "summary": "Images from the Hera mission reveal that asteroid Dimorphos has a new flattened region roughly the size of a stadium following the DART impact.",
+      "finding": "Images from the Hera mission reveal that asteroid Dimorphos has a new flattened region roughly the size of a stadium following the DART impact.",
+      "significance": "Studying the impacted structure of Dimorphos helps scientists optimize the design of future planetary defense impactors to deflect hazardous asteroids.",
+      "caveat": "The source does not specify material limitations; independent verification is not established.",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact",
+      "primarySourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact",
+      "source": {
+        "name": "NASA"
+      },
+      "sourceGroup": "NASA",
+      "sourceQuality": 2,
+      "publishedAt": "2026-12-01T05:05:00Z",
+      "firstSeenAt": "2026-12-01T11:01:00.854812Z",
+      "checkedAt": "2026-12-01T11:01:00.854812Z",
+      "verifiedAt": "2026-12-01T11:01:00.854812Z",
+      "evidenceType": "explanatory-background",
+      "topics": [
+        "astronomy",
+        "technology"
+      ],
+      "entities": [
+        "NASA",
+        "DART",
+        "Didymos",
+        "Dimorphos",
+        "ESA"
+      ],
+      "milestoneStatus": "unknown",
+      "sourceUpdatedAt": "2026-12-01T05:05:00Z"
+    },
+    {
+      "id": "science-a0855b21ff0711c9",
+      "title": "AI threat to cryptography revealed as massively impractical",
+      "summary": "An unreleased AI model developed a new theoretical attack algorithm against lattice-based post-quantum cryptography that demonstrates an asymptotic advantage as key sizes grow.",
+      "finding": "An unreleased AI model developed a new theoretical attack algorithm against lattice-based post-quantum cryptography that demonstrates an asymptotic advantage as key sizes grow.",
+      "significance": "The work highlights AI's capability to identify vulnerabilities in mathematical assumptions underpinning cryptographic systems, though it currently does not compromise post-quantum standards.",
+      "caveat": "The algorithm is severely impractical, requiring computational resources so enormous that running it on a quantum computer would take far longer than the age of the universe.",
+      "url": "https://www.newscientist.com/article/2601605-ai-threat-to-cryptography-revealed-as-massively-impractical",
+      "primarySourceUrl": "https://www.newscientist.com/article/2601605-ai-threat-to-cryptography-revealed-as-massively-impractical",
+      "source": {
+        "name": "New Scientist"
+      },
+      "sourceGroup": "New Scientist",
+      "sourceQuality": 1,
+      "publishedAt": "2026-11-30T23:55:57Z",
+      "firstSeenAt": "2026-12-01T11:01:00.854812Z",
+      "checkedAt": "2026-12-01T11:01:00.854812Z",
+      "verifiedAt": "2026-12-01T11:01:00.854812Z",
+      "evidenceType": "unknown",
+      "topics": [
+        "technology",
+        "physics"
+      ],
+      "entities": [
+        "Anthropic",
+        "Claude",
+        "Cryptography Incident Review Group",
+        "CIRG",
+        "NIST"
+      ],
+      "milestoneStatus": "unknown",
+      "sourceUpdatedAt": "2026-12-01T09:45:03Z"
+    },
+    {
+      "id": "science-60425245fce1415d",
+      "title": "Cooling the head may reduce inflammation and help treat depression",
+      "summary": "In a small trial, wearing a cold cap for two hours daily over two weeks reduced depression scores by 85 percent alongside reduced inflammatory markers.",
+      "finding": "In a small trial, wearing a cold cap for two hours daily over two weeks reduced depression scores by 85 percent alongside reduced inflammatory markers.",
+      "significance": "Head cooling may provide mental health benefits similar to cold-water immersion without hazards such as hypothermia or cardiovascular risks.",
+      "caveat": "Participants likely knew their group assignment, which may have introduced placebo effects, and the study did not measure actual brain or tissue cooling.",
+      "url": "https://www.newscientist.com/article/2601512-cooling-the-head-may-reduce-inflammation-and-help-treat-depression",
+      "primarySourceUrl": "https://www.newscientist.com/article/2601512-cooling-the-head-may-reduce-inflammation-and-help-treat-depression",
+      "source": {
+        "name": "New Scientist"
+      },
+      "sourceGroup": "New Scientist",
+      "sourceQuality": 1,
+      "publishedAt": "2026-11-30T16:32:36Z",
+      "firstSeenAt": "2026-12-01T11:01:00.854812Z",
+      "checkedAt": "2026-12-01T11:01:00.854812Z",
+      "verifiedAt": "2026-12-01T11:01:00.854812Z",
+      "evidenceType": "peer-reviewed-research",
+      "topics": [
+        "health",
+        "biology"
+      ],
+      "entities": [
+        "Southeast University",
+        "University of Portsmouth",
+        "Pennsylvania State University",
+        "Honghong Yao",
+        "Heather Massey"
+      ],
+      "milestoneStatus": "unknown",
+      "paperUrl": "https://doi.org/10.1016/j.neuron.2026.11.001%20",
+      "sourceUpdatedAt": "2026-11-30T16:32:46Z"
+    },
+    {
+      "id": "science-e1c851980f9d4079",
+      "title": "Hubble Studies Galaxy Similar to Milky Way",
+      "summary": "The Hubble Space Telescope captured an image of the galaxy NGC 4394, which exhibits a distinct galactic bar and spiral arms, closely resembling astronomers' understanding of what the Milky Way galaxy would look like from a face-on perspective.",
+      "finding": "The Hubble Space Telescope captured an image of the galaxy NGC 4394, which exhibits a distinct galactic bar and spiral arms, closely resembling astronomers' understanding of what the Milky Way galaxy would look like from a face-on perspective.",
+      "significance": "Observing galaxies like NGC 4394 provides astronomers with a valuable external view of a galaxy structurally similar to our own, which can enhance understanding of the Milky Way's morphology and evolution.",
+      "caveat": "The source does not specify material limitations; independent verification is not established.",
+      "url": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way",
+      "primarySourceUrl": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way",
+      "source": {
+        "name": "NASA"
+      },
+      "sourceGroup": "NASA",
+      "sourceQuality": 2,
+      "publishedAt": "2026-11-30T16:16:57Z",
+      "firstSeenAt": "2026-12-01T11:01:00.854812Z",
+      "checkedAt": "2026-12-01T11:01:00.854812Z",
+      "verifiedAt": "2026-12-01T11:01:00.854812Z",
+      "evidenceType": "explanatory-background",
+      "topics": [
+        "astronomy"
+      ],
+      "entities": [
+        "Hubble Space Telescope",
+        "NGC 4394",
+        "Milky Way",
+        "NASA",
+        "ESA"
+      ],
+      "milestoneStatus": "completed"
+    },
+    {
+      "id": "science-1c15f7b86c5e152d",
+      "title": "A nuclear explosion in space could devastate most of Earth’s satellites",
+      "summary": "Simulations indicate that a one-megaton nuclear explosion in space could produce radiation that disables over 99 percent of low Earth orbit satellites within 15 days.",
+      "finding": "Simulations indicate that a one-megaton nuclear explosion in space could produce radiation that disables over 99 percent of low Earth orbit satellites within 15 days.",
+      "significance": "Such a blast could severely disrupt critical global communications and weather forecasting, leaving long-lasting radiation and debris that could damage replacement satellites for years.",
+      "caveat": "Preprint / working paper; peer review is not established. Simulations carry uncertainty because certain variables, such as individual satellite resilience to radiation, are difficult to model accurately.",
+      "url": "https://www.sciencenews.org/article/space-nuclear-explosion-satellites",
+      "primarySourceUrl": "https://www.sciencenews.org/article/space-nuclear-explosion-satellites",
+      "source": {
+        "name": "Science News"
+      },
+      "sourceGroup": "Science News",
+      "sourceQuality": 1,
+      "publishedAt": "2026-11-30T16:00:00Z",
+      "firstSeenAt": "2026-12-01T11:01:00.854812Z",
+      "checkedAt": "2026-12-01T11:01:00.854812Z",
+      "verifiedAt": "2026-12-01T11:01:00.854812Z",
+      "evidenceType": "preprint",
+      "topics": [
+        "technology",
+        "physics"
+      ],
+      "entities": [
+        "University of Wisconsin–Madison",
+        "MIT",
+        "RAND Corporation"
+      ],
+      "milestoneStatus": "unknown",
+      "paperUrl": "https://arxiv.org/abs/2611.09827",
+      "sourceUpdatedAt": "2026-11-30T16:00:00Z"
+    },
+    {
+      "id": "science-ac7a023bab21e3e7",
+      "title": "Podcast: Can CRISPR change the future of food?",
+      "summary": "Researcher Yiping Qi developed a CRISPR-combo system aimed at transforming perennial crops.",
+      "finding": "Researcher Yiping Qi developed a CRISPR-combo system aimed at transforming perennial crops.",
+      "significance": "The technology could impact agricultural genomics and the future development of food crops.",
+      "caveat": "The source does not specify material limitations; independent verification is not established.",
+      "url": "https://www.nsf.gov/news/podcast-can-crispr-change-future-food",
+      "primarySourceUrl": "https://www.nsf.gov/news/podcast-can-crispr-change-future-food",
+      "source": {
+        "name": "NSF"
+      },
+      "sourceGroup": "NSF",
+      "sourceQuality": 2,
+      "publishedAt": "2026-11-30T14:12:32Z",
+      "firstSeenAt": "2026-12-01T11:01:00.854812Z",
+      "checkedAt": "2026-12-01T11:01:00.854812Z",
+      "verifiedAt": "2026-12-01T11:01:00.854812Z",
+      "evidenceType": "agency-announcement",
+      "topics": [
+        "biology",
+        "technology"
+      ],
+      "entities": [
+        "National Science Foundation",
+        "Yiping Qi",
+        "CRISPR"
+      ],
+      "milestoneStatus": "unknown",
+      "sourceUpdatedAt": "2026-11-30T14:12:32Z"
+    },
+    {
+      "id": "science-231cadebbf3f4f90",
+      "title": "Semaglutide could help manage obesity in young children",
+      "summary": "In a Phase III clinical trial of children ages 6 to 11 with obesity, weekly semaglutide injections led to an average BMI decrease of 9.4 percent after two years, compared to an 8.4 percent increase with placebo.",
+      "finding": "In a Phase III clinical trial of children ages 6 to 11 with obesity, weekly semaglutide injections led to an average BMI decrease of 9.4 percent after two years, compared to an 8.4 percent increase with placebo.",
+      "significance": "A third of the treated children no longer met the obesity threshold, indicating semaglutide could provide a viable medical intervention alongside lifestyle changes for younger children.",
+      "caveat": "Participants commonly experienced gastrointestinal issues, half grew at least 3.3 centimeters less than the placebo group, and longer-term studies are needed to evaluate adult health impacts.",
+      "url": "https://www.sciencenews.org/article/semaglutide-obesity-young-children-bmi",
+      "primarySourceUrl": "https://www.sciencenews.org/article/semaglutide-obesity-young-children-bmi",
+      "source": {
+        "name": "Science News"
+      },
+      "sourceGroup": "Science News",
+      "sourceQuality": 1,
+      "publishedAt": "2026-11-30T14:00:00Z",
+      "firstSeenAt": "2026-12-01T11:01:00.854812Z",
+      "checkedAt": "2026-12-01T11:01:00.854812Z",
+      "verifiedAt": "2026-12-01T11:01:00.854812Z",
+      "evidenceType": "peer-reviewed-research",
+      "topics": [
+        "health",
+        "biology"
+      ],
+      "entities": [
+        "semaglutide",
+        "New England Journal of Medicine",
+        "Food and Drug Administration",
+        "Yale School of Medicine",
+        "NYU Langone Health"
+      ],
+      "milestoneStatus": "unknown",
+      "paperUrl": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa2604058?__cf_chl_tk=ZEDvB0I9hgVyS3Jm6XOVEkGcG94NUzPTOke0UnUBbg8-1794857340-1.0.1.1-At4K7PnWqjfVgJPhslXfJDEED98J1pJvtb5NPOyfyn0",
+      "sourceUpdatedAt": "2026-11-30T23:14:08Z"
+    },
+    {
+      "id": "science-936f91c1d11bfb50",
+      "title": "This bullet-stopping metal foam could make cars dramatically safer",
+      "summary": "Computer simulations suggest that composite metal foam (CMF) could significantly enhance automotive safety by reducing crash severity and head injuries in high-speed frontal collisions. CMF front rails, when matched in weight and length to conventional designs, reduced peak deceleration by up to 84% and overall crash severity by up to 94% in simulated 55 mph impacts.",
+      "finding": "Computer simulations suggest that composite metal foam (CMF) could significantly enhance automotive safety by reducing crash severity and head injuries in high-speed frontal collisions. CMF front rails, when matched in weight and length to conventional designs, reduced peak deceleration by up to 84% and overall crash severity by up to 94% in simulated 55 mph impacts.",
+      "significance": "This material could revolutionize automotive safety by absorbing impact energy more effectively without adding weight, potentially making cars dramatically safer for occupants. Additionally, CMF's resistance to heat and fire, combined with its energy absorption, could protect electric vehicle batteries from damage and fire during crashes.",
+      "caveat": "The source does not specify material limitations; independent verification is not established.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm",
+      "primarySourceUrl": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm",
+      "source": {
+        "name": "ScienceDaily"
+      },
+      "sourceGroup": "ScienceDaily",
+      "sourceQuality": 1,
+      "publishedAt": "2026-11-30T12:45:40Z",
+      "firstSeenAt": "2026-12-01T11:01:00.854812Z",
+      "checkedAt": "2026-12-01T11:01:00.854812Z",
+      "verifiedAt": "2026-12-01T11:01:00.854812Z",
+      "evidenceType": "peer-reviewed-research",
+      "topics": [
+        "technology",
+        "physics",
+        "materials-science"
+      ],
+      "entities": [
+        "composite metal foam",
+        "CMF",
+        "North Carolina State University",
+        "Afsaneh Rabiei",
+        "Journal of Composites Science"
+      ],
+      "milestoneStatus": "unknown",
+      "paperUrl": "http://dx.doi.org/10.3390/jcs10090474"
+    },
+    {
+      "id": "science-b7127b46993c3bb3",
+      "title": "600 years of collective happiness research points to one surprisingly simple secret",
+      "summary": "In a synthesis of well-being science, researchers identified personal relationships as one of the most reliable predictors and powerful sources of happiness.",
+      "finding": "In a synthesis of well-being science, researchers identified personal relationships as one of the most reliable predictors and powerful sources of happiness.",
+      "significance": "The findings highlight that lasting well-being is an ongoing process that can be actively cultivated through personal relationships, meaningful activities, and daily habits rather than purely external circumstances.",
+      "caveat": "Estimated contributions of life factors to happiness are theoretical rather than fixed proportions, and some pioneers note that the expanding research field has become fractured.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
+      "primarySourceUrl": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
+      "source": {
+        "name": "ScienceDaily"
+      },
+      "sourceGroup": "ScienceDaily",
+      "sourceQuality": 1,
+      "publishedAt": "2026-11-30T12:25:06Z",
+      "firstSeenAt": "2026-12-01T11:01:00.854812Z",
+      "checkedAt": "2026-12-01T11:01:00.854812Z",
+      "verifiedAt": "2026-12-01T11:01:00.854812Z",
+      "evidenceType": "peer-reviewed-research",
+      "topics": [
+        "social-science"
+      ],
+      "entities": [
+        "Lara Aknin",
+        "Simon Fraser University",
+        "Journal of Happiness Studies",
+        "Harvard University",
+        "National Institute of Statistics and Economic Studies"
+      ],
+      "milestoneStatus": "unknown",
+      "paperUrl": "http://dx.doi.org/10.1007/s10902-026-01092-6"
+    },
     {
       "id": "science-c9102bce3d8c2e6d",
       "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
@@ -119,10 +476,10 @@
     {
       "id": "science-a377fa52c9ffff6f",
       "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
-      "summary": "Barnard 68 is a dark molecular cloud roughly 500 light-years away that is likely to collapse and form a new star system.",
-      "finding": "Barnard 68 is a dark molecular cloud roughly 500 light-years away that is likely to collapse and form a new star system.",
-      "significance": "Molecular clouds represent some of the coldest, most isolated regions in the universe and serve as primary nurseries for star formation.",
-      "caveat": "Scientists do not yet know precisely how molecular clouds like Barnard 68 form.",
+      "summary": "Barnard 68 is a nearby dark molecular cloud roughly 500 light-years away and half a light-year across that is likely to collapse and form a new star system.",
+      "finding": "Barnard 68 is a nearby dark molecular cloud roughly 500 light-years away and half a light-year across that is likely to collapse and form a new star system.",
+      "significance": "Molecular clouds create some of the coldest and most isolated environments in the universe, serving as primary locations for star formation.",
+      "caveat": "Scientists do not know precisely how molecular clouds like Barnard 68 initially form.",
       "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud",
       "primarySourceUrl": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud",
       "source": {
@@ -132,8 +489,8 @@
       "sourceQuality": 2,
       "publishedAt": "2026-11-29T05:05:00Z",
       "firstSeenAt": "2026-11-29T11:01:01.667989Z",
-      "checkedAt": "2026-11-29T11:01:01.667989Z",
-      "verifiedAt": "2026-11-29T11:01:01.667989Z",
+      "checkedAt": "2026-12-01T11:01:00.854812Z",
+      "verifiedAt": "2026-12-01T11:01:00.854812Z",
       "evidenceType": "explanatory-background",
       "topics": [
         "astronomy"
@@ -142,7 +499,8 @@
         "Barnard 68",
         "Ophiuchus",
         "ESO",
-        "VLT"
+        "NASA",
+        "GSFC"
       ],
       "milestoneStatus": "unknown",
       "sourceUpdatedAt": "2026-11-29T05:05:00Z"
@@ -415,10 +773,10 @@
     {
       "id": "science-f94555e807e5c09a",
       "title": "Ozone hole one of the largest in decades",
-      "summary": "According to observations from the Copernicus Sentinel-5P satellite, the 2026 Antarctic ozone hole expanded to 27.3 million square kilometers, ranking among the largest in 48 years.",
-      "finding": "According to observations from the Copernicus Sentinel-5P satellite, the 2026 Antarctic ozone hole expanded to 27.3 million square kilometers, ranking among the largest in 48 years.",
-      "significance": "Understanding how the ozone hole behaves helps scientists track atmospheric dynamics and monitor the long-term recovery of the ozone layer following international mitigation treaties.",
-      "caveat": "Although the ozone hole's spatial extent was unusually large, its depth remained close to average, and overall long-term ozone layer recovery continues on track despite annual fluctuations.",
+      "summary": "The 2026 Antarctic seasonal ozone hole reached 27.3 million square kilometers by September 20, ranking as one of the largest in 48 years, driven by a strong and persistent polar vortex.",
+      "finding": "The 2026 Antarctic seasonal ozone hole reached 27.3 million square kilometers by September 20, ranking as one of the largest in 48 years, driven by a strong and persistent polar vortex.",
+      "significance": "Despite its unusually large geographic area, satellite observations show its depth remained near average, indicating that natural annual variations occur while long-term recovery remains on track.",
+      "caveat": "Although the ozone hole was geographically expansive, its degree of ozone depletion was not as severe as other record-setting holes, and overall ozone hole extent naturally fluctuates year to year.",
       "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/copernicus/sentinel-5p/ozone-hole-one-of-the-largest-in-decades",
       "primarySourceUrl": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/copernicus/sentinel-5p/ozone-hole-one-of-the-largest-in-decades",
       "source": {
@@ -428,26 +786,27 @@
       "sourceQuality": 2,
       "publishedAt": "2026-11-26T13:00:00Z",
       "firstSeenAt": "2026-11-27T11:00:47.402580Z",
-      "checkedAt": "2026-11-29T11:01:01.667989Z",
-      "verifiedAt": "2026-11-29T11:01:01.667989Z",
+      "checkedAt": "2026-12-01T11:01:00.854812Z",
+      "verifiedAt": "2026-12-01T11:01:00.854812Z",
       "evidenceType": "agency-announcement",
       "topics": [
         "earth-science"
       ],
       "entities": [
-        "Copernicus Sentinel-5P",
+        "Sentinel-5P",
+        "Copernicus",
         "Tropomi",
-        "Copernicus Atmosphere Monitoring Service",
-        "Montreal Protocol"
+        "Copernicus Sentinel-5P",
+        "Antarctica"
       ],
       "milestoneStatus": "unknown"
     },
     {
       "id": "science-be25100da0168622",
       "title": "Watch live: Gaia releases its largest-ever goldmine of cosmic data",
-      "summary": "The European Space Agency will unveil Gaia Data Release 4, presenting cosmic observations gathered across half of the mission's 11-year operational lifetime.",
-      "finding": "The European Space Agency will unveil Gaia Data Release 4, presenting cosmic observations gathered across half of the mission's 11-year operational lifetime.",
-      "significance": "The release provides precise stellar data to improve understanding of the origin, structure, and evolutionary history of the Milky Way and neighbouring regions.",
+      "summary": "The European Space Agency scheduled the unveiling of Gaia Data Release 4, presenting cosmic data based on half of the observations collected over the Gaia mission's 11-year lifetime.",
+      "finding": "The European Space Agency scheduled the unveiling of Gaia Data Release 4, presenting cosmic data based on half of the observations collected over the Gaia mission's 11-year lifetime.",
+      "significance": "The comprehensive dataset covers position, distance, motions, brightness, and color for over two billion stars, aiding studies on the origin, structure, and history of the Milky Way.",
       "caveat": "The source does not specify material limitations; independent verification is not established.",
       "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/watch-live-gaia-releases-its-largest-ever-goldmine-of-cosmic-data",
       "primarySourceUrl": "https://www.esa.int/articles/about-us/directorates/science/gaia/watch-live-gaia-releases-its-largest-ever-goldmine-of-cosmic-data",
@@ -458,15 +817,16 @@
       "sourceQuality": 2,
       "publishedAt": "2026-11-26T12:39:02Z",
       "firstSeenAt": "2026-11-27T11:00:47.402580Z",
-      "checkedAt": "2026-11-29T11:01:01.667989Z",
-      "verifiedAt": "2026-11-29T11:01:01.667989Z",
+      "checkedAt": "2026-12-01T11:01:00.854812Z",
+      "verifiedAt": "2026-12-01T11:01:00.854812Z",
       "evidenceType": "mission-milestone",
       "topics": [
         "astronomy"
       ],
       "entities": [
         "European Space Agency",
-        "Gaia"
+        "Gaia",
+        "Milky Way"
       ],
       "milestoneStatus": "planned"
     },
@@ -486,7 +846,7 @@
       "sourceQuality": 1,
       "publishedAt": "2026-11-26T12:15:42Z",
       "firstSeenAt": "2026-11-27T11:00:47.402580Z",
-      "checkedAt": "2026-11-29T11:01:01.667989Z",
+      "checkedAt": "2026-12-01T11:01:00.854812Z",
       "verifiedAt": "2026-11-29T11:01:01.667989Z",
       "evidenceType": "peer-reviewed-research",
       "topics": [
@@ -536,10 +896,10 @@
     {
       "id": "science-610a8dba03b4f860",
       "title": "European spacecraft finds chaotic scene after asteroid deflection experiment",
-      "summary": "The Hera spacecraft found that NASA's DART impact left asteroid Dimorphos tumbling wildly, altered its global shape with a stadium-sized crater, and revealed hundreds of surrounding boulders.",
-      "finding": "The Hera spacecraft found that NASA's DART impact left asteroid Dimorphos tumbling wildly, altered its global shape with a stadium-sized crater, and revealed hundreds of surrounding boulders.",
-      "significance": "Understanding these physical consequences helps scientists calibrate predictive models to evaluate planetary defense strategies for deflecting threatening near-Earth asteroids.",
-      "caveat": "Scientists caution they need more information to confirm whether the observed boulder field was caused by the impact or represents relics from the ancient formation of the asteroid system.",
+      "summary": "ESA's Hera spacecraft revealed that NASA's DART collision created a stadium-sized crater on Dimorphos, altered its overall shape, left it tumbling in orbit, and produced a swarm of hundreds of surrounding boulders.",
+      "finding": "ESA's Hera spacecraft revealed that NASA's DART collision created a stadium-sized crater on Dimorphos, altered its overall shape, left it tumbling in orbit, and produced a swarm of hundreds of surrounding boulders.",
+      "significance": "Understanding Dimorphos's physical properties and collision dynamics will anchor computer models that guide future asteroid deflection strategies for planetary defense.",
+      "caveat": "Scientists have not yet confirmed whether the hundreds of surrounding boulders were directly blasted off by DART or are ancient remnants from Dimorphos's original formation.",
       "url": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup",
       "primarySourceUrl": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup",
       "source": {
@@ -549,8 +909,8 @@
       "sourceQuality": 1,
       "publishedAt": "2026-11-25T22:36:45Z",
       "firstSeenAt": "2026-11-26T11:01:02.025983Z",
-      "checkedAt": "2026-11-29T11:01:01.667989Z",
-      "verifiedAt": "2026-11-29T11:01:01.667989Z",
+      "checkedAt": "2026-12-01T11:01:00.854812Z",
+      "verifiedAt": "2026-12-01T11:01:00.854812Z",
       "evidenceType": "agency-announcement",
       "topics": [
         "astronomy",
@@ -559,12 +919,12 @@
       "entities": [
         "European Space Agency",
         "Hera",
-        "NASA",
-        "DART",
-        "Dimorphos"
+        "Dimorphos",
+        "Didymos",
+        "DART"
       ],
       "milestoneStatus": "unknown",
-      "sourceUpdatedAt": "2026-11-26T00:37:05Z"
+      "sourceUpdatedAt": "2026-11-30T13:56:16Z"
     },
     {
       "id": "science-c9f9bac1e23bb76f",
@@ -664,10 +1024,10 @@
     {
       "id": "science-c5dde3cab31bec2d",
       "title": "A cosmically close supernova may spill the stellar explosion’s secrets",
-      "summary": "Astronomers detected SN 2026ahvu, an exceptionally close type Ia supernova situated approximately 50 million light-years or less from Earth, with early data suggesting its progenitor white dwarf was under 100 million years old.",
-      "finding": "Astronomers detected SN 2026ahvu, an exceptionally close type Ia supernova situated approximately 50 million light-years or less from Earth, with early data suggesting its progenitor white dwarf was under 100 million years old.",
-      "significance": "Because type Ia supernovas are standard candles used to calculate cosmic expansion, observing a nearby, early-stage event could reveal the progenitor mechanisms that trigger these stellar explosions.",
-      "caveat": "Preprint / working paper; peer review is not established. The conclusions about the white dwarf's age are based on preliminary findings that have not yet been peer-reviewed.",
+      "summary": "Astronomers detected an unusually close type Ia supernova, SN 2026ahvu, before peak brightness, with preliminary findings suggesting the progenitor white dwarf was under 100 million years old.",
+      "finding": "Astronomers detected an unusually close type Ia supernova, SN 2026ahvu, before peak brightness, with preliminary findings suggesting the progenitor white dwarf was under 100 million years old.",
+      "significance": "Because type Ia supernovas serve as standard candles to measure cosmic distances, observing a rare, nearby explosion may clarify what triggers white dwarf reignition.",
+      "caveat": "Preprint / working paper; peer review is not established. The reported findings regarding the white dwarf's age are preliminary and based on an arXiv preprint rather than verified final analyses.",
       "url": "https://www.sciencenews.org/article/close-supernova-secrets-white-dwarf",
       "primarySourceUrl": "https://www.sciencenews.org/article/close-supernova-secrets-white-dwarf",
       "source": {
@@ -677,15 +1037,18 @@
       "sourceQuality": 1,
       "publishedAt": "2026-11-25T17:00:00Z",
       "firstSeenAt": "2026-11-26T11:01:02.025983Z",
-      "checkedAt": "2026-11-29T11:01:01.667989Z",
-      "verifiedAt": "2026-11-28T11:01:00.669630Z",
+      "checkedAt": "2026-12-01T11:01:00.854812Z",
+      "verifiedAt": "2026-12-01T11:01:00.854812Z",
       "evidenceType": "preprint",
       "topics": [
-        "astronomy"
+        "astronomy",
+        "physics"
       ],
       "entities": [
         "Johns Hopkins University",
-        "University of Oregon"
+        "University of Oregon",
+        "Sumit Sarbadhicary",
+        "Yvette Cendes"
       ],
       "milestoneStatus": "unknown",
       "paperUrl": "https://arxiv.org/abs/2611.09875",
@@ -694,10 +1057,10 @@
     {
       "id": "science-e3e5f0996b4fbd70",
       "title": "Australia’s legless geckos evolved like snakes did",
-      "summary": "Pygopod geckos evolved dietary specializations and physical diversity patterns in body and tail ratios that closely resemble those of snakes rather than other legless lizards.",
-      "finding": "Pygopod geckos evolved dietary specializations and physical diversity patterns in body and tail ratios that closely resemble those of snakes rather than other legless lizards.",
-      "significance": "The findings show that lacking limbs does not necessarily constrain evolutionary diversification, suggesting pygopods filled small-snake ecological niches in isolation before modern snakes arrived in Australia.",
-      "caveat": "Preprint / working paper; peer review is not established. An outside researcher notes that these findings should be paired with additional data regarding skull shape, habitat usage, and locomotion.",
+      "summary": "Pygopod legless geckos evolved dietary specializations and physical body-to-tail ratio diversity patterns that parallel snakes rather than other legless lizard groups.",
+      "finding": "Pygopod legless geckos evolved dietary specializations and physical body-to-tail ratio diversity patterns that parallel snakes rather than other legless lizard groups.",
+      "significance": "The findings suggest that limb loss does not inherently limit evolutionary diversification, and that pygopods likely filled small-snake ecological niches in isolated prehistoric Australia.",
+      "caveat": "Preprint / working paper; peer review is not established. The study does not yet incorporate data on skull shape, specific biomechanical movements, or detailed habitat use across the species.",
       "url": "https://www.sciencenews.org/article/legless-geckos-evolved-like-snakes",
       "primarySourceUrl": "https://www.sciencenews.org/article/legless-geckos-evolved-like-snakes",
       "source": {
@@ -707,18 +1070,18 @@
       "sourceQuality": 1,
       "publishedAt": "2026-11-25T15:00:00Z",
       "firstSeenAt": "2026-11-26T11:01:02.025983Z",
-      "checkedAt": "2026-11-29T11:01:01.667989Z",
-      "verifiedAt": "2026-11-28T11:01:00.669630Z",
+      "checkedAt": "2026-12-01T11:01:00.854812Z",
+      "verifiedAt": "2026-12-01T11:01:00.854812Z",
       "evidenceType": "preprint",
       "topics": [
         "biology"
       ],
       "entities": [
-        "Ian Brennan",
         "Queensland Museum Kurilpa",
-        "Sonal Singhal",
         "California State University, Dominguez Hills",
-        "Lialis"
+        "Lialis",
+        "Ian Brennan",
+        "Sonal Singhal"
       ],
       "milestoneStatus": "unknown",
       "paperUrl": "https://www.biorxiv.org/content/10.64898/2026.06.22.733657v2.abstract?%3Fcollection=",
@@ -727,10 +1090,10 @@
     {
       "id": "science-95f59a69a76e0c0a",
       "title": "Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter",
-      "summary": "Physicists are developing and testing novel experimental methods, such as nuclear clocks, levitated micro-magnets, and atom interferometers, to search for ultralight dark matter candidates like axions.",
-      "finding": "Physicists are developing and testing novel experimental methods, such as nuclear clocks, levitated micro-magnets, and atom interferometers, to search for ultralight dark matter candidates like axions.",
-      "significance": "Because traditional searches for weakly interacting massive particles have largely yielded null results, probing ultralight wave-like particles opens an alternative pathway to discovering the universe's missing mass.",
-      "caveat": "Searching for axions requires testing many specific mass ranges with unique detector sizes, and proof-of-concept experiments have not yet reached the scale or global coverage needed to confirm dark matter signals.",
+      "summary": "Physicists are developing diverse experimental techniques, including atom interferometers, nuclear atomic clocks, levitating dust-sized magnets, and geomagnetic data analysis, to search for ultralight dark matter candidates such as axions.",
+      "finding": "Physicists are developing diverse experimental techniques, including atom interferometers, nuclear atomic clocks, levitating dust-sized magnets, and geomagnetic data analysis, to search for ultralight dark matter candidates such as axions.",
+      "significance": "As traditional searches for weakly interacting massive particles yield null results, probing ultralight particles could reveal whether dark matter behaves as vast waves and help solve fundamental theoretical puzzles like the strong CP problem.",
+      "caveat": "Many setups remain proofs of concept, require worldwide data to verify ambiguous signals, or may fail to detect dark matter if it instead comprises other phenomena like primordial black holes.",
       "url": "https://www.quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125",
       "primarySourceUrl": "https://www.quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125",
       "source": {
@@ -740,22 +1103,21 @@
       "sourceQuality": 1,
       "publishedAt": "2026-11-25T14:00:49Z",
       "firstSeenAt": "2026-11-26T11:01:02.025983Z",
-      "checkedAt": "2026-11-29T11:01:01.667989Z",
-      "verifiedAt": "2026-11-29T11:01:01.667989Z",
-      "evidenceType": "peer-reviewed-research",
+      "checkedAt": "2026-12-01T11:01:00.854812Z",
+      "verifiedAt": "2026-12-01T11:01:00.854812Z",
+      "evidenceType": "explanatory-background",
       "topics": [
         "physics",
         "astronomy"
       ],
       "entities": [
-        "DESY",
-        "Imperial College London",
         "Kyoto University",
-        "Leiden University",
-        "Yale University"
+        "Yale University",
+        "DESY",
+        "Vienna University of Technology",
+        "Imperial College London"
       ],
       "milestoneStatus": "unknown",
-      "paperUrl": "https://www.nature.com/articles/s41586-026-11084-4",
       "sourceUpdatedAt": "2026-11-25T14:24:09Z"
     },
     {
@@ -1016,10 +1378,10 @@
     {
       "id": "science-239d5156f08bd8a9",
       "title": "Half of NASA's aging Mars fleet knocked offline by technical issues",
-      "summary": "NASA's Perseverance rover and Odyssey orbiter have suspended science operations at Mars due to separate technical issues involving radio communications and a reaction wheel.",
-      "finding": "NASA's Perseverance rover and Odyssey orbiter have suspended science operations at Mars due to separate technical issues involving radio communications and a reaction wheel.",
-      "significance": "Odyssey's wheel failure risks depleting its fuel in one to two months, threatening a key communications relay, while Perseverance is temporarily limited to lower-bandwidth direct communications.",
-      "caveat": "Further testing is required to verify whether Odyssey's reaction wheel can be recovered, and Perseverance's science operations remain paused while radio issues are evaluated.",
+      "summary": "NASA's Perseverance rover and Odyssey orbiter have suspended science operations at Mars due to separate technical issues involving radio communications and a failing reaction wheel.",
+      "finding": "NASA's Perseverance rover and Odyssey orbiter have suspended science operations at Mars due to separate technical issues involving radio communications and a failing reaction wheel.",
+      "significance": "Odyssey's reaction wheel failure risks depleting its remaining fuel within months, while Perseverance's radio faults hinder high-rate communications and science operations on the Martian surface.",
+      "caveat": "Further testing is needed to determine whether Odyssey's reaction wheel is recoverable, and managers are evaluating potential causes before resuming use of Perseverance's UHF radios.",
       "url": "https://arstechnica.com/space/2026/11/half-of-nasas-aging-mars-fleet-knocked-offline-by-technical-issues",
       "primarySourceUrl": "https://arstechnica.com/space/2026/11/half-of-nasas-aging-mars-fleet-knocked-offline-by-technical-issues",
       "source": {
@@ -1029,19 +1391,18 @@
       "sourceQuality": 1,
       "publishedAt": "2026-11-24T22:50:11Z",
       "firstSeenAt": "2026-11-25T11:00:07.165954Z",
-      "checkedAt": "2026-11-29T11:01:01.667989Z",
-      "verifiedAt": "2026-11-28T11:01:00.669630Z",
+      "checkedAt": "2026-12-01T11:01:00.854812Z",
+      "verifiedAt": "2026-12-01T11:01:00.854812Z",
       "evidenceType": "mission-milestone",
       "topics": [
-        "technology",
-        "astronomy"
+        "astronomy",
+        "technology"
       ],
       "entities": [
         "NASA",
         "Perseverance",
         "Odyssey",
-        "Jet Propulsion Laboratory",
-        "Blue Origin"
+        "Jet Propulsion Laboratory"
       ],
       "milestoneStatus": "delayed",
       "sourceUpdatedAt": "2026-11-25T13:45:51Z"
@@ -1439,10 +1800,10 @@
     {
       "id": "science-55ba7087d6ed3460",
       "title": "Euclid breaks own quasar record by 40 million years",
-      "summary": "The Euclid space telescope identified the most distant known quasar, J1504+6252, at redshift 8.13, powered by a 360-million-solar-mass black hole observed 630 million years after the Big Bang.",
-      "finding": "The Euclid space telescope identified the most distant known quasar, J1504+6252, at redshift 8.13, powered by a 360-million-solar-mass black hole observed 630 million years after the Big Bang.",
-      "significance": "This discovery marks the first quasar detected beyond a redshift of 8 and challenges existing theoretical models of how supermassive black holes formed and grew so rapidly in the early Universe.",
-      "caveat": "The source does not specify material limitations; independent verification is not established.",
+      "summary": "The Euclid space telescope detected the most distant quasar known, J1504+6252, at a redshift of 8.13, powered by a 360-million-solar-mass black hole seen roughly 630 million years after the Big Bang.",
+      "finding": "The Euclid space telescope detected the most distant quasar known, J1504+6252, at a redshift of 8.13, powered by a 360-million-solar-mass black hole seen roughly 630 million years after the Big Bang.",
+      "significance": "The quasar is the first discovered beyond a redshift of 8, and its massive size combined with a slow accretion rate challenges models of early black hole formation and growth.",
+      "caveat": "Such objects are exceptionally rare, with astronomers anticipating at most a few tens of redshift 8 quasars to be detected across Euclid's entire survey.",
       "url": "https://www.esa.int/articles/about-us/directorates/science/euclid/euclid-breaks-own-quasar-record-by-40-million-years",
       "primarySourceUrl": "https://www.esa.int/articles/about-us/directorates/science/euclid/euclid-breaks-own-quasar-record-by-40-million-years",
       "source": {
@@ -1452,8 +1813,8 @@
       "sourceQuality": 2,
       "publishedAt": "2026-11-24T08:00:00Z",
       "firstSeenAt": "2026-11-25T11:00:07.165954Z",
-      "checkedAt": "2026-11-29T11:01:01.667989Z",
-      "verifiedAt": "2026-11-29T11:01:01.667989Z",
+      "checkedAt": "2026-12-01T11:01:00.854812Z",
+      "verifiedAt": "2026-12-01T11:01:00.854812Z",
       "evidenceType": "peer-reviewed-research",
       "topics": [
         "astronomy",
@@ -1464,7 +1825,7 @@
         "European Space Agency",
         "James Webb Space Telescope",
         "W.M. Keck Observatory",
-        "Large Binocular Telescope Observatory"
+        "Hubble Space Telescope"
       ],
       "milestoneStatus": "unknown",
       "paperUrl": "https://www.aanda.org/10.1051/0004-6361/202662243"
@@ -1632,9 +1993,9 @@
     {
       "id": "science-cb77f90b6419809d",
       "title": "Podcast: Tiny robots could revolutionize medicine",
-      "summary": "Researchers are developing micro-robotics intended for biomedical uses, such as drug delivery, breaking down blood clots, and cellular patterning.",
-      "finding": "Researchers are developing micro-robotics intended for biomedical uses, such as drug delivery, breaking down blood clots, and cellular patterning.",
-      "significance": "Advancing micro-robotics could improve targeted therapies and enable delicate medical interventions inside the human body.",
+      "summary": "Researcher Sambeeta Das is developing micro robotics aimed at various biomedical uses, including blood clot treatment, medicine delivery, and cellular patterning.",
+      "finding": "Researcher Sambeeta Das is developing micro robotics aimed at various biomedical uses, including blood clot treatment, medicine delivery, and cellular patterning.",
+      "significance": "Micro robotics could advance medical interventions by enabling precise drug delivery and targeted physical treatments inside the body.",
       "caveat": "The source does not specify material limitations; independent verification is not established.",
       "url": "https://www.nsf.gov/news/podcast-tiny-robots-could-revolutionize-medicine",
       "primarySourceUrl": "https://www.nsf.gov/news/podcast-tiny-robots-could-revolutionize-medicine",
@@ -1645,12 +2006,13 @@
       "sourceQuality": 2,
       "publishedAt": "2026-11-23T16:00:19Z",
       "firstSeenAt": "2026-11-24T11:01:01.050443Z",
-      "checkedAt": "2026-11-29T11:01:01.667989Z",
-      "verifiedAt": "2026-11-24T11:01:01.050443Z",
-      "evidenceType": "explanatory-background",
+      "checkedAt": "2026-12-01T11:01:00.854812Z",
+      "verifiedAt": "2026-12-01T11:01:00.854812Z",
+      "evidenceType": "agency-announcement",
       "topics": [
         "technology",
-        "health"
+        "health",
+        "biology"
       ],
       "entities": [
         "U.S. National Science Foundation",
@@ -1662,9 +2024,9 @@
     {
       "id": "science-015fec0b34ff3654",
       "title": "Podcast: Helping doctors save lives before it's too late",
-      "summary": "Researcher Suchi Saria has developed and implemented a real-time super intelligence system designed to save lives by monitoring patients for signs of sepsis.",
-      "finding": "Researcher Suchi Saria has developed and implemented a real-time super intelligence system designed to save lives by monitoring patients for signs of sepsis.",
-      "significance": "The approach demonstrates how advances in artificial intelligence and biotechnology can be applied in clinical settings to potentially detect life-threatening conditions earlier.",
+      "summary": "A real-time super intelligence system has been developed and deployed to save lives by actively monitoring patients for signs of sepsis.",
+      "finding": "A real-time super intelligence system has been developed and deployed to save lives by actively monitoring patients for signs of sepsis.",
+      "significance": "The technology demonstrates the practical use of advanced intelligence systems to detect life-threatening medical conditions early and improve clinical outcomes.",
       "caveat": "The source does not specify material limitations; independent verification is not established.",
       "url": "https://www.nsf.gov/news/podcast-helping-doctors-save-lives-its-too-late",
       "primarySourceUrl": "https://www.nsf.gov/news/podcast-helping-doctors-save-lives-its-too-late",
@@ -1675,8 +2037,8 @@
       "sourceQuality": 2,
       "publishedAt": "2026-11-23T16:00:03Z",
       "firstSeenAt": "2026-11-24T11:01:01.050443Z",
-      "checkedAt": "2026-11-29T11:01:01.667989Z",
-      "verifiedAt": "2026-11-24T11:01:01.050443Z",
+      "checkedAt": "2026-12-01T11:01:00.854812Z",
+      "verifiedAt": "2026-12-01T11:01:00.854812Z",
       "evidenceType": "agency-announcement",
       "topics": [
         "technology",
@@ -1684,7 +2046,10 @@
       ],
       "entities": [
         "NSF",
-        "Suchi Saria"
+        "Suchi Saria",
+        "Directorate for Computer and Information Science and Engineering",
+        "Directorate for Mathematical and Physical Sciences",
+        "Directorate for Technology, Innovation and Partnerships"
       ],
       "milestoneStatus": "unknown",
       "sourceUpdatedAt": "2026-11-23T16:00:03Z"
@@ -1726,10 +2091,10 @@
     {
       "id": "science-3c49d0cf93cf9eff",
       "title": "The Incredible, Elegant DNA Repair System Makes Gene Editing Work",
-      "summary": "Gene-editing technologies such as CRISPR-Cas and base editing rely on native cellular DNA repair pathways, including homologous recombination and nonhomologous end joining, to mend targeted breaks and introduce modifications.",
-      "finding": "Gene-editing technologies such as CRISPR-Cas and base editing rely on native cellular DNA repair pathways, including homologous recombination and nonhomologous end joining, to mend targeted breaks and introduce modifications.",
-      "significance": "Harnessing natural repair systems allows researchers to precisely cut, mutate, or insert genes to study and potentially treat genetic diseases.",
-      "caveat": "Techniques like base editing have been reported to lack sufficient precision for safe use in human embryos, and gene editing carries inherent risks of unintended modifications.",
+      "summary": "Gene-editing technologies like CRISPR-Cas and base editing rely on cells' native DNA repair mechanisms, such as homologous recombination, to insert or modify genetic code.",
+      "finding": "Gene-editing technologies like CRISPR-Cas and base editing rely on cells' native DNA repair mechanisms, such as homologous recombination, to insert or modify genetic code.",
+      "significance": "Understanding how cells naturally heal double-strand breaks and base lesions enables the development of molecular treatments for genetic disorders.",
+      "caveat": "Base editing has been reported as not sufficiently precise for safe application in human embryos, and gene editing carries inherent risks.",
       "url": "https://www.quantamagazine.org/the-incredible-elegant-dna-repair-system-makes-gene-editing-work-20261123",
       "primarySourceUrl": "https://www.quantamagazine.org/the-incredible-elegant-dna-repair-system-makes-gene-editing-work-20261123",
       "source": {
@@ -1739,16 +2104,18 @@
       "sourceQuality": 1,
       "publishedAt": "2026-11-23T15:27:11Z",
       "firstSeenAt": "2026-11-24T11:01:01.050443Z",
-      "checkedAt": "2026-11-29T11:01:01.667989Z",
-      "verifiedAt": "2026-11-29T11:01:01.667989Z",
+      "checkedAt": "2026-12-01T11:01:00.854812Z",
+      "verifiedAt": "2026-12-01T11:01:00.854812Z",
       "evidenceType": "explanatory-background",
       "topics": [
-        "biology"
+        "biology",
+        "health"
       ],
       "entities": [
         "University of Cologne",
         "Memorial Sloan Kettering Cancer Center",
-        "University of Sussex"
+        "University of Sussex",
+        "CRISPR-Cas"
       ],
       "milestoneStatus": "unknown",
       "sourceUpdatedAt": "2026-11-23T15:27:50Z"
@@ -3080,10 +3447,10 @@
     {
       "id": "science-54060f0c128ced07",
       "title": "NASA’s Voyager 1 Makes History Reaching One Light-Day From Earth",
-      "summary": "NASA's Voyager 1 spacecraft has reached a distance of one light-day from Earth, approximately 16.1 billion miles away, marking a new milestone in deep-space flight.",
-      "finding": "NASA's Voyager 1 spacecraft has reached a distance of one light-day from Earth, approximately 16.1 billion miles away, marking a new milestone in deep-space flight.",
-      "significance": "Voyager 1 is the farthest-flying human-made spacecraft, requiring a 24-hour transmission time each way for light-speed radio signals to reach Earth.",
-      "caveat": "Engineers have not received science and engineering data from the probe since November 14, relying instead on a carrier signal and trajectory modeling to confirm the milestone.",
+      "summary": "NASA's Voyager 1 spacecraft has reached a distance of one light-day from Earth, approximately 16.1 billion miles away.",
+      "finding": "NASA's Voyager 1 spacecraft has reached a distance of one light-day from Earth, approximately 16.1 billion miles away.",
+      "significance": "Voyager 1 is the farthest-flying human-made spacecraft, with its radio signals now requiring 24 hours each way to travel between the probe and Earth.",
+      "caveat": "Engineers have not received science and engineering data from Voyager 1 since November 14, 2026, confirming the milestone using its carrier signal and trajectory calculations.",
       "url": "https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth",
       "primarySourceUrl": "https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth",
       "source": {
@@ -3093,8 +3460,8 @@
       "sourceQuality": 2,
       "publishedAt": "2026-11-19T14:31:15Z",
       "firstSeenAt": "2026-11-20T11:01:01.132205Z",
-      "checkedAt": "2026-11-29T11:01:01.667989Z",
-      "verifiedAt": "2026-11-29T11:01:01.667989Z",
+      "checkedAt": "2026-12-01T11:01:00.854812Z",
+      "verifiedAt": "2026-12-01T11:01:00.854812Z",
       "evidenceType": "mission-milestone",
       "topics": [
         "astronomy",
@@ -3105,7 +3472,7 @@
         "NASA",
         "Jet Propulsion Laboratory",
         "Caltech",
-        "Sun"
+        "Earth"
       ],
       "milestoneStatus": "completed",
       "sourceUpdatedAt": "2026-11-19T14:31:18Z"
@@ -5454,415 +5821,60 @@
       ],
       "milestoneStatus": "completed",
       "sourceUpdatedAt": "2026-11-11T21:46:34Z"
-    },
-    {
-      "id": "science-4dcee2b3879b37c3",
-      "title": "Stone Age children left fingerprints on ancient art projects",
-      "summary": "Clay figurines from Natufian sites dating up to 15,000 years ago preserve fingerprints of adults and children, suggesting adults taught children how to shape clay.",
-      "finding": "Clay figurines from Natufian sites dating up to 15,000 years ago preserve fingerprints of adults and children, suggesting adults taught children how to shape clay.",
-      "significance": "The discovery offers rare physical evidence of intergenerational learning and prehistoric children's involvement in art and culture prior to the advent of agriculture.",
-      "caveat": "The exact function and purpose of the small Natufian figurines remain unknown.",
-      "url": "https://www.sciencenews.org/article/stone-age-children-made-art-clay-sculpt",
-      "primarySourceUrl": "https://www.sciencenews.org/article/stone-age-children-made-art-clay-sculpt",
-      "source": {
-        "name": "Science News"
-      },
-      "sourceGroup": "Science News",
-      "sourceQuality": 1,
-      "publishedAt": "2026-11-11T19:00:00Z",
-      "firstSeenAt": "2026-11-12T11:00:48.186424Z",
-      "checkedAt": "2026-11-17T11:01:01.149456Z",
-      "verifiedAt": "2026-11-17T11:01:01.149456Z",
-      "evidenceType": "peer-reviewed-research",
-      "topics": [
-        "social-science"
-      ],
-      "entities": [
-        "PLOS One",
-        "Hebrew University of Jerusalem",
-        "Grand Valley State University"
-      ],
-      "milestoneStatus": "unknown",
-      "paperUrl": "https://doi.org/10.1371/journal.pone.0360388",
-      "sourceUpdatedAt": "2026-11-11T19:00:00Z"
-    },
-    {
-      "id": "science-180d88ad69d22f79",
-      "title": "This magic mushroom can kill",
-      "summary": "Researchers discovered that the mushroom Galerina indica produces both the hallucinogen psilocybin and a deadly amatoxin called alpha-proamanitin.",
-      "finding": "Researchers discovered that the mushroom Galerina indica produces both the hallucinogen psilocybin and a deadly amatoxin called alpha-proamanitin.",
-      "significance": "It represents the first known fungal species confirmed to manufacture both deadly amatoxins and psychedelic psilocybin, highlighting unexpected chemical diversity in fungi.",
-      "caveat": "Limited knowledge of the fungi's evolutionary tree leaves uncertainty about the exact pathway through which psilocybin genes were acquired, and why mushrooms are poisonous remains unknown.",
-      "url": "https://www.sciencenews.org/article/dark-magic-mushroom-psilocybin-amatoxin",
-      "primarySourceUrl": "https://www.sciencenews.org/article/dark-magic-mushroom-psilocybin-amatoxin",
-      "source": {
-        "name": "Science News"
-      },
-      "sourceGroup": "Science News",
-      "sourceQuality": 1,
-      "publishedAt": "2026-11-11T16:00:00Z",
-      "firstSeenAt": "2026-11-12T11:00:48.186424Z",
-      "checkedAt": "2026-11-15T11:01:01.250099Z",
-      "verifiedAt": "2026-11-15T11:01:01.250099Z",
-      "evidenceType": "peer-reviewed-research",
-      "topics": [
-        "biology"
-      ],
-      "entities": [
-        "Andrew Kunik",
-        "Matthew Smith",
-        "University of Florida",
-        "Galerina indica",
-        "Current Biology"
-      ],
-      "milestoneStatus": "unknown",
-      "paperUrl": "https://www.cell.com/current-biology/fulltext/S0960-9822(26)01428-4",
-      "sourceUpdatedAt": "2026-11-11T16:00:00Z"
-    },
-    {
-      "id": "science-5398788b6a3f4743",
-      "title": "How a Metabolic Spark Could Have Jump-Started Life",
-      "summary": "Laboratory studies suggest proto-metabolic pathways, such as key components of the acetyl-CoA or reverse citric acid cycles, can form spontaneously from simple molecules with or without extreme hydrothermal conditions or metal catalysts.",
-      "finding": "Laboratory studies suggest proto-metabolic pathways, such as key components of the acetyl-CoA or reverse citric acid cycles, can form spontaneously from simple molecules with or without extreme hydrothermal conditions or metal catalysts.",
-      "significance": "Supports the hypothesis that self-sustaining energetic chemical reactions could have preceded genetic material like RNA and driven the initial emergence of life on Earth.",
-      "caveat": "Scientists do not yet understand how early metabolic reactions became stable enough to increase in complexity, connect with genetic mechanisms, or coexist inside cell membranes.",
-      "url": "https://www.quantamagazine.org/what-is-the-metabolism-first-theory-for-the-origin-of-life-20261111",
-      "primarySourceUrl": "https://www.quantamagazine.org/what-is-the-metabolism-first-theory-for-the-origin-of-life-20261111",
-      "source": {
-        "name": "Quanta Magazine"
-      },
-      "sourceGroup": "Quanta Magazine",
-      "sourceQuality": 1,
-      "publishedAt": "2026-11-11T15:10:30Z",
-      "firstSeenAt": "2026-11-12T11:00:48.186424Z",
-      "checkedAt": "2026-11-16T11:01:02.875720Z",
-      "verifiedAt": "2026-11-16T11:01:02.875720Z",
-      "evidenceType": "explanatory-background",
-      "topics": [
-        "biology"
-      ],
-      "entities": [
-        "William Martin",
-        "Martina Preiner",
-        "Max Planck Institute for Terrestrial Microbiology",
-        "Ramanarayanan Krishnamurthy"
-      ],
-      "milestoneStatus": "unknown",
-      "sourceUpdatedAt": "2026-11-12T16:29:19Z"
-    },
-    {
-      "id": "science-ac9927faad7ed128",
-      "title": "Light is hard to block from every direction. This physicist found a way",
-      "summary": "A physicist designed a new class of metamaterials termed gyromorphs, combining crystal-like order with liquidlike randomness to block light from penetrating at any angle.",
-      "finding": "A physicist designed a new class of metamaterials termed gyromorphs, combining crystal-like order with liquidlike randomness to block light from penetrating at any angle.",
-      "significance": "Such hybrid metamaterials could be applied to develop more energy-efficient optical computers that process and store information using light.",
-      "caveat": "The source does not specify material limitations; independent verification is not established.",
-      "url": "https://www.sciencenews.org/article/light-block-direction-physicist-sn10",
-      "primarySourceUrl": "https://www.sciencenews.org/article/light-block-direction-physicist-sn10",
-      "source": {
-        "name": "Science News"
-      },
-      "sourceGroup": "Science News",
-      "sourceQuality": 1,
-      "publishedAt": "2026-11-11T12:00:00Z",
-      "firstSeenAt": "2026-11-12T11:00:48.186424Z",
-      "checkedAt": "2026-11-15T11:01:01.250099Z",
-      "verifiedAt": "2026-11-15T11:01:01.250099Z",
-      "evidenceType": "unknown",
-      "topics": [
-        "physics",
-        "technology"
-      ],
-      "entities": [
-        "Stefano Martiniani",
-        "New York University",
-        "FReSCo"
-      ],
-      "milestoneStatus": "unknown",
-      "sourceUpdatedAt": "2026-11-11T12:00:00Z"
-    },
-    {
-      "id": "science-f881bc45f9b01c42",
-      "title": "APOD: 2026 November 11 – NGC 4449: Small Galaxy, Big Impact",
-      "summary": "Observations show NGC 4449 and similar dwarf galaxies lack more oxygen than expected by models, suggesting stellar winds and supernovae effectively expel oxygen and heavy elements into space.",
-      "finding": "Observations show NGC 4449 and similar dwarf galaxies lack more oxygen than expected by models, suggesting stellar winds and supernovae effectively expel oxygen and heavy elements into space.",
-      "significance": "Dwarf galaxies may play a substantial role in dispersing the heavy elements necessary for forming future stars, planets, and life across the universe.",
-      "caveat": "The source does not specify material limitations; independent verification is not established.",
-      "url": "https://science.nasa.gov/image-article/apod-2026-november-11-ngc-4449-small-galaxy-big-impact",
-      "primarySourceUrl": "https://science.nasa.gov/image-article/apod-2026-november-11-ngc-4449-small-galaxy-big-impact",
-      "source": {
-        "name": "NASA"
-      },
-      "sourceGroup": "NASA",
-      "sourceQuality": 2,
-      "publishedAt": "2026-11-11T05:05:00Z",
-      "firstSeenAt": "2026-11-11T11:00:46.709649Z",
-      "checkedAt": "2026-11-12T11:00:48.186424Z",
-      "verifiedAt": "2026-11-12T11:00:48.186424Z",
-      "evidenceType": "explanatory-background",
-      "topics": [
-        "astronomy"
-      ],
-      "entities": [
-        "NGC 4449",
-        "Milky Way",
-        "Hubble Space Telescope",
-        "NASA",
-        "ESA"
-      ],
-      "milestoneStatus": "unknown",
-      "sourceUpdatedAt": "2026-11-11T05:05:00Z"
-    },
-    {
-      "id": "science-db54524d5e99b1c6",
-      "title": "Water Surges Into Navajo Reservoir",
-      "summary": "Landsat 9 satellite imagery and ground data revealed that Navajo Reservoir rose by nearly 60 feet between September and November 2026, reaching 108 percent of its average capacity.",
-      "finding": "Landsat 9 satellite imagery and ground data revealed that Navajo Reservoir rose by nearly 60 feet between September and November 2026, reaching 108 percent of its average capacity.",
-      "significance": "Back-to-back extreme rain events ended short-term drought conditions across the Four Corners region, though they simultaneously triggered damaging river floods.",
-      "caveat": "While short-term drought conditions ended across the Southwest and Great Basin, long-term drought conditions continue to persist in certain areas.",
-      "url": "https://science.nasa.gov/earth/earth-observatory/water-surges-into-navajo-reservoir",
-      "primarySourceUrl": "https://science.nasa.gov/earth/earth-observatory/water-surges-into-navajo-reservoir",
-      "source": {
-        "name": "NASA"
-      },
-      "sourceGroup": "NASA",
-      "sourceQuality": 2,
-      "publishedAt": "2026-11-11T05:01:00Z",
-      "firstSeenAt": "2026-11-11T11:00:46.709649Z",
-      "checkedAt": "2026-11-11T11:00:46.709649Z",
-      "verifiedAt": "2026-11-11T11:00:46.709649Z",
-      "evidenceType": "agency-announcement",
-      "topics": [
-        "earth-science"
-      ],
-      "entities": [
-        "Navajo Reservoir",
-        "Landsat 9",
-        "U.S. Army Corps of Engineers",
-        "Bureau of Reclamation",
-        "San Juan River"
-      ],
-      "milestoneStatus": "unknown",
-      "sourceUpdatedAt": "2026-11-11T05:01:00Z"
-    },
-    {
-      "id": "science-a23485fd871564b0",
-      "title": "Astronomers discover hidden alien planet in James Webb images",
-      "summary": "Researchers developed a computational method named FLIP that uses a digital twin simulation of the James Webb Space Telescope to subtract starlight glare and reveal previously hidden exoplanets.",
-      "finding": "Researchers developed a computational method named FLIP that uses a digital twin simulation of the James Webb Space Telescope to subtract starlight glare and reveal previously hidden exoplanets.",
-      "significance": "The approach achieves two to 15 times greater detection sensitivity than conventional techniques and can uncover faint planets in archival telescope data without requiring hardware upgrades.",
-      "caveat": "The source does not specify material limitations; independent verification is not established.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261108233028.htm",
-      "primarySourceUrl": "https://www.sciencedaily.com/releases/2026/11/261108233028.htm",
-      "source": {
-        "name": "ScienceDaily"
-      },
-      "sourceGroup": "ScienceDaily",
-      "sourceQuality": 1,
-      "publishedAt": "2026-11-10T23:56:04Z",
-      "firstSeenAt": "2026-11-11T11:00:46.709649Z",
-      "checkedAt": "2026-11-11T11:00:46.709649Z",
-      "verifiedAt": "2026-11-11T11:00:46.709649Z",
-      "evidenceType": "peer-reviewed-research",
-      "topics": [
-        "astronomy",
-        "technology"
-      ],
-      "entities": [
-        "James Webb Space Telescope",
-        "California Institute of Technology",
-        "Katie Bouman",
-        "Rodrigo Ferrer-Chavez",
-        "Jason Wang"
-      ],
-      "milestoneStatus": "unknown",
-      "paperUrl": "http://dx.doi.org/10.1038/s41586-026-11213-z"
-    },
-    {
-      "id": "science-ee03630e6f626376",
-      "title": "Correcting quantum computer errors may be more complicated than expected",
-      "summary": "Multiple studies demonstrate that qubit environments can retain memory effects and violate the long-standing Markov assumption, producing correlated errors not accounted for in standard quantum error-correction methods.",
-      "finding": "Multiple studies demonstrate that qubit environments can retain memory effects and violate the long-standing Markov assumption, producing correlated errors not accounted for in standard quantum error-correction methods.",
-      "significance": "Correlated non-Markovian noise may limit the validity of theoretical fault-tolerance thresholds, potentially restricting the length or complexity of reliable computations on practical quantum computers.",
-      "caveat": "Researchers note that these noise models are difficult to fully characterize and that newer quantum error-correction codes or control algorithms may potentially adapt to and mitigate non-Markovian errors.",
-      "url": "https://www.newscientist.com/article/2598161-correcting-quantum-computer-errors-may-be-more-complicated-than-expected",
-      "primarySourceUrl": "https://www.newscientist.com/article/2598161-correcting-quantum-computer-errors-may-be-more-complicated-than-expected",
-      "source": {
-        "name": "New Scientist"
-      },
-      "sourceGroup": "New Scientist",
-      "sourceQuality": 1,
-      "publishedAt": "2026-11-10T20:00:00Z",
-      "firstSeenAt": "2026-11-11T11:00:46.709649Z",
-      "checkedAt": "2026-11-11T11:00:46.709649Z",
-      "verifiedAt": "2026-11-11T11:00:46.709649Z",
-      "evidenceType": "peer-reviewed-research",
-      "topics": [
-        "physics",
-        "technology"
-      ],
-      "entities": [
-        "IBM",
-        "Google",
-        "Karlsruhe Institute of Technology",
-        "Dartmouth College",
-        "Monash University"
-      ],
-      "milestoneStatus": "unknown",
-      "paperUrl": "https://journals.aps.org/prl/accepted/10.1103/j1r2-5ph7"
-    },
-    {
-      "id": "science-c45c5c281dd2928f",
-      "title": "NASA Invites Media, Public to Join Voyager 1 One-Light Day Activities",
-      "summary": "NASA announced that on November 18, 2026, the Voyager 1 spacecraft is scheduled to reach a distance of one light-day from Earth, exceeding 16 billion miles.",
-      "finding": "NASA announced that on November 18, 2026, the Voyager 1 spacecraft is scheduled to reach a distance of one light-day from Earth, exceeding 16 billion miles.",
-      "significance": "As the most distant human-made object, reaching one light-day means light or signals sent from Earth will require 24 hours to reach the probe as it explores interstellar space.",
-      "caveat": "The source does not specify material limitations; independent verification is not established.",
-      "url": "https://www.nasa.gov/news-release/nasa-invites-media-public-to-join-voyager-1-one-light-day-activities",
-      "primarySourceUrl": "https://www.nasa.gov/news-release/nasa-invites-media-public-to-join-voyager-1-one-light-day-activities",
-      "source": {
-        "name": "NASA JPL"
-      },
-      "sourceGroup": "NASA",
-      "sourceQuality": 2,
-      "publishedAt": "2026-11-10T19:22:45Z",
-      "firstSeenAt": "2026-11-28T11:01:00.669630Z",
-      "checkedAt": "2026-11-29T11:01:01.667989Z",
-      "verifiedAt": "2026-11-29T11:01:01.667989Z",
-      "evidenceType": "mission-milestone",
-      "topics": [
-        "astronomy",
-        "technology"
-      ],
-      "entities": [
-        "NASA",
-        "Voyager 1",
-        "Earth",
-        "Jet Propulsion Laboratory",
-        "Caltech"
-      ],
-      "milestoneStatus": "planned"
-    },
-    {
-      "id": "science-6103d40234ae1019",
-      "title": "NASA to Welcome Expedition 74 Astronauts Home at Space Center Houston",
-      "summary": "The Expedition 74 crew completed long-duration missions aboard the International Space Station, devoting more than 1,400 hours to scientific research and technology demonstrations.",
-      "finding": "The Expedition 74 crew completed long-duration missions aboard the International Space Station, devoting more than 1,400 hours to scientific research and technology demonstrations.",
-      "significance": "Their research advanced in-space 3D manufacturing, investigated human health effects of spaceflight, grew stem cells, crystallized proteins, and supported preparations for future Artemis exploration missions.",
-      "caveat": "The source does not specify material limitations; independent verification is not established.",
-      "url": "https://www.nasa.gov/news-release/nasa-to-welcome-expedition-74-astronauts-home-at-space-center-houston",
-      "primarySourceUrl": "https://www.nasa.gov/news-release/nasa-to-welcome-expedition-74-astronauts-home-at-space-center-houston",
-      "source": {
-        "name": "NASA"
-      },
-      "sourceGroup": "NASA",
-      "sourceQuality": 2,
-      "publishedAt": "2026-11-10T18:06:33Z",
-      "firstSeenAt": "2026-11-11T11:00:46.709649Z",
-      "checkedAt": "2026-11-11T11:00:46.709649Z",
-      "verifiedAt": "2026-11-11T11:00:46.709649Z",
-      "evidenceType": "mission-milestone",
-      "topics": [
-        "technology",
-        "health",
-        "biology"
-      ],
-      "entities": [
-        "NASA",
-        "International Space Station",
-        "Space Center Houston",
-        "ESA",
-        "Roscosmos"
-      ],
-      "milestoneStatus": "completed"
-    },
-    {
-      "id": "science-8bebeeb78f54a7d4",
-      "title": "High oil prices have led to a dip in global carbon emissions",
-      "summary": "An analysis estimates that global fossil fuel emissions dropped about 0.4 percent in 2026, driven largely by high oil prices rather than a lasting peak in emissions.",
-      "finding": "An analysis estimates that global fossil fuel emissions dropped about 0.4 percent in 2026, driven largely by high oil prices rather than a lasting peak in emissions.",
-      "significance": "Renewables and electric vehicles offset roughly 70 percent of energy demand growth, suggesting peak emissions could be reached within a few years if clean technology deployment continues to accelerate.",
-      "caveat": "The decline represents a short-term dip linked to high oil prices rather than permanent structural progress, and emissions are expected to resume increasing without continued shocks.",
-      "url": "https://arstechnica.com/science/2026/11/carbon-emissions-are-down-this-year-but-that-probably-wont-last",
-      "primarySourceUrl": "https://arstechnica.com/science/2026/11/carbon-emissions-are-down-this-year-but-that-probably-wont-last",
-      "source": {
-        "name": "Ars Technica Science"
-      },
-      "sourceGroup": "Ars Technica Science",
-      "sourceQuality": 1,
-      "publishedAt": "2026-11-10T16:29:27Z",
-      "firstSeenAt": "2026-11-11T11:00:46.709649Z",
-      "checkedAt": "2026-11-12T11:00:48.186424Z",
-      "verifiedAt": "2026-11-12T11:00:48.186424Z",
-      "evidenceType": "peer-reviewed-research",
-      "topics": [
-        "earth-science",
-        "technology"
-      ],
-      "entities": [
-        "Corinne Le Quéré",
-        "University of East Anglia",
-        "Global Carbon Project",
-        "International Monetary Fund",
-        "Nature Climate Change"
-      ],
-      "milestoneStatus": "unknown",
-      "paperUrl": "http://dx.doi.org/10.1038/s41558-026-02821-8",
-      "sourceUpdatedAt": "2026-11-10T16:41:09Z"
     }
   ],
   "scienceInterests": [],
   "selection": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "selectedIds": [
-      "science-c9102bce3d8c2e6d",
-      "science-0d8ae52d968ee722",
+      "science-ac7a023bab21e3e7",
+      "science-97ad048332d7c330",
+      "science-231cadebbf3f4f90",
+      "science-b7127b46993c3bb3",
       "science-f94555e807e5c09a",
-      "science-e205f809a395dc57",
-      "science-610a8dba03b4f860",
-      "science-95f59a69a76e0c0a"
+      "science-c9102bce3d8c2e6d"
     ],
     "reasons": {
-      "science-c9102bce3d8c2e6d": {
+      "science-ac7a023bab21e3e7": {
         "score": 33,
-        "source": "NASA",
-        "topic": "technology",
-        "publishedAt": "2026-11-29T20:17:39Z",
+        "source": "NSF",
+        "topic": "biology",
+        "publishedAt": "2026-11-30T14:12:32Z",
         "interestMatch": false
       },
-      "science-0d8ae52d968ee722": {
+      "science-97ad048332d7c330": {
+        "score": 32,
+        "source": "New Scientist",
+        "topic": "technology",
+        "publishedAt": "2026-12-01T11:00:00Z",
+        "interestMatch": false
+      },
+      "science-231cadebbf3f4f90": {
+        "score": 31,
+        "source": "Science News",
+        "topic": "health",
+        "publishedAt": "2026-11-30T14:00:00Z",
+        "interestMatch": false
+      },
+      "science-b7127b46993c3bb3": {
         "score": 31,
         "source": "ScienceDaily",
-        "topic": "biology",
-        "publishedAt": "2026-11-29T13:37:04Z",
+        "topic": "social-science",
+        "publishedAt": "2026-11-30T12:25:06Z",
         "interestMatch": false
       },
       "science-f94555e807e5c09a": {
-        "score": 30,
+        "score": 29,
         "source": "ESA",
         "topic": "earth-science",
         "publishedAt": "2026-11-26T13:00:00Z",
         "interestMatch": false
       },
-      "science-e205f809a395dc57": {
-        "score": 29,
-        "source": "New Scientist",
-        "topic": "health",
-        "publishedAt": "2026-11-27T14:00:00Z",
-        "interestMatch": false
-      },
-      "science-610a8dba03b4f860": {
+      "science-c9102bce3d8c2e6d": {
         "score": 27,
-        "source": "Ars Technica Science",
-        "topic": "astronomy",
-        "publishedAt": "2026-11-25T22:36:45Z",
-        "interestMatch": false
-      },
-      "science-95f59a69a76e0c0a": {
-        "score": 27,
-        "source": "Quanta Magazine",
-        "topic": "physics",
-        "publishedAt": "2026-11-25T14:00:49Z",
+        "source": "NASA",
+        "topic": "technology",
+        "publishedAt": "2026-11-29T20:17:39Z",
         "interestMatch": false
       }
     }
