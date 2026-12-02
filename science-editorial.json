@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "section": "science",
-  "generatedAt": "2026-12-01T08:46:16.254547-05:00",
+  "generatedAt": "2026-12-02T07:11:14.633224-05:00",
   "stories": [
     {
       "id": "science-94c1eddf1933c77b",
@@ -60,117 +60,6 @@
         "grounded": true,
         "groundingReason": "The article describes a new experimental observation of paraparticles using a quantum simulator, which is a significant scientific finding. All claims in the summary are directly supported by the article, including the number of qubits, the nature of the experiment (swapping, collision, piling tests), and the conclusion that it provides a proof of concept."
       }
-    },
-    {
-      "id": "science-c9f9bac1e23bb76f",
-      "title": "Seabird ‘spies’ could help spot ships that aren’t broadcasting their location",
-      "summary": "Researchers used audio and GPS data from tagged northern gannets and Balearic shearwaters to detect vessels, finding that up to 20% of detected vessels were not broadcasting their location. This method could help identify unreported fishing activity and improve assessments of bycatch risk, though the study had a small sample size and did not differentiate vessel types.",
-      "finding": "Researchers used audio and GPS data from tagged northern gannets and Balearic shearwaters to detect vessels, finding that up to 20% of detected vessels were not broadcasting their location. This method could help identify unreported fishing activity and improve assessments of bycatch risk, though the study had a small sample size and did not differentiate vessel types.",
-      "significance": "This approach could improve bycatch risk assessments and help reveal dark vessel activity associated with illegal, unreported, and unregulated fishing.",
-      "caveat": "The study was limited by a small sample size, produced false positives and false negatives, did not differentiate vessel size, and provided minimal information on vessel activities.",
-      "url": "https://www.newscientist.com/article/2600830-seabird-spies-could-help-spot-ships-that-arent-broadcasting-their-location",
-      "primarySourceUrl": "https://www.newscientist.com/article/2600830-seabird-spies-could-help-spot-ships-that-arent-broadcasting-their-location",
-      "source": {
-        "name": "New Scientist"
-      },
-      "sourceGroup": "New Scientist",
-      "sourceQuality": 1,
-      "publishedAt": "2026-11-25T19:00:00+00:00",
-      "firstSeenAt": "2026-11-26T11:01:02.025983Z",
-      "checkedAt": "2026-11-26T11:01:02.025983Z",
-      "verifiedAt": "2026-11-26T11:01:02.025983Z",
-      "evidenceType": "peer-reviewed-research",
-      "topics": [
-        "biology",
-        "technology"
-      ],
-      "entities": [
-        "University of Oxford",
-        "BirdLife International",
-        "Oceana",
-        "Science Advances"
-      ],
-      "milestoneStatus": "unknown",
-      "paperUrl": "https://dx.doi.org/10.1126/sciadv.aeh2224",
-      "editorial": {
-        "state": "verified",
-        "reviewedAt": "2026-11-29T06:27:53.232130-05:00",
-        "expiresAt": "2026-12-02T06:27:53.232130-05:00",
-        "inputFacts": {
-          "id": "science-c9f9bac1e23bb76f",
-          "title": "Seabird ‘spies’ could help spot ships that aren’t broadcasting their location",
-          "url": "https://www.newscientist.com/article/2600830-seabird-spies-could-help-spot-ships-that-arent-broadcasting-their-location",
-          "publishedAt": "2026-11-25T19:00:00Z",
-          "summary": "Researchers demonstrated that seabirds tagged with mini audio recorders and GPS trackers can detect marine vessels that are not broadcasting their tracking data.",
-          "finding": "Researchers demonstrated that seabirds tagged with mini audio recorders and GPS trackers can detect marine vessels that are not broadcasting their tracking data.",
-          "sourceUpdatedAt": null
-        },
-        "policyKey": "fae75a7c8c5de67ba8af31f88f9db6437b6d3257b9d2241afffcfba51d83d1b6",
-        "publicationEvidence": "2026-11-25T19:00:00+00:00",
-        "datePrecision": "time",
-        "sourceHash": "fe00cc6e28ce9d960a1d609b29218fb28ea99135bfeb9c28d4bd0ac6376df501",
-        "relevance": 4,
-        "novelty": 4,
-        "reason": "This study presents a novel application of bio-logging technology to address a significant environmental and criminology issue (illegal fishing) with potential for broader ecological monitoring.",
-        "storyKey": "seabird-vessel-detection",
-        "localConnection": "",
-        "grounded": true,
-        "groundingReason": "The article supports all claims in the summary, including the methodology, the finding of up to 20% untracked vessels, and the limitations regarding sample size and vessel type differentiation. The study presents a new finding regarding the use of seabird audio and GPS data to detect untracked vessels, which is a technical advance in monitoring marine activity and assessing bycatch risk."
-      }
-    },
-    {
-      "id": "science-2fad27c0c8b8cff8",
-      "title": "AI’s stunning progress in maths shows how little we understand it",
-      "summary": "An AI-assisted proof of the Riemann hypothesis, a long-standing mathematical problem, has been developed. While mathematicians generally believe the proof is valid, it is not yet fully comprehensible to humans, highlighting the advanced and still-mysterious capabilities of AI in complex problem-solving.",
-      "finding": "An AI-assisted proof of the Riemann hypothesis, a long-standing mathematical problem, has been developed. While mathematicians generally believe the proof is valid, it is not yet fully comprehensible to humans, highlighting the advanced and still-mysterious capabilities of AI in complex problem-solving.",
-      "significance": "Solving this centuries-old mathematical problem far earlier than anticipated highlights major leaps in AI problem-solving and rapid code verification capabilities.",
-      "caveat": "The proof is not yet comprehensible to humans and requires substantially more analysis to verify and understand.",
-      "url": "https://www.newscientist.com/article/2600491-ais-stunning-progress-in-maths-shows-how-little-we-understand-it",
-      "primarySourceUrl": "https://www.newscientist.com/article/2600491-ais-stunning-progress-in-maths-shows-how-little-we-understand-it",
-      "source": {
-        "name": "New Scientist"
-      },
-      "sourceGroup": "New Scientist",
-      "sourceQuality": 1,
-      "publishedAt": "2026-11-25T18:00:00+00:00",
-      "firstSeenAt": "2026-11-26T11:01:02.025983Z",
-      "checkedAt": "2026-11-26T11:01:02.025983Z",
-      "verifiedAt": "2026-11-26T11:01:02.025983Z",
-      "evidenceType": "unknown",
-      "topics": [
-        "technology"
-      ],
-      "entities": [
-        "G. H. Hardy",
-        "Terence Tao"
-      ],
-      "milestoneStatus": "unknown",
-      "sourceUpdatedAt": "2026-11-26T09:17:07Z",
-      "editorial": {
-        "state": "verified",
-        "reviewedAt": "2026-11-29T06:27:53.232130-05:00",
-        "expiresAt": "2026-12-02T06:27:53.232130-05:00",
-        "inputFacts": {
-          "id": "science-2fad27c0c8b8cff8",
-          "title": "AI’s stunning progress in maths shows how little we understand it",
-          "url": "https://www.newscientist.com/article/2600491-ais-stunning-progress-in-maths-shows-how-little-we-understand-it",
-          "publishedAt": "2026-11-25T18:00:00Z",
-          "summary": "Mathematicians report having what appears to be an AI-assisted proof of the Riemann hypothesis, though the full proof is not yet fully understood by humans.",
-          "finding": "Mathematicians report having what appears to be an AI-assisted proof of the Riemann hypothesis, though the full proof is not yet fully understood by humans.",
-          "sourceUpdatedAt": "2026-11-26T09:17:07Z"
-        },
-        "policyKey": "fae75a7c8c5de67ba8af31f88f9db6437b6d3257b9d2241afffcfba51d83d1b6",
-        "publicationEvidence": "2026-11-25T18:00:00+00:00",
-        "datePrecision": "time",
-        "sourceHash": "155b42abedb956f42570ca523c9f2365073dbff4d376b622abfefacfccff5a7e",
-        "relevance": 4,
-        "novelty": 5,
-        "reason": "The article describes a significant and novel scientific development in AI and mathematics, specifically the potential solution to a major mathematical problem with AI assistance. This represents a substantive technical advance.",
-        "storyKey": "ai-riemann-hypothesis-proof",
-        "localConnection": "",
-        "grounded": true,
-        "groundingReason": "The article states that an AI-assisted proof of the Riemann hypothesis has been developed, and while mathematicians believe it is valid, it is not yet fully comprehensible to humans. This directly supports all claims in the summary. The development of an AI-assisted proof for a long-standing mathematical problem is a significant new finding."
-      }
     }
   ],
   "corrections": [
@@ -190,48 +79,153 @@
       "datePrecision": "time"
     },
     {
-      "id": "science-c9f9bac1e23bb76f",
+      "id": "science-8c96153fbf6ec316",
       "inputFacts": {
-        "id": "science-c9f9bac1e23bb76f",
-        "title": "Seabird ‘spies’ could help spot ships that aren’t broadcasting their location",
-        "url": "https://www.newscientist.com/article/2600830-seabird-spies-could-help-spot-ships-that-arent-broadcasting-their-location",
-        "publishedAt": "2026-11-25T19:00:00Z",
-        "summary": "Researchers demonstrated that seabirds tagged with mini audio recorders and GPS trackers can detect marine vessels that are not broadcasting their tracking data.",
-        "finding": "Researchers demonstrated that seabirds tagged with mini audio recorders and GPS trackers can detect marine vessels that are not broadcasting their tracking data.",
+        "id": "science-8c96153fbf6ec316",
+        "title": "The Gaia space telescope has made an extraordinary map of our galaxy",
+        "url": "https://www.newscientist.com/article/2601819-the-gaia-space-telescope-has-made-an-extraordinary-map-of-our-galaxy",
+        "publishedAt": "2026-12-02T09:00:00Z",
+        "summary": "The Gaia mission released its Data Release 4 dataset, comprising 1.5 trillion observations of 2.8 billion stars, over 400 million variable stars, and 23 newly identified dormant black holes.",
+        "finding": "The Gaia mission released its Data Release 4 dataset, comprising 1.5 trillion observations of 2.8 billion stars, over 400 million variable stars, and 23 newly identified dormant black holes.",
+        "sourceUpdatedAt": "2026-12-02T10:08:27Z"
+      },
+      "publishedAt": "2026-12-02T09:00:00+00:00",
+      "publicationEvidence": "2026-12-02T09:00:00+00:00",
+      "datePrecision": "time"
+    },
+    {
+      "id": "science-df51507184e37b7c",
+      "inputFacts": {
+        "id": "science-df51507184e37b7c",
+        "title": "Gaia has now spotted 26 hidden black holes by tracking stars",
+        "url": "https://www.sciencenews.org/article/gaia-spotted-26-hidden-black-holes-star",
+        "publishedAt": "2026-12-02T09:00:00Z",
+        "summary": "Astronomers using data from the Gaia space mission have identified 26 dormant black holes by tracking the looping orbital motions of companion stars.",
+        "finding": "Astronomers using data from the Gaia space mission have identified 26 dormant black holes by tracking the looping orbital motions of companion stars.",
+        "sourceUpdatedAt": "2026-12-02T09:00:00Z"
+      },
+      "publishedAt": "2026-12-02T04:00:00-05:00",
+      "publicationEvidence": "2026-12-02T04:00:00-05:00",
+      "datePrecision": "time"
+    },
+    {
+      "id": "science-e399679bb8ba4da5",
+      "inputFacts": {
+        "id": "science-e399679bb8ba4da5",
+        "title": "APOD: 2026 December 2 – The Curious Case of Abell 35",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35",
+        "publishedAt": "2026-12-02T05:05:00Z",
+        "summary": "Abell 35 displays unusual features for a planetary nebula, including a bow-shock-like oxygen structure and glowing hydrogen that may originate from interstellar gas rather than stellar ejection.",
+        "finding": "Abell 35 displays unusual features for a planetary nebula, including a bow-shock-like oxygen structure and glowing hydrogen that may originate from interstellar gas rather than stellar ejection.",
+        "sourceUpdatedAt": "2026-12-02T05:05:00Z"
+      },
+      "publishedAt": "2026-12-02T00:05:00-05:00",
+      "publicationEvidence": "2026-12-02T00:05:00-05:00",
+      "datePrecision": "time"
+    },
+    {
+      "id": "science-fb3caba0646806e7",
+      "inputFacts": {
+        "id": "science-fb3caba0646806e7",
+        "title": "Making cement in seconds just needs a really big microwave",
+        "url": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave",
+        "publishedAt": "2026-12-01T21:01:18Z",
+        "summary": "Researchers demonstrated that microwaving feedstock mixed with carbon fibers generates plasma that can melt cement ingredients or recycled concrete paste in seconds to produce clinker.",
+        "finding": "Researchers demonstrated that microwaving feedstock mixed with carbon fibers generates plasma that can melt cement ingredients or recycled concrete paste in seconds to produce clinker.",
+        "sourceUpdatedAt": "2026-12-01T21:09:19Z"
+      },
+      "publishedAt": "2026-12-01T21:01:18+00:00",
+      "publicationEvidence": "2026-12-01T21:01:18+00:00",
+      "datePrecision": "time"
+    },
+    {
+      "id": "science-a78d2b622948e419",
+      "inputFacts": {
+        "id": "science-a78d2b622948e419",
+        "title": "NASA Launches Foundation Model to Support Medical Research",
+        "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source",
+        "publishedAt": "2026-12-01T20:00:48Z",
+        "summary": "NASA developed and released BridgeRNA, an open-source machine learning foundation model trained on human and mouse biological data from spaceflight and ground experiments to analyze gene expression.",
+        "finding": "NASA developed and released BridgeRNA, an open-source machine learning foundation model trained on human and mouse biological data from spaceflight and ground experiments to analyze gene expression.",
+        "sourceUpdatedAt": "2026-12-01T20:14:31Z"
+      },
+      "publishedAt": "2026-12-01T15:00:48-05:00",
+      "publicationEvidence": "2026-12-01T15:00:48-05:00",
+      "datePrecision": "time"
+    },
+    {
+      "id": "science-30d2b0f78f70c699",
+      "inputFacts": {
+        "id": "science-30d2b0f78f70c699",
+        "title": "The Great Atom Debate has been raging since ancient Greece",
+        "url": "https://www.newscientist.com/article/2601885-the-great-atom-debate-has-been-raging-since-ancient-greece",
+        "publishedAt": "2026-12-01T19:00:00Z",
+        "summary": "The historical tension between discrete particle models and continuous or wave-based descriptions of nature persists in modern physics through debates between the standard model and string theory.",
+        "finding": "The historical tension between discrete particle models and continuous or wave-based descriptions of nature persists in modern physics through debates between the standard model and string theory.",
+        "sourceUpdatedAt": "2026-12-01T20:18:02Z"
+      },
+      "publishedAt": "2026-12-01T19:00:00+00:00",
+      "publicationEvidence": "2026-12-01T19:00:00+00:00",
+      "datePrecision": "time"
+    },
+    {
+      "id": "science-438178c93a930ef2",
+      "inputFacts": {
+        "id": "science-438178c93a930ef2",
+        "title": "We could finally reverse hair loss thanks to a better understanding of follicles",
+        "url": "https://www.newscientist.com/article/2599737-understanding-how-hair-grows-could-help-us-finally-reverse-balding",
+        "publishedAt": "2026-12-01T16:00:00Z",
+        "summary": "An experimental osteopontin-mimicking molecule called AMP-303 showed a 15 percent increase in hair count 60 days following treatment in a small trial of 61 men with androgenetic alopecia.",
+        "finding": "An experimental osteopontin-mimicking molecule called AMP-303 showed a 15 percent increase in hair count 60 days following treatment in a small trial of 61 men with androgenetic alopecia.",
         "sourceUpdatedAt": null
       },
-      "publishedAt": "2026-11-25T19:00:00+00:00",
-      "publicationEvidence": "2026-11-25T19:00:00+00:00",
+      "publishedAt": "2026-12-01T16:00:00+00:00",
+      "publicationEvidence": "2026-12-01T16:00:00+00:00",
       "datePrecision": "time"
     },
     {
-      "id": "science-2fad27c0c8b8cff8",
+      "id": "science-d9ee58fbac69bd74",
       "inputFacts": {
-        "id": "science-2fad27c0c8b8cff8",
-        "title": "AI’s stunning progress in maths shows how little we understand it",
-        "url": "https://www.newscientist.com/article/2600491-ais-stunning-progress-in-maths-shows-how-little-we-understand-it",
-        "publishedAt": "2026-11-25T18:00:00Z",
-        "summary": "Mathematicians report having what appears to be an AI-assisted proof of the Riemann hypothesis, though the full proof is not yet fully understood by humans.",
-        "finding": "Mathematicians report having what appears to be an AI-assisted proof of the Riemann hypothesis, though the full proof is not yet fully understood by humans.",
-        "sourceUpdatedAt": "2026-11-26T09:17:07Z"
+        "id": "science-d9ee58fbac69bd74",
+        "title": "A newfound compound may slow the rampage of a brain-eating amoeba",
+        "url": "https://www.sciencenews.org/article/marine-compound-brain-eating-amoeba",
+        "publishedAt": "2026-12-01T16:00:00Z",
+        "summary": "In laboratory dish experiments, a compound from deep-sea bacteria named rutamycin B targeted Naegleria fowleri amoebas and reached potency faster than amphotericin B.",
+        "finding": "In laboratory dish experiments, a compound from deep-sea bacteria named rutamycin B targeted Naegleria fowleri amoebas and reached potency faster than amphotericin B.",
+        "sourceUpdatedAt": "2026-12-01T16:00:00Z"
       },
-      "publishedAt": "2026-11-25T18:00:00+00:00",
-      "publicationEvidence": "2026-11-25T18:00:00+00:00",
+      "publishedAt": "2026-12-01T11:00:00-05:00",
+      "publicationEvidence": "2026-12-01T11:00:00-05:00",
       "datePrecision": "time"
     },
     {
-      "id": "science-2cdf27b08a75a07c",
+      "id": "science-25d3a5c88469a55b",
       "inputFacts": {
-        "id": "science-2cdf27b08a75a07c",
-        "title": "NASA Eyes Crop Candidates for Future Menus",
-        "url": "https://science.nasa.gov/directorates/smd/nasa-eyes-crop-candidates-for-future-menus",
-        "publishedAt": "2026-11-25T17:53:42Z",
-        "summary": "Testing under simulated spaceflight conditions showed that 'Delizz' strawberries, cucumbers, and lemon basil are promising crop candidates for future space missions.",
-        "finding": "Testing under simulated spaceflight conditions showed that 'Delizz' strawberries, cucumbers, and lemon basil are promising crop candidates for future space missions.",
-        "sourceUpdatedAt": "2026-11-26T02:12:14Z"
+        "id": "science-25d3a5c88469a55b",
+        "title": "Earth just spent a full week above 2° C of warming for the first time",
+        "url": "https://arstechnica.com/science/2026/12/earth-just-spent-a-full-week-above-2-c-of-warming-for-the-first-time",
+        "publishedAt": "2026-12-01T14:15:12Z",
+        "summary": "Average global temperatures exceeded 2 degrees Celsius above pre-industrial levels for a full consecutive week for the first time on record in late November.",
+        "finding": "Average global temperatures exceeded 2 degrees Celsius above pre-industrial levels for a full consecutive week for the first time on record in late November.",
+        "sourceUpdatedAt": "2026-12-01T14:26:06Z"
       },
-      "publishedAt": "2026-11-25T12:53:42-05:00",
-      "publicationEvidence": "2026-11-25T12:53:42-05:00",
+      "publishedAt": "2026-12-01T14:15:12+00:00",
+      "publicationEvidence": "2026-12-01T14:15:12+00:00",
+      "datePrecision": "time"
+    },
+    {
+      "id": "science-cf5205a5899e818d",
+      "inputFacts": {
+        "id": "science-cf5205a5899e818d",
+        "title": "This fossilized bird was no night owl",
+        "url": "https://www.sciencenews.org/article/fossil-owl-nocturnal-diurnal-47-million",
+        "publishedAt": "2026-12-01T14:00:00Z",
+        "summary": "Analysis of the 47-million-year-old fossil owl Masillastrix blattophaga, including its wing anatomy and ingested diurnal cockroach, indicates it hunted during the day.",
+        "finding": "Analysis of the 47-million-year-old fossil owl Masillastrix blattophaga, including its wing anatomy and ingested diurnal cockroach, indicates it hunted during the day.",
+        "sourceUpdatedAt": "2026-12-01T14:00:00Z"
+      },
+      "publishedAt": "2026-12-01T09:00:00-05:00",
+      "publicationEvidence": "2026-12-01T09:00:00-05:00",
       "datePrecision": "time"
     },
     {
@@ -280,119 +274,38 @@
       "datePrecision": "time"
     },
     {
-      "id": "science-1c15f7b86c5e152d",
+      "id": "science-a0855b21ff0711c9",
       "inputFacts": {
-        "id": "science-1c15f7b86c5e152d",
-        "title": "A nuclear explosion in space could devastate most of Earth’s satellites",
-        "url": "https://www.sciencenews.org/article/space-nuclear-explosion-satellites",
-        "publishedAt": "2026-11-30T16:00:00Z",
-        "summary": "Simulations indicate that a one-megaton nuclear explosion in space could produce radiation that disables over 99 percent of low Earth orbit satellites within 15 days.",
-        "finding": "Simulations indicate that a one-megaton nuclear explosion in space could produce radiation that disables over 99 percent of low Earth orbit satellites within 15 days.",
-        "sourceUpdatedAt": "2026-11-30T16:00:00Z"
+        "id": "science-a0855b21ff0711c9",
+        "title": "AI threat to cryptography revealed as massively impractical",
+        "url": "https://www.newscientist.com/article/2601605-ai-threat-to-cryptography-revealed-as-massively-impractical",
+        "publishedAt": "2026-11-30T23:55:57Z",
+        "summary": "An unreleased AI model developed a new theoretical attack algorithm against lattice-based post-quantum cryptography that demonstrates an asymptotic advantage as key sizes grow.",
+        "finding": "An unreleased AI model developed a new theoretical attack algorithm against lattice-based post-quantum cryptography that demonstrates an asymptotic advantage as key sizes grow.",
+        "sourceUpdatedAt": "2026-12-01T09:45:03Z"
       },
-      "publishedAt": "2026-11-30T11:00:00-05:00",
-      "publicationEvidence": "2026-11-30T11:00:00-05:00",
-      "datePrecision": "time"
-    },
-    {
-      "id": "science-ac7a023bab21e3e7",
-      "inputFacts": {
-        "id": "science-ac7a023bab21e3e7",
-        "title": "Podcast: Can CRISPR change the future of food?",
-        "url": "https://www.nsf.gov/news/podcast-can-crispr-change-future-food",
-        "publishedAt": "2026-11-30T14:12:32Z",
-        "summary": "Researcher Yiping Qi developed a CRISPR-combo system aimed at transforming perennial crops.",
-        "finding": "Researcher Yiping Qi developed a CRISPR-combo system aimed at transforming perennial crops.",
-        "sourceUpdatedAt": "2026-11-30T14:12:32Z"
-      },
-      "publishedAt": "2026-11-30T09:12:32-05:00",
-      "publicationEvidence": "2026-11-30T09:12:32-0500",
-      "datePrecision": "time"
-    },
-    {
-      "id": "science-231cadebbf3f4f90",
-      "inputFacts": {
-        "id": "science-231cadebbf3f4f90",
-        "title": "Semaglutide could help manage obesity in young children",
-        "url": "https://www.sciencenews.org/article/semaglutide-obesity-young-children-bmi",
-        "publishedAt": "2026-11-30T14:00:00Z",
-        "summary": "In a Phase III clinical trial of children ages 6 to 11 with obesity, weekly semaglutide injections led to an average BMI decrease of 9.4 percent after two years, compared to an 8.4 percent increase with placebo.",
-        "finding": "In a Phase III clinical trial of children ages 6 to 11 with obesity, weekly semaglutide injections led to an average BMI decrease of 9.4 percent after two years, compared to an 8.4 percent increase with placebo.",
-        "sourceUpdatedAt": "2026-11-30T23:14:08Z"
-      },
-      "publishedAt": "2026-11-30T09:00:00-05:00",
-      "publicationEvidence": "2026-11-30T09:00:00-05:00",
-      "datePrecision": "time"
-    },
-    {
-      "id": "science-a377fa52c9ffff6f",
-      "inputFacts": {
-        "id": "science-a377fa52c9ffff6f",
-        "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
-        "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud",
-        "publishedAt": "2026-11-29T05:05:00Z",
-        "summary": "Barnard 68 is a nearby dark molecular cloud roughly 500 light-years away and half a light-year across that is likely to collapse and form a new star system.",
-        "finding": "Barnard 68 is a nearby dark molecular cloud roughly 500 light-years away and half a light-year across that is likely to collapse and form a new star system.",
-        "sourceUpdatedAt": "2026-11-29T05:05:00Z"
-      },
-      "publishedAt": "2026-11-29T00:05:00-05:00",
-      "publicationEvidence": "2026-11-29T00:05:00-05:00",
-      "datePrecision": "time"
-    },
-    {
-      "id": "science-606ac8fb55254a3b",
-      "inputFacts": {
-        "id": "science-606ac8fb55254a3b",
-        "title": "NASA’s NG-25 Mission to Launch Pioneering Space Crops Research",
-        "url": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research",
-        "publishedAt": "2026-11-27T14:22:00Z",
-        "summary": "NASA is launching new experiments to the International Space Station, including the Ohalo III crop growth chamber prototype and a fluid-handling system for lab-grown brain tissue models.",
-        "finding": "NASA is launching new experiments to the International Space Station, including the Ohalo III crop growth chamber prototype and a fluid-handling system for lab-grown brain tissue models.",
-        "sourceUpdatedAt": "2026-11-28T03:05:44Z"
-      },
-      "publishedAt": "2026-11-27T09:22:00-05:00",
-      "publicationEvidence": "2026-11-27T09:22:00-05:00",
-      "datePrecision": "time"
-    },
-    {
-      "id": "science-e205f809a395dc57",
-      "inputFacts": {
-        "id": "science-e205f809a395dc57",
-        "title": "Vagus nerve stimulation slows growth and spread of pancreatic cancer",
-        "url": "https://www.newscientist.com/article/2601187-vagus-nerve-stimulation-slows-growth-and-spread-of-pancreatic-cancer",
-        "publishedAt": "2026-11-27T14:00:00Z",
-        "summary": "An electrical implant stimulating the vagus nerve slowed pancreatic tumour growth and spread in mice, while also increasing susceptibility to anti-PD1 immunotherapy.",
-        "finding": "An electrical implant stimulating the vagus nerve slowed pancreatic tumour growth and spread in mice, while also increasing susceptibility to anti-PD1 immunotherapy.",
-        "sourceUpdatedAt": "2026-11-27T14:01:37Z"
-      },
-      "publishedAt": "2026-11-27T14:00:00+00:00",
-      "publicationEvidence": "2026-11-27T14:00:00+00:00",
+      "publishedAt": "2026-11-30T23:55:57+00:00",
+      "publicationEvidence": "2026-11-30T23:55:57+00:00",
       "datePrecision": "time"
     }
   ],
   "days": [
     {
-      "date": "2026-11-30",
-      "selectedIds": [
-        "science-94c1eddf1933c77b",
-        "science-2fad27c0c8b8cff8",
-        "science-c9f9bac1e23bb76f"
-      ]
-    },
-    {
       "date": "2026-12-01",
       "selectedIds": [
-        "science-94c1eddf1933c77b",
-        "science-2fad27c0c8b8cff8",
-        "science-c9f9bac1e23bb76f"
+        "science-94c1eddf1933c77b"
       ]
     },
     {
       "date": "2026-12-02",
       "selectedIds": [
-        "science-94c1eddf1933c77b",
-        "science-2fad27c0c8b8cff8",
-        "science-c9f9bac1e23bb76f"
+        "science-94c1eddf1933c77b"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "selectedIds": [
+        "science-94c1eddf1933c77b"
       ]
     }
   ]
