@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-04T11:01:01.514194Z",
-  "editionDate": "2026-12-04",
+  "generatedAt": "2026-12-05T11:01:01.187205Z",
+  "editionDate": "2026-12-05",
   "starshipEstimatedLaunch": {
     "status": "targeted",
     "estimateLabel": "No earlier than September 18, 2026",
@@ -20,6 +20,301 @@
     ]
   },
   "stories": [
+    {
+      "id": "science-4c37d55dc38cedf6",
+      "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
+      "summary": "Researchers identified an association between the use of the joint supplement glucosamine and a 25% increased likelihood of progressing from mild cognitive impairment to dementia, potentially linked to metabolic dysfunction in the brain.",
+      "finding": "Researchers identified an association between the use of the joint supplement glucosamine and a 25% increased likelihood of progressing from mild cognitive impairment to dementia, potentially linked to metabolic dysfunction in the brain.",
+      "significance": "This research suggests that metabolic pathways involving protein sugar-tagging may contribute to Alzheimer's disease progression, offering a potential new target for therapeutic intervention.",
+      "caveat": "The findings are preliminary and based on observational data, which cannot establish direct causation; further human clinical trials are required to confirm these results.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
+      "primarySourceUrl": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
+      "source": {
+        "name": "ScienceDaily"
+      },
+      "sourceGroup": "ScienceDaily",
+      "sourceQuality": 1,
+      "publishedAt": "2026-12-04T18:28:02Z",
+      "firstSeenAt": "2026-12-05T11:01:01.187205Z",
+      "checkedAt": "2026-12-05T11:01:01.187205Z",
+      "verifiedAt": "2026-12-05T11:01:01.187205Z",
+      "evidenceType": "peer-reviewed-research",
+      "topics": [
+        "health",
+        "biology"
+      ],
+      "entities": [
+        "University of Florida",
+        "Nature Metabolism",
+        "glucosamine",
+        "Alzheimer's disease"
+      ],
+      "milestoneStatus": "unknown",
+      "paperUrl": "http://dx.doi.org/10.1038/s42255-026-01538-4"
+    },
+    {
+      "id": "science-5870fd6e76ab13bf",
+      "title": "Scientists discover fish from the 1800s still swimming in an American river",
+      "summary": "Researchers determined that blue suckers in Montana's Upper Missouri River can live for approximately 130 years, significantly exceeding the previous estimate of 40 years. This longevity suggests the species is among the longest-lived vertebrates in North America.",
+      "finding": "Researchers determined that blue suckers in Montana's Upper Missouri River can live for approximately 130 years, significantly exceeding the previous estimate of 40 years. This longevity suggests the species is among the longest-lived vertebrates in North America.",
+      "significance": "The discovery highlights unexpected biological complexity in freshwater ecosystems and reveals that the species' extreme longevity may mask a conservation crisis, as population data indicates a lack of younger generations.",
+      "caveat": "The study notes that the observed population trends, specifically the scarcity of younger fish, suggest a decline in recruitment, potentially linked to habitat fragmentation by dams, though this is a suggested correlation.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
+      "primarySourceUrl": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
+      "source": {
+        "name": "ScienceDaily"
+      },
+      "sourceGroup": "ScienceDaily",
+      "sourceQuality": 1,
+      "publishedAt": "2026-12-04T17:53:21Z",
+      "firstSeenAt": "2026-12-05T11:01:01.187205Z",
+      "checkedAt": "2026-12-05T11:01:01.187205Z",
+      "verifiedAt": "2026-12-05T11:01:01.187205Z",
+      "evidenceType": "peer-reviewed-research",
+      "topics": [
+        "biology",
+        "ecology"
+      ],
+      "entities": [
+        "blue sucker",
+        "Missouri River",
+        "Montana",
+        "University of Minnesota",
+        "Communications Biology"
+      ],
+      "milestoneStatus": "unknown",
+      "paperUrl": "http://dx.doi.org/10.1038/s42003-026-11219-3"
+    },
+    {
+      "id": "science-1d65168ad59cf661",
+      "title": "Robot dogs and drones win DARPA's disaster triage challenge",
+      "summary": "A robotic system utilizing drones and Boston Dynamics Spot robot dogs successfully identified and triaged simulated casualties in a disaster scenario, outperforming human medics working alone.",
+      "finding": "A robotic system utilizing drones and Boston Dynamics Spot robot dogs successfully identified and triaged simulated casualties in a disaster scenario, outperforming human medics working alone.",
+      "significance": "This technology aims to improve emergency response by providing situational awareness and autonomous triage in disaster zones where human medics may be overwhelmed or unable to reach victims.",
+      "caveat": "The system's performance was evaluated in simulated environments using trained volunteers rather than real trauma patients, and the models require validation against real-world clinical data.",
+      "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge",
+      "primarySourceUrl": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge",
+      "source": {
+        "name": "Ars Technica Science"
+      },
+      "sourceGroup": "Ars Technica Science",
+      "sourceQuality": 1,
+      "publishedAt": "2026-12-04T17:37:42Z",
+      "firstSeenAt": "2026-12-05T11:01:01.187205Z",
+      "checkedAt": "2026-12-05T11:01:01.187205Z",
+      "verifiedAt": "2026-12-05T11:01:01.187205Z",
+      "evidenceType": "agency-announcement",
+      "topics": [
+        "technology",
+        "health"
+      ],
+      "entities": [
+        "DARPA",
+        "RoboScout",
+        "University of Maryland",
+        "Boston Dynamics",
+        "Spot"
+      ],
+      "milestoneStatus": "completed",
+      "sourceUpdatedAt": "2026-12-04T17:52:39Z"
+    },
+    {
+      "id": "science-3f65a5c206eb9e4a",
+      "title": "Theoretical physicists brace for AI’s impact",
+      "summary": "AI models have demonstrated the ability to solve complex theoretical physics problems, in some cases outperforming human experts by identifying errors in human-provided solutions.",
+      "finding": "AI models have demonstrated the ability to solve complex theoretical physics problems, in some cases outperforming human experts by identifying errors in human-provided solutions.",
+      "significance": "This capability suggests that AI could significantly accelerate research in theoretical physics, though it raises concerns regarding the need for human verification of dense, AI-generated proofs and the potential impact on training future physicists.",
+      "caveat": "Preprint / working paper; peer review is not established. The problems tested were designed to be solvable by an experienced researcher in about a day and do not represent the most difficult challenges in the field; furthermore, the results require rigorous human verification to be considered a discovery.",
+      "url": "https://www.sciencenews.org/article/theoretical-physics-ai-calculation",
+      "primarySourceUrl": "https://www.sciencenews.org/article/theoretical-physics-ai-calculation",
+      "source": {
+        "name": "Science News"
+      },
+      "sourceGroup": "Science News",
+      "sourceQuality": 1,
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "firstSeenAt": "2026-12-05T11:01:01.187205Z",
+      "checkedAt": "2026-12-05T11:01:01.187205Z",
+      "verifiedAt": "2026-12-05T11:01:01.187205Z",
+      "evidenceType": "preprint",
+      "topics": [
+        "physics",
+        "technology"
+      ],
+      "entities": [
+        "Suvrat Raju",
+        "OpenAI",
+        "Anthropic",
+        "Astra",
+        "International Centre for Theoretical Sciences"
+      ],
+      "milestoneStatus": "unknown",
+      "paperUrl": "https://arxiv.org/abs/2610.16733",
+      "sourceUpdatedAt": "2026-12-04T22:10:11Z"
+    },
+    {
+      "id": "science-16eaa43da1b6b854",
+      "title": "‘They Should Be Dead’: How Snow Insects Survive Freezing Temps",
+      "summary": "Researchers sequenced the snow fly genome and identified genes that encode protein structures resembling antifreeze proteins found in Antarctic fish, as well as genes associated with heat generation in hibernating mammals, potentially allowing the insects to remain active in subzero temperatures.",
+      "finding": "Researchers sequenced the snow fly genome and identified genes that encode protein structures resembling antifreeze proteins found in Antarctic fish, as well as genes associated with heat generation in hibernating mammals, potentially allowing the insects to remain active in subzero temperatures.",
+      "significance": "Understanding how snow flies maintain activity in freezing environments provides insight into diverse evolutionary adaptations for cold resilience, potentially revealing novel molecular mechanisms for surviving extreme thermal stress.",
+      "caveat": "The study is a preliminary exploration of the genome, and the identified mechanisms are currently hypotheses; further experimental validation is required to confirm the functional impact of these genes on cold tolerance.",
+      "url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204",
+      "primarySourceUrl": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204",
+      "source": {
+        "name": "Quanta Magazine"
+      },
+      "sourceGroup": "Quanta Magazine",
+      "sourceQuality": 1,
+      "publishedAt": "2026-12-04T15:16:26Z",
+      "firstSeenAt": "2026-12-05T11:01:01.187205Z",
+      "checkedAt": "2026-12-05T11:01:01.187205Z",
+      "verifiedAt": "2026-12-05T11:01:01.187205Z",
+      "evidenceType": "unknown",
+      "topics": [
+        "biology",
+        "genomics",
+        "evolution"
+      ],
+      "entities": [
+        "snow fly",
+        "Antarctic fish",
+        "Arctic ground squirrel",
+        "Drosophila",
+        "AlphaFold"
+      ],
+      "milestoneStatus": "unknown",
+      "sourceUpdatedAt": "2026-12-04T15:16:36Z"
+    },
+    {
+      "id": "science-a05756c34471e07a",
+      "title": "Your gut microbiome may be unique enough to single you out in a crowd",
+      "summary": "Individual gut microbiome compositions are highly unique, allowing researchers to correctly match stool samples from the same person across large datasets with high accuracy, even after antibiotic use or among close relatives.",
+      "finding": "Individual gut microbiome compositions are highly unique, allowing researchers to correctly match stool samples from the same person across large datasets with high accuracy, even after antibiotic use or among close relatives.",
+      "significance": "This uniqueness suggests that gut microbiome data could potentially be used to re-identify individuals in research databases, posing privacy risks if linked with other personal identity information.",
+      "caveat": "Preprint / working paper; peer review is not established. The study's match rate decreased when samples were collected six months apart, and the researchers noted that real-world data often contains more noise than the controlled samples used in the analysis.",
+      "url": "https://www.newscientist.com/article/2602609-your-gut-microbiome-may-be-unique-enough-to-single-you-out-in-a-crowd",
+      "primarySourceUrl": "https://www.newscientist.com/article/2602609-your-gut-microbiome-may-be-unique-enough-to-single-you-out-in-a-crowd",
+      "source": {
+        "name": "New Scientist"
+      },
+      "sourceGroup": "New Scientist",
+      "sourceQuality": 1,
+      "publishedAt": "2026-12-04T15:00:00Z",
+      "firstSeenAt": "2026-12-05T11:01:01.187205Z",
+      "checkedAt": "2026-12-05T11:01:01.187205Z",
+      "verifiedAt": "2026-12-05T11:01:01.187205Z",
+      "evidenceType": "preprint",
+      "topics": [
+        "biology",
+        "health"
+      ],
+      "entities": [
+        "Guillaume Gautreau",
+        "Falk Hildebrand",
+        "French National Research Institute for Agriculture, Food and Environment",
+        "Quadrum Institute"
+      ],
+      "milestoneStatus": "unknown",
+      "paperUrl": "https://www.biorxiv.org/content/10.64898/2026.11.25.769306v1"
+    },
+    {
+      "id": "science-cca9f81512e14871",
+      "title": "An unprecedented El Niño is making a bad climate situation worse",
+      "summary": "The World Meteorological Organization reports that the current record-breaking El Niño event is expected to persist until at least March 2027, with an 80 percent probability of continuing into May 2027, potentially exacerbating global temperature anomalies and food insecurity.",
+      "finding": "The World Meteorological Organization reports that the current record-breaking El Niño event is expected to persist until at least March 2027, with an 80 percent probability of continuing into May 2027, potentially exacerbating global temperature anomalies and food insecurity.",
+      "significance": "This prolonged weather phenomenon, already the strongest since 1950, is contributing to extreme climate events and may push nearly 50 million additional people into food insecurity by the end of 2027.",
+      "caveat": "The reported temperature anomalies represent short-term monthly data rather than long-term climate averages, and the projections regarding the duration and impact of the El Niño are based on meteorological modeling.",
+      "url": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027",
+      "primarySourceUrl": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027",
+      "source": {
+        "name": "Ars Technica Science"
+      },
+      "sourceGroup": "Ars Technica Science",
+      "sourceQuality": 1,
+      "publishedAt": "2026-12-04T14:59:01Z",
+      "firstSeenAt": "2026-12-05T11:01:01.187205Z",
+      "checkedAt": "2026-12-05T11:01:01.187205Z",
+      "verifiedAt": "2026-12-05T11:01:01.187205Z",
+      "evidenceType": "agency-announcement",
+      "topics": [
+        "earth-science"
+      ],
+      "entities": [
+        "World Meteorological Organization",
+        "El Niño",
+        "Copernicus Climate Change Service",
+        "UN Food and Agriculture Organization",
+        "World Food Programme"
+      ],
+      "milestoneStatus": "unknown",
+      "sourceUpdatedAt": "2026-12-04T15:22:59Z"
+    },
+    {
+      "id": "science-ecbb66f5cf9fb7a0",
+      "title": "OpenAI solved a huge problem in computer science and didn’t even notice",
+      "summary": "An AI model generated a proof for a superlinear lower bound for the element distinctness problem within a paper focused on matrix multiplication. This represents the first known superlinear lower bound for a non-trivial problem in Boolean circuit complexity.",
+      "finding": "An AI model generated a proof for a superlinear lower bound for the element distinctness problem within a paper focused on matrix multiplication. This represents the first known superlinear lower bound for a non-trivial problem in Boolean circuit complexity.",
+      "significance": "This result addresses a long-standing challenge in theoretical computer science, potentially offering a new framework for reasoning about computational limits and influencing research into the P vs NP puzzle.",
+      "caveat": "The AI-generated paper is described as poorly written and obfuscated, making it difficult for researchers to fully grasp the reasoning behind the proof, though the mathematical validity is considered plausible.",
+      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice",
+      "primarySourceUrl": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice",
+      "source": {
+        "name": "New Scientist"
+      },
+      "sourceGroup": "New Scientist",
+      "sourceQuality": 1,
+      "publishedAt": "2026-12-04T14:00:00Z",
+      "firstSeenAt": "2026-12-05T11:01:01.187205Z",
+      "checkedAt": "2026-12-05T11:01:01.187205Z",
+      "verifiedAt": "2026-12-05T11:01:01.187205Z",
+      "evidenceType": "unknown",
+      "topics": [
+        "technology",
+        "mathematics"
+      ],
+      "entities": [
+        "OpenAI",
+        "Or Zamir",
+        "Ryan Williams",
+        "Tel Aviv University",
+        "Massachusetts Institute of Technology"
+      ],
+      "milestoneStatus": "unknown"
+    },
+    {
+      "id": "science-6436dc65e2df7ef0",
+      "title": "Can a Planet X2 explain the oddities of the outer solar system?",
+      "summary": "Simulations suggest that a hypothetical Earth-mass planet, dubbed Planet X2, orbiting at more than 200 times the distance of Earth from the sun, could account for the observed orbital properties and populations of distant trans-Neptunian objects.",
+      "finding": "Simulations suggest that a hypothetical Earth-mass planet, dubbed Planet X2, orbiting at more than 200 times the distance of Earth from the sun, could account for the observed orbital properties and populations of distant trans-Neptunian objects.",
+      "significance": "This model offers a potential explanation for the unusual, highly elliptical, and tilted orbits of objects in the outer solar system that cannot be explained by the gravitational influence of the eight known planets alone.",
+      "caveat": "The existence of Planet X2 is hypothetical, and the model remains one of several possible explanations for the observed data. Furthermore, the proposal introduces a new challenge regarding how such a planet would have reached its current orbit.",
+      "url": "https://www.sciencenews.org/article/planet-x2-odd-orbit-outer-solar-system",
+      "primarySourceUrl": "https://www.sciencenews.org/article/planet-x2-odd-orbit-outer-solar-system",
+      "source": {
+        "name": "Science News"
+      },
+      "sourceGroup": "Science News",
+      "sourceQuality": 1,
+      "publishedAt": "2026-12-04T14:00:00Z",
+      "firstSeenAt": "2026-12-05T11:01:01.187205Z",
+      "checkedAt": "2026-12-05T11:01:01.187205Z",
+      "verifiedAt": "2026-12-05T11:01:01.187205Z",
+      "evidenceType": "peer-reviewed-research",
+      "topics": [
+        "astronomy",
+        "planetary science"
+      ],
+      "entities": [
+        "Planet X2",
+        "Patryk Sofia Lykawka",
+        "Kindai University",
+        "Monthly Notices of the Royal Astronomical Society"
+      ],
+      "milestoneStatus": "unknown",
+      "paperUrl": "https://academic.oup.com/mnras/article/553/3/stag2033/9003824",
+      "sourceUpdatedAt": "2026-12-04T14:00:00Z"
+    },
     {
       "id": "science-7d95b44b61787223",
       "title": "China and the US are racing to put astronauts on the moon – who will win?",
@@ -49,6 +344,37 @@
         "Artemis",
         "Chang'e",
         "SpaceX"
+      ],
+      "milestoneStatus": "planned"
+    },
+    {
+      "id": "science-43b2c7991dffb859",
+      "title": "BepiColombo orbiters to separate on 9–10 December",
+      "summary": "The BepiColombo mission is scheduled to separate its two orbiters, the Mercury Planetary Orbiter and the Mio orbiter, while in orbit around Mercury.",
+      "finding": "The BepiColombo mission is scheduled to separate its two orbiters, the Mercury Planetary Orbiter and the Mio orbiter, while in orbit around Mercury.",
+      "significance": "This separation will enable the mission to become the first to simultaneously orbit Mercury with two independent spacecraft, facilitating exploration of the planet.",
+      "caveat": "The source does not specify material limitations; independent verification is not established.",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
+      "primarySourceUrl": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
+      "source": {
+        "name": "ESA"
+      },
+      "sourceGroup": "ESA",
+      "sourceQuality": 2,
+      "publishedAt": "2026-12-04T08:05:56Z",
+      "firstSeenAt": "2026-12-05T11:01:01.187205Z",
+      "checkedAt": "2026-12-05T11:01:01.187205Z",
+      "verifiedAt": "2026-12-05T11:01:01.187205Z",
+      "evidenceType": "mission-milestone",
+      "topics": [
+        "astronomy"
+      ],
+      "entities": [
+        "BepiColombo",
+        "ESA",
+        "JAXA",
+        "Mercury Planetary Orbiter",
+        "Mio"
       ],
       "milestoneStatus": "planned"
     },
@@ -376,6 +702,39 @@
       "paperUrl": "http://dx.doi.org/10.1080/00033790.2026.2661195"
     },
     {
+      "id": "science-d194907bf7273b52",
+      "title": "Starting HPV shots earlier could protect more kids from cancer",
+      "summary": "A clinical trial involving over 62,000 pediatric patients demonstrated that initiating the HPV vaccine series at ages 9 or 10 resulted in a 62 percent completion rate by age 13, compared to a 45 percent completion rate for those starting at ages 11 or 12.",
+      "finding": "A clinical trial involving over 62,000 pediatric patients demonstrated that initiating the HPV vaccine series at ages 9 or 10 resulted in a 62 percent completion rate by age 13, compared to a 45 percent completion rate for those starting at ages 11 or 12.",
+      "significance": "Increasing the completion rate of the HPV vaccine series by age 13 is critical for cancer prevention, as the vaccine is most effective when administered prior to HPV exposure and immune response to the vaccine is stronger in earlier adolescence.",
+      "caveat": "The study was conducted across 31 pediatric practices in Colorado and California, and the researchers note that pediatricians in the earlier-start group reported that conversations with parents were shorter and easier, which may have influenced the results.",
+      "url": "https://www.sciencenews.org/article/hpv-vaccine-kids-cancer-prevention",
+      "primarySourceUrl": "https://www.sciencenews.org/article/hpv-vaccine-kids-cancer-prevention",
+      "source": {
+        "name": "Science News"
+      },
+      "sourceGroup": "Science News",
+      "sourceQuality": 1,
+      "publishedAt": "2026-12-02T18:00:00Z",
+      "firstSeenAt": "2026-12-05T11:01:01.187205Z",
+      "checkedAt": "2026-12-05T11:01:01.187205Z",
+      "verifiedAt": "2026-12-05T11:01:01.187205Z",
+      "evidenceType": "peer-reviewed-research",
+      "topics": [
+        "health"
+      ],
+      "entities": [
+        "HPV",
+        "JAMA",
+        "University of Colorado Anschutz",
+        "American Academy of Pediatrics",
+        "American Cancer Society"
+      ],
+      "milestoneStatus": "unknown",
+      "paperUrl": "https://jamanetwork.com/journals/jama/fullarticle/10.1001/jama.2026.25893?guestAccessKey=743532f9-2c8c-429a-b0e6-8940a54e7532",
+      "sourceUpdatedAt": "2026-12-02T18:00:00Z"
+    },
+    {
       "id": "science-3b2248552b1b11fe",
       "title": "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
       "summary": "Data from the SWOT satellite captured an El Niño-induced Kelvin wave raising sea levels off Southern California by 12 to 16 inches, elevating coastal flood risks.",
@@ -442,9 +801,9 @@
     {
       "id": "science-12544883d9906c25",
       "title": "Swarm unveils the impacts of different geomagnetic storms",
-      "summary": "Analysis of 278 geomagnetic storms reveals that shockwaves, coronal mass ejections, and fast solar wind streams cause distinct heating patterns and drag impacts on Earth's upper atmosphere.",
-      "finding": "Analysis of 278 geomagnetic storms reveals that shockwaves, coronal mass ejections, and fast solar wind streams cause distinct heating patterns and drag impacts on Earth's upper atmosphere.",
-      "significance": "Understanding these varying disturbances aids predictions of upper-atmosphere density changes, improving orbital trajectory tracking and satellite collision-avoidance maneuvers.",
+      "summary": "Researchers identified that three distinct types of solar activity—shockwaves from fast solar eruptions, coronal mass ejections, and fast solar wind streams—exert different effects on the upper atmosphere, resulting in varying patterns of atmospheric drag for satellites.",
+      "finding": "Researchers identified that three distinct types of solar activity—shockwaves from fast solar eruptions, coronal mass ejections, and fast solar wind streams—exert different effects on the upper atmosphere, resulting in varying patterns of atmospheric drag for satellites.",
+      "significance": "Understanding these distinct storm behaviors allows for improved predictions of atmospheric responses to solar activity, which can help satellite operators plan more effective collision-avoidance maneuvers and protect critical infrastructure.",
       "caveat": "The source does not specify material limitations; independent verification is not established.",
       "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/futureeo/swarm/swarm-unveils-the-impacts-of-different-geomagnetic-storms",
       "primarySourceUrl": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/futureeo/swarm/swarm-unveils-the-impacts-of-different-geomagnetic-storms",
@@ -455,18 +814,18 @@
       "sourceQuality": 2,
       "publishedAt": "2026-12-02T14:15:12Z",
       "firstSeenAt": "2026-12-03T11:01:01.954046Z",
-      "checkedAt": "2026-12-03T11:01:01.954046Z",
-      "verifiedAt": "2026-12-03T11:01:01.954046Z",
+      "checkedAt": "2026-12-05T11:01:01.187205Z",
+      "verifiedAt": "2026-12-05T11:01:01.187205Z",
       "evidenceType": "peer-reviewed-research",
       "topics": [
-        "earth-science",
         "astronomy",
+        "earth-science",
         "technology"
       ],
       "entities": [
-        "European Space Agency",
         "Swarm",
-        "Journal of Geophysical Research",
+        "University of Oulu",
+        "ESA",
         "GRACE",
         "GRACE Follow-On"
       ],
@@ -700,10 +1059,10 @@
     {
       "id": "science-d9ee58fbac69bd74",
       "title": "A newfound compound may slow the rampage of a brain-eating amoeba",
-      "summary": "A compound called rutamycin B, isolated from deep-sea bacteria, demonstrated the ability to inhibit the growth of the brain-eating amoeba Naegleria fowleri in laboratory dish experiments by targeting the pathogen's mitochondrial ATP synthase enzyme.",
-      "finding": "A compound called rutamycin B, isolated from deep-sea bacteria, demonstrated the ability to inhibit the growth of the brain-eating amoeba Naegleria fowleri in laboratory dish experiments by targeting the pathogen's mitochondrial ATP synthase enzyme.",
-      "significance": "Naegleria fowleri infections are highly lethal, with a mortality rate exceeding 97 percent. This compound showed faster potency in vitro compared to the current standard treatment, amphotericin B, potentially offering a new therapeutic avenue.",
-      "caveat": "The findings are limited to in vitro studies using cultured cells. The compound's efficacy, safety, and potential toxicity in living organisms remain unknown, as does its interaction with other drugs used in standard treatment regimens.",
+      "summary": "A compound called rutamycin B, isolated from deep-sea bacteria, demonstrated faster potency than the current standard treatment, amphotericin B, against Naegleria fowleri in laboratory dish experiments by targeting the amoeba's mitochondrial ATP synthase.",
+      "finding": "A compound called rutamycin B, isolated from deep-sea bacteria, demonstrated faster potency than the current standard treatment, amphotericin B, against Naegleria fowleri in laboratory dish experiments by targeting the amoeba's mitochondrial ATP synthase.",
+      "significance": "Naegleria fowleri infections are highly lethal, with a mortality rate exceeding 97 percent. Identifying new compounds that can inhibit the pathogen's proliferation offers a potential pathway for developing more effective treatments for this rare but devastating disease.",
+      "caveat": "The findings are based on in vitro experiments using cultured cells. The compound's efficacy, safety, and potential toxicity in living organisms remain unknown, as does its interaction with other drugs typically used in clinical treatment cocktails.",
       "url": "https://www.sciencenews.org/article/marine-compound-brain-eating-amoeba",
       "primarySourceUrl": "https://www.sciencenews.org/article/marine-compound-brain-eating-amoeba",
       "source": {
@@ -713,8 +1072,8 @@
       "sourceQuality": 1,
       "publishedAt": "2026-12-01T16:00:00Z",
       "firstSeenAt": "2026-12-02T11:01:01.148943Z",
-      "checkedAt": "2026-12-03T11:01:01.954046Z",
-      "verifiedAt": "2026-12-03T11:01:01.954046Z",
+      "checkedAt": "2026-12-05T11:01:01.187205Z",
+      "verifiedAt": "2026-12-05T11:01:01.187205Z",
       "evidenceType": "peer-reviewed-research",
       "topics": [
         "health",
@@ -2025,10 +2384,10 @@
     {
       "id": "science-95f59a69a76e0c0a",
       "title": "Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter",
-      "summary": "Physicists are developing diverse experimental techniques, including nuclear clocks, atom interferometers, and magnetic levitation, to detect ultralight dark matter candidates like axions, which are hypothesized to behave as waves rather than particles.",
-      "finding": "Physicists are developing diverse experimental techniques, including nuclear clocks, atom interferometers, and magnetic levitation, to detect ultralight dark matter candidates like axions, which are hypothesized to behave as waves rather than particles.",
-      "significance": "These experiments aim to address the mystery of dark matter by exploring mass ranges and interaction types that traditional WIMP-focused detectors have failed to identify, potentially revealing new physics beyond the Standard Model.",
-      "caveat": "Many of these approaches are in early stages, such as proof-of-concept demonstrations or pending construction, and no definitive detection of dark matter has been confirmed by these methods.",
+      "summary": "Researchers are developing diverse experimental techniques to detect ultralight dark matter, including axion-hunting haloscopes, nuclear clocks using thorium-229, atom interferometers, and magnetic levitation, as traditional WIMP-based searches face increasing null results.",
+      "finding": "Researchers are developing diverse experimental techniques to detect ultralight dark matter, including axion-hunting haloscopes, nuclear clocks using thorium-229, atom interferometers, and magnetic levitation, as traditional WIMP-based searches face increasing null results.",
+      "significance": "These experiments aim to identify the nature of dark matter, which constitutes the majority of the universe's matter-energy content but remains undetected by conventional methods, potentially resolving fundamental physics mysteries like the strong CP problem.",
+      "caveat": "Many of these approaches are in early stages, such as proof-of-concept demonstrations or experiments currently under construction, and no definitive detection of dark matter has been confirmed by these specific new methods.",
       "url": "https://www.quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125",
       "primarySourceUrl": "https://www.quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125",
       "source": {
@@ -2038,19 +2397,19 @@
       "sourceQuality": 1,
       "publishedAt": "2026-11-25T14:00:49Z",
       "firstSeenAt": "2026-11-26T11:01:02.025983Z",
-      "checkedAt": "2026-12-03T11:01:01.954046Z",
-      "verifiedAt": "2026-12-03T11:01:01.954046Z",
-      "evidenceType": "unknown",
+      "checkedAt": "2026-12-05T11:01:01.187205Z",
+      "verifiedAt": "2026-12-05T11:01:01.187205Z",
+      "evidenceType": "explanatory-background",
       "topics": [
         "astrophysics",
         "physics"
       ],
       "entities": [
-        "Atsushi Taruya",
-        "Reina Maruyama",
-        "Axel Lindner",
-        "Thorsten Schumm",
-        "Oliver Buchmueller"
+        "axions",
+        "thorium-229",
+        "Lux-Zeplin",
+        "ALPS II",
+        "Fermi National Accelerator Laboratory"
       ],
       "milestoneStatus": "unknown",
       "sourceUpdatedAt": "2026-11-25T14:24:09Z"
@@ -5469,411 +5828,60 @@
       "milestoneStatus": "unknown",
       "paperUrl": "https://jamanetwork.com/journals/jamapediatrics/fullarticle/2856355",
       "sourceUpdatedAt": "2026-11-16T14:00:00Z"
-    },
-    {
-      "id": "science-e38220cba2ba2313",
-      "title": "NASA smashed into an asteroid. Now Hera has revealed a strange new world",
-      "summary": "The Hera spacecraft captured its first close-up view of the Didymos asteroid system, revealing an unobserved side of Didymos marked by multiple boulders, craters, and groove-like ridges.",
-      "finding": "The Hera spacecraft captured its first close-up view of the Didymos asteroid system, revealing an unobserved side of Didymos marked by multiple boulders, craters, and groove-like ridges.",
-      "significance": "Investigating this terrain and Didymos's characteristics helps researchers evaluate the physical consequences of NASA's DART collision and improve planetary defense techniques.",
-      "caveat": "Scientists have not yet determined whether the newly observed surface features originated naturally or were caused by impact-ejected debris traveling from Dimorphos.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261116023351.htm",
-      "primarySourceUrl": "https://www.sciencedaily.com/releases/2026/11/261116023351.htm",
-      "source": {
-        "name": "ScienceDaily"
-      },
-      "sourceGroup": "ScienceDaily",
-      "sourceQuality": 1,
-      "publishedAt": "2026-11-16T13:40:11Z",
-      "firstSeenAt": "2026-11-17T11:01:01.149456Z",
-      "checkedAt": "2026-11-17T11:01:01.149456Z",
-      "verifiedAt": "2026-11-17T11:01:01.149456Z",
-      "evidenceType": "agency-announcement",
-      "topics": [
-        "astronomy",
-        "technology"
-      ],
-      "entities": [
-        "NASA",
-        "Hera",
-        "Didymos",
-        "Dimorphos",
-        "ESA"
-      ],
-      "milestoneStatus": "unknown"
-    },
-    {
-      "id": "science-d16a6fe9446d46f5",
-      "title": "A hidden biological divide may help explain Alzheimer’s and chronic pain",
-      "summary": "Studies indicate that biological sex, genetics, and menopause influence Alzheimer's disease vulnerability, hormone therapy responses, pain sensitivity, and neuroinflammatory effects.",
-      "finding": "Studies indicate that biological sex, genetics, and menopause influence Alzheimer's disease vulnerability, hormone therapy responses, pain sensitivity, and neuroinflammatory effects.",
-      "significance": "Understanding sex-specific biological differences may guide more personalized and targeted therapeutic approaches for conditions like Alzheimer's disease and fibromyalgia.",
-      "caveat": "The source does not specify material limitations; independent verification is not established.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261115085535.htm",
-      "primarySourceUrl": "https://www.sciencedaily.com/releases/2026/11/261115085535.htm",
-      "source": {
-        "name": "ScienceDaily"
-      },
-      "sourceGroup": "ScienceDaily",
-      "sourceQuality": 1,
-      "publishedAt": "2026-11-16T12:41:09Z",
-      "firstSeenAt": "2026-11-17T11:01:01.149456Z",
-      "checkedAt": "2026-11-17T11:01:01.149456Z",
-      "verifiedAt": "2026-11-17T11:01:01.149456Z",
-      "evidenceType": "agency-announcement",
-      "topics": [
-        "health",
-        "biology"
-      ],
-      "entities": [
-        "Society for Neuroscience",
-        "University of Toronto",
-        "University of Texas Health Science Center at San Antonio",
-        "University of Cincinnati",
-        "University of North Dakota"
-      ],
-      "milestoneStatus": "unknown"
-    },
-    {
-      "id": "science-bc8d91b6fa99d26c",
-      "title": "The end of the universe could emerge suddenly from nothing",
-      "summary": "The universe may exist in a false vacuum state, where quantum tunneling could theoretically form a bubble of true vacuum that expands at light speed and destroys cosmic structure.",
-      "finding": "The universe may exist in a false vacuum state, where quantum tunneling could theoretically form a bubble of true vacuum that expands at light speed and destroys cosmic structure.",
-      "significance": "Understanding vacuum stability can reveal whether fundamental physical constants and forces will permanently sustain current cosmic laws or lead to ultimate collapse.",
-      "caveat": "Scientists do not know if vacuum decay is physically possible, and physical constant measurements lack the precision needed to confirm whether the universe is stable.",
-      "url": "https://www.newscientist.com/article/2598817-the-end-of-the-universe-could-emerge-suddenly-from-nothing",
-      "primarySourceUrl": "https://www.newscientist.com/article/2598817-the-end-of-the-universe-could-emerge-suddenly-from-nothing",
-      "source": {
-        "name": "New Scientist"
-      },
-      "sourceGroup": "New Scientist",
-      "sourceQuality": 1,
-      "publishedAt": "2026-11-16T09:00:00Z",
-      "firstSeenAt": "2026-11-16T11:01:02.875720Z",
-      "checkedAt": "2026-11-16T11:01:02.875720Z",
-      "verifiedAt": "2026-11-16T11:01:02.875720Z",
-      "evidenceType": "explanatory-background",
-      "topics": [
-        "astronomy",
-        "physics"
-      ],
-      "entities": [
-        "Higgs boson",
-        "The NeverEnding Story"
-      ],
-      "milestoneStatus": "unknown"
-    },
-    {
-      "id": "science-27ff426d4247d2c9",
-      "title": "APOD: 2026 November 16 – NGC 7129: Star Formation with Jets from Webb",
-      "summary": "Infrared imagery from the James Webb Space Telescope shows star formation in NGC 7129, revealing young stars at differing developmental stages alongside filamentary gas shaped by stellar jets and winds.",
-      "finding": "Infrared imagery from the James Webb Space Telescope shows star formation in NGC 7129, revealing young stars at differing developmental stages alongside filamentary gas shaped by stellar jets and winds.",
-      "significance": "Observing stars at varying developmental stages helps clarify which physical processes dominate during different phases of star formation.",
-      "caveat": "The source does not specify material limitations; independent verification is not established.",
-      "url": "https://science.nasa.gov/image-article/apod-2026-november-16-ngc-7129-star-formation-with-jets-from-webb",
-      "primarySourceUrl": "https://science.nasa.gov/image-article/apod-2026-november-16-ngc-7129-star-formation-with-jets-from-webb",
-      "source": {
-        "name": "NASA"
-      },
-      "sourceGroup": "NASA",
-      "sourceQuality": 2,
-      "publishedAt": "2026-11-16T05:05:00Z",
-      "firstSeenAt": "2026-11-16T11:01:02.875720Z",
-      "checkedAt": "2026-11-16T11:01:02.875720Z",
-      "verifiedAt": "2026-11-16T11:01:02.875720Z",
-      "evidenceType": "explanatory-background",
-      "topics": [
-        "astronomy"
-      ],
-      "entities": [
-        "NASA",
-        "James Webb Space Telescope",
-        "NGC 7129",
-        "ESA",
-        "STScI"
-      ],
-      "milestoneStatus": "unknown",
-      "sourceUpdatedAt": "2026-11-16T05:05:00Z"
-    },
-    {
-      "id": "science-7f3ad460c89ae8b7",
-      "title": "The Last Ice on Puncak Jaya",
-      "summary": "Ice remnants near the summit of Puncak Jaya have thinned and fragmented to approximately two percent of their 1988 extent, ending their functional life as active glaciers.",
-      "finding": "Ice remnants near the summit of Puncak Jaya have thinned and fragmented to approximately two percent of their 1988 extent, ending their functional life as active glaciers.",
-      "significance": "As some of the few equatorial glaciers, their rapid loss serves as an early indicator of climate impacts on high-altitude tropical ice.",
-      "caveat": "Small ice patches still survive in high-elevation crevices, and an upcoming aerial survey is required to obtain precise measurements of the remaining ice area.",
-      "url": "https://science.nasa.gov/earth/earth-observatory/the-last-ice-on-puncak-jaya",
-      "primarySourceUrl": "https://science.nasa.gov/earth/earth-observatory/the-last-ice-on-puncak-jaya",
-      "source": {
-        "name": "NASA"
-      },
-      "sourceGroup": "NASA",
-      "sourceQuality": 2,
-      "publishedAt": "2026-11-16T05:00:00Z",
-      "firstSeenAt": "2026-11-16T11:01:02.875720Z",
-      "checkedAt": "2026-11-16T11:01:02.875720Z",
-      "verifiedAt": "2026-11-16T11:01:02.875720Z",
-      "evidenceType": "peer-reviewed-research",
-      "topics": [
-        "earth-science"
-      ],
-      "entities": [
-        "Puncak Jaya",
-        "Landsat 9",
-        "Landsat 5",
-        "NASA Earth Observatory",
-        "BMKG"
-      ],
-      "milestoneStatus": "unknown",
-      "paperUrl": "https://doi.org/10.1016/j.coldregions.2026.104831",
-      "sourceUpdatedAt": "2026-11-16T05:00:00Z"
-    },
-    {
-      "id": "science-9a50a14141fbbda0",
-      "title": "Vitamin C could help block cancer-linked chemicals in your stomach, study finds",
-      "summary": "A mathematical model suggests that consuming vitamin C alongside or after meals containing nitrates and nitrites may moderately reduce the formation of potentially cancer-linked nitrosation products in the digestive system.",
-      "finding": "A mathematical model suggests that consuming vitamin C alongside or after meals containing nitrates and nitrites may moderately reduce the formation of potentially cancer-linked nitrosation products in the digestive system.",
-      "significance": "The findings help clarify why nitrate-rich vegetables may not pose the same risks as processed meats and could guide future clinical trials and dietary interventions targeting cancer prevention.",
-      "caveat": "The findings are based entirely on mathematical simulations rather than clinical trials, and further research is needed to determine whether this actually translates into a measurable cancer risk reduction in humans.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261114202236.htm",
-      "primarySourceUrl": "https://www.sciencedaily.com/releases/2026/11/261114202236.htm",
-      "source": {
-        "name": "ScienceDaily"
-      },
-      "sourceGroup": "ScienceDaily",
-      "sourceQuality": 1,
-      "publishedAt": "2026-11-15T14:13:18Z",
-      "firstSeenAt": "2026-11-16T11:01:02.875720Z",
-      "checkedAt": "2026-11-16T11:01:02.875720Z",
-      "verifiedAt": "2026-11-16T11:01:02.875720Z",
-      "evidenceType": "peer-reviewed-research",
-      "topics": [
-        "health",
-        "biology"
-      ],
-      "entities": [
-        "University of Waterloo",
-        "Gordon McNicol",
-        "Anita Layton",
-        "Journal of Theoretical Biology"
-      ],
-      "milestoneStatus": "unknown",
-      "paperUrl": "http://dx.doi.org/10.1016/j.jtbi.2026.112444"
-    },
-    {
-      "id": "science-22dc9962cb4da998",
-      "title": "How the world’s fires changed while humanity hit pause",
-      "summary": "During the first half of 2020, areas under COVID-19 lockdowns had an estimated 12.3 percent fewer active-fire detections compared to 2013-2019 averages after controlling for weather.",
-      "finding": "During the first half of 2020, areas under COVID-19 lockdowns had an estimated 12.3 percent fewer active-fire detections compared to 2013-2019 averages after controlling for weather.",
-      "significance": "Disentangling human behavior from weather shows that mobility restrictions lowered net fire activity globally, informing fire management strategies based on regional human-fire dynamics.",
-      "caveat": "Mobile phone data may miss rural activity, the study only examined the first half of the year, satellite data cannot distinguish wildfires from prescribed burns, and it is not a controlled experiment.",
-      "url": "https://arstechnica.com/science/2026/11/how-the-worlds-fires-changed-while-humanity-hit-pause",
-      "primarySourceUrl": "https://arstechnica.com/science/2026/11/how-the-worlds-fires-changed-while-humanity-hit-pause",
-      "source": {
-        "name": "Ars Technica Science"
-      },
-      "sourceGroup": "Ars Technica Science",
-      "sourceQuality": 1,
-      "publishedAt": "2026-11-15T12:07:34Z",
-      "firstSeenAt": "2026-11-16T11:01:02.875720Z",
-      "checkedAt": "2026-11-18T11:01:02.145560Z",
-      "verifiedAt": "2026-11-18T11:01:02.145560Z",
-      "evidenceType": "peer-reviewed-research",
-      "topics": [
-        "earth-science"
-      ],
-      "entities": [
-        "Chinese Academy of Sciences",
-        "Jianghao Wang",
-        "NASA",
-        "National Oceanic and Atmospheric Administration"
-      ],
-      "milestoneStatus": "unknown",
-      "paperUrl": "https://dx.doi.org/10.1016/j.crsus.2026.100860",
-      "sourceUpdatedAt": "2026-11-13T23:23:21Z"
-    },
-    {
-      "id": "science-a2daa312bdf773c7",
-      "title": "James Webb telescope finds ice older than the star it orbits",
-      "summary": "Using the James Webb Space Telescope, astronomers detected amorphous water ice mixed with carbon dioxide in the debris disk of the young star Beta Pictoris, indicating the ice predates the planetary system.",
-      "finding": "Using the James Webb Space Telescope, astronomers detected amorphous water ice mixed with carbon dioxide in the debris disk of the young star Beta Pictoris, indicating the ice predates the planetary system.",
-      "significance": "Because the icy composition mirrors that of comets in the Solar System, the basic chemical ingredients for creating water-rich and potentially habitable planets may be widespread across young stellar systems.",
-      "caveat": "Researchers were unable to determine the precise quantity of crystalline ice present or exclude the possibility of other molecules being hidden within the ice mixture.",
-      "url": "https://arstechnica.com/science/2026/11/james-webb-telescope-finds-ice-older-than-the-star-it-orbits",
-      "primarySourceUrl": "https://arstechnica.com/science/2026/11/james-webb-telescope-finds-ice-older-than-the-star-it-orbits",
-      "source": {
-        "name": "Ars Technica Science"
-      },
-      "sourceGroup": "Ars Technica Science",
-      "sourceQuality": 1,
-      "publishedAt": "2026-11-14T12:15:48Z",
-      "firstSeenAt": "2026-11-15T11:01:01.250099Z",
-      "checkedAt": "2026-11-19T11:01:01.495335Z",
-      "verifiedAt": "2026-11-19T11:01:01.495335Z",
-      "evidenceType": "peer-reviewed-research",
-      "topics": [
-        "astronomy"
-      ],
-      "entities": [
-        "Beta Pictoris",
-        "Sarah Betti",
-        "Space Telescope Science Institute",
-        "James Webb Space Telescope",
-        "NIRSpec"
-      ],
-      "milestoneStatus": "unknown",
-      "paperUrl": "https://doi.org/10.1126/science.adw7770",
-      "sourceUpdatedAt": "2026-11-13T20:54:24Z"
-    },
-    {
-      "id": "science-808b4a1d23d0d5e6",
-      "title": "Winemakers are learning that conservation can be good for business",
-      "summary": "An analysis of 107 Western Cape vineyards found that many operators consider long-term conservation of soil and wildlife habitat essential for business resilience against climate pressures.",
-      "finding": "An analysis of 107 Western Cape vineyards found that many operators consider long-term conservation of soil and wildlife habitat essential for business resilience against climate pressures.",
-      "significance": "Demonstrates that agricultural production and environmental conservation can operate symbiotically rather than as competing priorities during climate-induced challenges.",
-      "caveat": "Cover crops demand ongoing maintenance and can harbor pests, and chemical treatments remain necessary in many vineyard operations.",
-      "url": "https://arstechnica.com/science/2026/11/winemakers-are-learning-that-conservation-can-be-good-for-business",
-      "primarySourceUrl": "https://arstechnica.com/science/2026/11/winemakers-are-learning-that-conservation-can-be-good-for-business",
-      "source": {
-        "name": "Ars Technica Science"
-      },
-      "sourceGroup": "Ars Technica Science",
-      "sourceQuality": 1,
-      "publishedAt": "2026-11-14T12:05:51Z",
-      "firstSeenAt": "2026-11-15T11:01:01.250099Z",
-      "checkedAt": "2026-11-19T11:01:01.495335Z",
-      "verifiedAt": "2026-11-19T11:01:01.495335Z",
-      "evidenceType": "unknown",
-      "topics": [
-        "earth-science",
-        "biology"
-      ],
-      "entities": [
-        "Western Cape",
-        "South Africa",
-        "The Conversation"
-      ],
-      "milestoneStatus": "unknown",
-      "sourceUpdatedAt": "2026-11-14T19:05:58Z"
-    },
-    {
-      "id": "science-7b0b0a977258a502",
-      "title": "In elephants, the resilience of communities has its limits",
-      "summary": "In a Sri Lankan national park, persistent elephant losses that outpaced newcomers led the animals' fission-fusion society to fracture into smaller, more isolated communities rather than simply shrinking.",
-      "finding": "In a Sri Lankan national park, persistent elephant losses that outpaced newcomers led the animals' fission-fusion society to fracture into smaller, more isolated communities rather than simply shrinking.",
-      "significance": "The findings suggest elephant social resilience has thresholds, meaning sustained population declines can permanently break down social structures and complicate conservation efforts.",
-      "caveat": "Detecting early warning network fluctuations requires extensive, long-term observational data that is currently unavailable for most wild populations.",
-      "url": "https://arstechnica.com/science/2026/11/in-elephants-the-resilience-of-communities-has-its-limits",
-      "primarySourceUrl": "https://arstechnica.com/science/2026/11/in-elephants-the-resilience-of-communities-has-its-limits",
-      "source": {
-        "name": "Ars Technica Science"
-      },
-      "sourceGroup": "Ars Technica Science",
-      "sourceQuality": 1,
-      "publishedAt": "2026-11-13T20:03:13Z",
-      "firstSeenAt": "2026-11-14T11:01:01.420815Z",
-      "checkedAt": "2026-11-19T11:01:01.495335Z",
-      "verifiedAt": "2026-11-17T11:01:01.149456Z",
-      "evidenceType": "peer-reviewed-research",
-      "topics": [
-        "biology"
-      ],
-      "entities": [
-        "Udawalawe National Park",
-        "Anastasia Madsen",
-        "University of California, San Diego",
-        "Shermin de Silva"
-      ],
-      "milestoneStatus": "unknown",
-      "paperUrl": "https://doi.org/10.1126/science.aef6714",
-      "sourceUpdatedAt": "2026-11-13T20:03:13Z"
-    },
-    {
-      "id": "science-db77468d0c868614",
-      "title": "Noise pollution is reshaping the health and behaviour of animals everywhere",
-      "summary": "A meta-analysis revealed that anthropogenic noise pollution alters physiological, developmental, or behavioural traits in 80 percent of studied aquatic and terrestrial species across every major habitat.",
-      "finding": "A meta-analysis revealed that anthropogenic noise pollution alters physiological, developmental, or behavioural traits in 80 percent of studied aquatic and terrestrial species across every major habitat.",
-      "significance": "Noise pollution broadly disrupts hunting efficiency, increases wildlife mortality rates by an average of 138 percent, and shrinks viable habitat areas across global ecosystems.",
-      "caveat": "Not all animals suffer negative effects; some predators may benefit in the short term, such as by using human-generated noise to locate prey.",
-      "url": "https://www.newscientist.com/article/2598675-noise-pollution-is-reshaping-the-health-and-behaviour-of-animals-everywhere",
-      "primarySourceUrl": "https://www.newscientist.com/article/2598675-noise-pollution-is-reshaping-the-health-and-behaviour-of-animals-everywhere",
-      "source": {
-        "name": "New Scientist"
-      },
-      "sourceGroup": "New Scientist",
-      "sourceQuality": 1,
-      "publishedAt": "2026-11-13T18:00:00Z",
-      "firstSeenAt": "2026-11-15T11:01:01.250099Z",
-      "checkedAt": "2026-11-16T11:01:02.875720Z",
-      "verifiedAt": "2026-11-15T11:01:01.250099Z",
-      "evidenceType": "peer-reviewed-research",
-      "topics": [
-        "biology",
-        "earth-science"
-      ],
-      "entities": [
-        "Carlos Duarte",
-        "King Abdullah University of Science and Technology",
-        "Science",
-        "Hansjoerg Kunc",
-        "Queen’s University Belfast"
-      ],
-      "milestoneStatus": "unknown",
-      "paperUrl": "https://www.science.org/doi/10.1126/science.adu9593"
     }
   ],
   "scienceInterests": [],
   "selection": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "selectedIds": [
-      "science-665f6ec4e5c3c41c",
-      "science-12544883d9906c25",
-      "science-ab5c5360c48d0d0e",
-      "science-3f633f3aa856bb86",
-      "science-d103808b070716fb",
-      "science-4995b97bd6bc5ac2"
+      "science-43b2c7991dffb859",
+      "science-4c37d55dc38cedf6",
+      "science-1d65168ad59cf661",
+      "science-3f65a5c206eb9e4a",
+      "science-16eaa43da1b6b854",
+      "science-3b2248552b1b11fe"
     ],
     "reasons": {
-      "science-665f6ec4e5c3c41c": {
+      "science-43b2c7991dffb859": {
         "score": 33,
-        "source": "NASA",
-        "topic": "astronomy",
-        "publishedAt": "2026-12-03T07:56:43Z",
-        "interestMatch": false
-      },
-      "science-12544883d9906c25": {
-        "score": 32,
         "source": "ESA",
-        "topic": "earth-science",
-        "publishedAt": "2026-12-02T14:15:12Z",
+        "topic": "astronomy",
+        "publishedAt": "2026-12-04T08:05:56Z",
         "interestMatch": false
       },
-      "science-ab5c5360c48d0d0e": {
+      "science-4c37d55dc38cedf6": {
         "score": 31,
         "source": "ScienceDaily",
-        "topic": "biology",
-        "publishedAt": "2026-12-04T04:21:49Z",
+        "topic": "health",
+        "publishedAt": "2026-12-04T18:28:02Z",
         "interestMatch": false
       },
-      "science-3f633f3aa856bb86": {
+      "science-1d65168ad59cf661": {
         "score": 31,
         "source": "Ars Technica Science",
-        "topic": "social-science",
-        "publishedAt": "2026-12-03T20:35:00Z",
+        "topic": "technology",
+        "publishedAt": "2026-12-04T17:37:42Z",
         "interestMatch": false
       },
-      "science-d103808b070716fb": {
+      "science-3f65a5c206eb9e4a": {
         "score": 31,
         "source": "Science News",
-        "topic": "archaeology",
-        "publishedAt": "2026-12-03T19:00:00Z",
+        "topic": "physics",
+        "publishedAt": "2026-12-04T16:00:00Z",
         "interestMatch": false
       },
-      "science-4995b97bd6bc5ac2": {
+      "science-16eaa43da1b6b854": {
         "score": 31,
-        "source": "New Scientist",
-        "topic": "environment",
-        "publishedAt": "2026-12-03T05:01:00Z",
+        "source": "Quanta Magazine",
+        "topic": "biology",
+        "publishedAt": "2026-12-04T15:16:26Z",
+        "interestMatch": false
+      },
+      "science-3b2248552b1b11fe": {
+        "score": 31,
+        "source": "NASA",
+        "topic": "earth-science",
+        "publishedAt": "2026-12-02T17:55:37Z",
         "interestMatch": false
       }
     }
