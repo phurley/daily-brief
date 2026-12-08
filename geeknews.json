@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-07T11:00:16.930802Z",
-  "editionDate": "2026-12-07",
+  "generatedAt": "2026-12-08T11:01:01.055448Z",
+  "editionDate": "2026-12-08",
   "starshipEstimatedLaunch": {
     "status": "targeted",
     "estimateLabel": "No earlier than September 18, 2026",
@@ -21,12 +21,145 @@
   },
   "stories": [
     {
+      "id": "science-55b981cd9324dbc6",
+      "title": "Is having red hair bad for your health? Our fiery-haired reporter finds out",
+      "summary": "Genetic variants associated with red hair, primarily in the MC1R gene, are linked to increased risks of melanoma and Parkinson's disease, and may influence pain perception, though findings on pain are inconsistent.",
+      "finding": "Genetic variants associated with red hair, primarily in the MC1R gene, are linked to increased risks of melanoma and Parkinson's disease, and may influence pain perception, though findings on pain are inconsistent.",
+      "significance": "Understanding the pleiotropic effects of MC1R variants on health outcomes beyond pigmentation could inform personalized medical care and risk assessment for conditions like Parkinson's and skin cancer.",
+      "caveat": "Evidence regarding pain perception is conflicting, and many findings are based on animal models or observational studies, which may not fully account for the complexity of human genetic backgrounds.",
+      "url": "https://www.newscientist.com/article/2600362-is-having-red-hair-bad-for-your-health-our-fiery-haired-reporter-finds-out",
+      "primarySourceUrl": "https://www.newscientist.com/article/2600362-is-having-red-hair-bad-for-your-health-our-fiery-haired-reporter-finds-out",
+      "source": {
+        "name": "New Scientist"
+      },
+      "sourceGroup": "New Scientist",
+      "sourceQuality": 1,
+      "publishedAt": "2026-12-08T10:30:00Z",
+      "firstSeenAt": "2026-12-08T11:01:01.055448Z",
+      "checkedAt": "2026-12-08T11:01:01.055448Z",
+      "verifiedAt": "2026-12-08T11:01:01.055448Z",
+      "evidenceType": "peer-reviewed-research",
+      "topics": [
+        "biology",
+        "health"
+      ],
+      "entities": [
+        "MC1R",
+        "Parkinson's disease",
+        "melanoma",
+        "Pether Jildenstål",
+        "Jonathan Rees"
+      ],
+      "milestoneStatus": "unknown",
+      "paperUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2639631/",
+      "sourceUpdatedAt": "2026-12-08T10:46:38Z"
+    },
+    {
+      "id": "science-415de30d75b59d35",
+      "title": "2026 was the year overshooting the 1.5°C climate target became Plan A",
+      "summary": "Current global emissions trajectories make it certain that the planet will exceed the 1.5°C warming target, likely by the end of the decade, shifting the primary climate strategy to an 'overshoot, peak, decline' model.",
+      "finding": "Current global emissions trajectories make it certain that the planet will exceed the 1.5°C warming target, likely by the end of the decade, shifting the primary climate strategy to an 'overshoot, peak, decline' model.",
+      "significance": "This shift acknowledges that immediate emissions reductions have been insufficient to meet the Paris Agreement goal, necessitating a focus on future carbon removal technologies to potentially lower temperatures by 2100.",
+      "caveat": "The feasibility of large-scale carbon removal technologies remains unproven, and relying on them as a future solution is considered a significant gamble that may distract from necessary immediate emissions cuts.",
+      "url": "https://www.newscientist.com/article/2595047-2026-was-the-year-overshooting-1-5c-became-plan-a",
+      "primarySourceUrl": "https://www.newscientist.com/article/2595047-2026-was-the-year-overshooting-1-5c-became-plan-a",
+      "source": {
+        "name": "New Scientist"
+      },
+      "sourceGroup": "New Scientist",
+      "sourceQuality": 1,
+      "publishedAt": "2026-12-08T10:00:00Z",
+      "firstSeenAt": "2026-12-08T11:01:01.055448Z",
+      "checkedAt": "2026-12-08T11:01:01.055448Z",
+      "verifiedAt": "2026-12-08T11:01:01.055448Z",
+      "evidenceType": "agency-announcement",
+      "topics": [
+        "earth-science"
+      ],
+      "entities": [
+        "United Nations",
+        "Joeri Rogelj",
+        "Bob Watson",
+        "Imperial College London",
+        "University of East Anglia"
+      ],
+      "milestoneStatus": "unknown",
+      "paperUrl": "https://www.unep.org/en/publications/report/limiting-overshoot-navigating-exceedance-15degc-and-pathways-towards-return"
+    },
+    {
+      "id": "science-30027fefe7add21e",
+      "title": "A galaxy with no stars could tell us what dark matter is",
+      "summary": "Researchers have identified candidate objects known as RELHICs (REionisation-Limited HI Clouds), which consist of dark matter and neutral atomic hydrogen gas but lack stellar light, suggesting that galaxies can exist without stars.",
+      "finding": "Researchers have identified candidate objects known as RELHICs (REionisation-Limited HI Clouds), which consist of dark matter and neutral atomic hydrogen gas but lack stellar light, suggesting that galaxies can exist without stars.",
+      "significance": "The existence of starless galaxies would challenge traditional definitions of what constitutes a galaxy and provide a new avenue for studying the properties of dark matter.",
+      "caveat": "The identification of these objects is based on non-detections of stellar light and requires further follow-up observations to confirm their nature and verify the findings.",
+      "url": "https://www.newscientist.com/article/2602760-a-galaxy-with-no-stars-could-tell-us-what-dark-matter-is",
+      "primarySourceUrl": "https://www.newscientist.com/article/2602760-a-galaxy-with-no-stars-could-tell-us-what-dark-matter-is",
+      "source": {
+        "name": "New Scientist"
+      },
+      "sourceGroup": "New Scientist",
+      "sourceQuality": 1,
+      "publishedAt": "2026-12-08T09:00:00Z",
+      "firstSeenAt": "2026-12-08T11:01:01.055448Z",
+      "checkedAt": "2026-12-08T11:01:01.055448Z",
+      "verifiedAt": "2026-12-08T11:01:01.055448Z",
+      "evidenceType": "peer-reviewed-research",
+      "topics": [
+        "astrophysics",
+        "cosmology",
+        "space"
+      ],
+      "entities": [
+        "Ruilei Zhou",
+        "Ignacio Trujillo",
+        "Cloud-9",
+        "AGC 322753"
+      ],
+      "milestoneStatus": "unknown",
+      "paperUrl": "https://iopscience.iop.org/article/10.3847/1538-4357/acdcf5"
+    },
+    {
+      "id": "science-b98be4dabfe0c824",
+      "title": "Ask AI the same question in another language and its energy use can soar",
+      "summary": "Large language models, such as Alibaba's Qwen3-8B, consume significantly more energy and exhibit lower accuracy when processing non-English languages compared to English. This disparity is largely attributed to tokenization inefficiencies for non-English writing systems.",
+      "finding": "Large language models, such as Alibaba's Qwen3-8B, consume significantly more energy and exhibit lower accuracy when processing non-English languages compared to English. This disparity is largely attributed to tokenization inefficiencies for non-English writing systems.",
+      "significance": "These findings highlight a digital equity gap, as users of less widely spoken languages may face higher costs, lower tool utility, and earlier usage caps, disproportionately affecting populations in the Global South.",
+      "caveat": "The study focuses on specific models and reading comprehension tasks; the researchers note that optimal strategies for mitigating these energy and accuracy gaps remain uncertain and may vary by language.",
+      "url": "https://www.sciencenews.org/article/ai-question-languages-energy-english",
+      "primarySourceUrl": "https://www.sciencenews.org/article/ai-question-languages-energy-english",
+      "source": {
+        "name": "Science News"
+      },
+      "sourceGroup": "Science News",
+      "sourceQuality": 1,
+      "publishedAt": "2026-12-07T14:00:00Z",
+      "firstSeenAt": "2026-12-08T11:01:01.055448Z",
+      "checkedAt": "2026-12-08T11:01:01.055448Z",
+      "verifiedAt": "2026-12-08T11:01:01.055448Z",
+      "evidenceType": "peer-reviewed-research",
+      "topics": [
+        "technology",
+        "social-science"
+      ],
+      "entities": [
+        "Alibaba",
+        "Qwen3-8B",
+        "Rada Mihalcea",
+        "Naihao Deng",
+        "University of Michigan"
+      ],
+      "milestoneStatus": "unknown",
+      "paperUrl": "https://aclanthology.org/2026.emnlp-main.2113/",
+      "sourceUpdatedAt": "2026-12-07T14:00:00Z"
+    },
+    {
       "id": "science-39c184d4efa4c4f1",
       "title": "Nearly a billion people face water challenges — and not always from lack",
-      "summary": "Approximately 15 percent of the global population experiences moderate-to-high water insecurity, a condition defined by factors beyond physical availability, such as reliability, accessibility, and usability of water supplies.",
-      "finding": "Approximately 15 percent of the global population experiences moderate-to-high water insecurity, a condition defined by factors beyond physical availability, such as reliability, accessibility, and usability of water supplies.",
-      "significance": "This research highlights that water insecurity is a complex issue that persists even when water is physically present, suggesting that traditional infrastructure-focused metrics fail to capture the full scope of human water-related challenges.",
-      "caveat": "The study relies on subjective survey data, which some experts argue should be validated with physical observations like utility metering to ensure accuracy.",
+      "summary": "Approximately 15 percent of the global population experiences moderate-to-high water insecurity, a condition defined by challenges with water availability, accessibility, usability, and reliability, even when water infrastructure is present.",
+      "finding": "Approximately 15 percent of the global population experiences moderate-to-high water insecurity, a condition defined by challenges with water availability, accessibility, usability, and reliability, even when water infrastructure is present.",
+      "significance": "This research highlights that water insecurity is not solely a matter of physical scarcity but involves complex social and economic factors, suggesting that traditional metrics focusing only on infrastructure may overlook significant human experiences of water-related hardship.",
+      "caveat": "The study relies on subjective survey data, which some experts suggest should be validated with physical observations like utility metering to ensure accuracy.",
       "url": "https://www.sciencenews.org/article/billion-people-water-insecurity-access",
       "primarySourceUrl": "https://www.sciencenews.org/article/billion-people-water-insecurity-access",
       "source": {
@@ -36,19 +169,19 @@
       "sourceQuality": 1,
       "publishedAt": "2026-12-07T10:00:00Z",
       "firstSeenAt": "2026-12-07T11:00:16.930802Z",
-      "checkedAt": "2026-12-07T11:00:16.930802Z",
-      "verifiedAt": "2026-12-07T11:00:16.930802Z",
+      "checkedAt": "2026-12-08T11:01:01.055448Z",
+      "verifiedAt": "2026-12-08T11:01:01.055448Z",
       "evidenceType": "peer-reviewed-research",
       "topics": [
         "social-science",
-        "health"
+        "earth-science"
       ],
       "entities": [
         "Sera Young",
         "Northwestern University",
         "Gallup World Poll",
-        "United Nations Water Conference",
-        "Rabi Mohtar"
+        "Rabi Mohtar",
+        "Texas A&M University"
       ],
       "milestoneStatus": "unknown",
       "paperUrl": "https://doi.org/10.53328/INR26SEY001",
@@ -70,7 +203,7 @@
       "sourceQuality": 1,
       "publishedAt": "2026-12-07T09:28:44Z",
       "firstSeenAt": "2026-12-07T11:00:16.930802Z",
-      "checkedAt": "2026-12-07T11:00:16.930802Z",
+      "checkedAt": "2026-12-08T11:01:01.055448Z",
       "verifiedAt": "2026-12-07T11:00:16.930802Z",
       "evidenceType": "peer-reviewed-research",
       "topics": [
@@ -131,7 +264,7 @@
       "sourceQuality": 1,
       "publishedAt": "2026-12-06T22:57:23Z",
       "firstSeenAt": "2026-12-07T11:00:16.930802Z",
-      "checkedAt": "2026-12-07T11:00:16.930802Z",
+      "checkedAt": "2026-12-08T11:01:01.055448Z",
       "verifiedAt": "2026-12-07T11:00:16.930802Z",
       "evidenceType": "peer-reviewed-research",
       "topics": [
@@ -340,10 +473,10 @@
     {
       "id": "science-1d65168ad59cf661",
       "title": "Robot dogs and drones win DARPA's disaster triage challenge",
-      "summary": "A robotic system utilizing drones and Boston Dynamics Spot robot dogs successfully identified and triaged simulated casualties in a disaster scenario, outperforming human medics working alone.",
-      "finding": "A robotic system utilizing drones and Boston Dynamics Spot robot dogs successfully identified and triaged simulated casualties in a disaster scenario, outperforming human medics working alone.",
-      "significance": "This technology aims to improve emergency response by providing situational awareness and autonomous triage in disaster zones where human medics may be overwhelmed or unable to reach victims.",
-      "caveat": "The system's performance was evaluated in simulated environments using trained volunteers rather than real trauma patients, and the models require validation against real-world clinical data.",
+      "summary": "A robotic system combining drones and ground-based robot dogs successfully identified and triaged simulated disaster casualties, outperforming human medics working alone in controlled test scenarios.",
+      "finding": "A robotic system combining drones and ground-based robot dogs successfully identified and triaged simulated disaster casualties, outperforming human medics working alone in controlled test scenarios.",
+      "significance": "This technology aims to improve emergency response by providing human medics with real-time situational awareness and triage data in complex disaster environments where manual assessment is slow or difficult.",
+      "caveat": "The system's performance was evaluated in simulated environments using trained actors rather than real trauma patients, and the models require further validation against real-world clinical data.",
       "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge",
       "primarySourceUrl": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge",
       "source": {
@@ -353,8 +486,8 @@
       "sourceQuality": 1,
       "publishedAt": "2026-12-04T17:37:42Z",
       "firstSeenAt": "2026-12-05T11:01:01.187205Z",
-      "checkedAt": "2026-12-06T11:08:32.146628Z",
-      "verifiedAt": "2026-12-05T11:01:01.187205Z",
+      "checkedAt": "2026-12-08T11:01:01.055448Z",
+      "verifiedAt": "2026-12-08T11:01:01.055448Z",
       "evidenceType": "agency-announcement",
       "topics": [
         "technology",
@@ -403,10 +536,10 @@
     {
       "id": "science-3f65a5c206eb9e4a",
       "title": "Theoretical physicists brace for AI’s impact",
-      "summary": "AI agents have demonstrated the ability to solve complex theoretical physics problems, in some cases outperforming human experts by identifying errors in human-provided solutions. One study found AI agents correctly solved 49 out of 50 theoretical physics problems.",
-      "finding": "AI agents have demonstrated the ability to solve complex theoretical physics problems, in some cases outperforming human experts by identifying errors in human-provided solutions. One study found AI agents correctly solved 49 out of 50 theoretical physics problems.",
-      "significance": "This capability suggests that AI could significantly accelerate research in theoretical physics by automating challenging calculations, potentially shifting the focus of human physicists toward more ambitious, non-incremental scientific goals.",
-      "caveat": "Preprint / working paper; peer review is not established. The problems solved were designed to be solvable by an experienced researcher in about a day and do not represent the most difficult challenges in the field. Furthermore, the results require extensive human verification, and the full implications for scientific discovery remain preliminary.",
+      "summary": "AI agents demonstrated the ability to solve theoretical physics problems, in some cases outperforming human experts by identifying errors in human-provided solutions. One study reported that AI agents correctly solved 49 out of 50 research-level problems.",
+      "finding": "AI agents demonstrated the ability to solve theoretical physics problems, in some cases outperforming human experts by identifying errors in human-provided solutions. One study reported that AI agents correctly solved 49 out of 50 research-level problems.",
+      "significance": "The ability of AI to perform complex theoretical physics calculations suggests a potential transformation in how research is conducted, potentially accelerating progress and enabling physicists to pursue more ambitious goals.",
+      "caveat": "Preprint / working paper; peer review is not established. The problems solved were designed to be completed by an expert in about a day and do not represent the most difficult challenges in the field. Furthermore, human verification of AI-generated proofs remains a significant, time-consuming hurdle.",
       "url": "https://www.sciencenews.org/article/theoretical-physics-ai-calculation",
       "primarySourceUrl": "https://www.sciencenews.org/article/theoretical-physics-ai-calculation",
       "source": {
@@ -416,8 +549,8 @@
       "sourceQuality": 1,
       "publishedAt": "2026-12-04T16:00:00Z",
       "firstSeenAt": "2026-12-05T11:01:01.187205Z",
-      "checkedAt": "2026-12-06T11:08:32.146628Z",
-      "verifiedAt": "2026-12-06T11:08:32.146628Z",
+      "checkedAt": "2026-12-08T11:01:01.055448Z",
+      "verifiedAt": "2026-12-08T11:01:01.055448Z",
       "evidenceType": "preprint",
       "topics": [
         "physics",
@@ -427,6 +560,7 @@
         "Suvrat Raju",
         "OpenAI",
         "Anthropic",
+        "Astra",
         "International Centre for Theoretical Sciences"
       ],
       "milestoneStatus": "unknown",
@@ -436,10 +570,10 @@
     {
       "id": "science-16eaa43da1b6b854",
       "title": "‘They Should Be Dead’: How Snow Insects Survive Freezing Temps",
-      "summary": "Researchers sequenced the snow fly genome and identified genes that encode protein structures resembling antifreeze proteins found in Antarctic fish, as well as sequences associated with heat-generating processes in hibernating mammals, potentially allowing the insects to remain active in subzero temperatures.",
-      "finding": "Researchers sequenced the snow fly genome and identified genes that encode protein structures resembling antifreeze proteins found in Antarctic fish, as well as sequences associated with heat-generating processes in hibernating mammals, potentially allowing the insects to remain active in subzero temperatures.",
-      "significance": "Understanding how snow flies maintain activity in freezing environments provides insight into diverse evolutionary adaptations for cold resilience, potentially revealing novel mechanisms for protein stabilization and metabolic heat generation in ectothermic organisms.",
-      "caveat": "The study is a preliminary exploration of the genome, and the identified mechanisms are currently hypotheses; further experimental validation is required to confirm the functional role of these genes in cold tolerance.",
+      "summary": "Researchers sequenced the snow fly genome and identified genes that encode protein structures resembling antifreeze proteins found in Antarctic fish, as well as genes associated with heat generation in hibernating mammals, potentially enabling the insects to remain active in subzero temperatures.",
+      "finding": "Researchers sequenced the snow fly genome and identified genes that encode protein structures resembling antifreeze proteins found in Antarctic fish, as well as genes associated with heat generation in hibernating mammals, potentially enabling the insects to remain active in subzero temperatures.",
+      "significance": "Understanding these genetic adaptations provides insight into how ectothermic organisms survive and maintain activity in extreme thermal environments, offering a potential model for cold-resilience mechanisms across the animal kingdom.",
+      "caveat": "The study is a preliminary genomic analysis; the identified mechanisms are currently hypotheses that require further experimental validation to confirm their functional role in the cold tolerance of snow flies.",
       "url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204",
       "primarySourceUrl": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204",
       "source": {
@@ -449,9 +583,9 @@
       "sourceQuality": 1,
       "publishedAt": "2026-12-04T15:16:26Z",
       "firstSeenAt": "2026-12-05T11:01:01.187205Z",
-      "checkedAt": "2026-12-06T11:08:32.146628Z",
-      "verifiedAt": "2026-12-06T11:08:32.146628Z",
-      "evidenceType": "peer-reviewed-research",
+      "checkedAt": "2026-12-08T11:01:01.055448Z",
+      "verifiedAt": "2026-12-08T11:01:01.055448Z",
+      "evidenceType": "agency-announcement",
       "topics": [
         "biology",
         "genomics",
@@ -465,7 +599,6 @@
         "AlphaFold"
       ],
       "milestoneStatus": "unknown",
-      "paperUrl": "https://doi.org/10.1016/j.cub.2026.02.060",
       "sourceUpdatedAt": "2026-12-04T15:16:36Z"
     },
     {
@@ -503,10 +636,10 @@
     {
       "id": "science-cca9f81512e14871",
       "title": "An unprecedented El Niño is making a bad climate situation worse",
-      "summary": "The World Meteorological Organization reports that the current record-breaking El Niño is expected to persist until at least March 2027, with an 80 percent probability of continuing into May 2027, potentially exacerbating global temperature anomalies and food insecurity.",
-      "finding": "The World Meteorological Organization reports that the current record-breaking El Niño is expected to persist until at least March 2027, with an 80 percent probability of continuing into May 2027, potentially exacerbating global temperature anomalies and food insecurity.",
-      "significance": "This prolonged weather phenomenon, already the strongest since 1950, is contributing to extreme climate events and may push nearly 50 million additional people into food insecurity by the end of 2027 while potentially driving global temperatures to new record highs.",
-      "caveat": "The reported temperature anomalies are based on preliminary data, and the Paris Agreement target of 2°C refers to long-term averages rather than individual monthly fluctuations.",
+      "summary": "The current El Niño event, characterized as the strongest since modern records began in 1950, is projected to persist until at least March 2027, with an 80 percent probability of continuing into May 2027.",
+      "finding": "The current El Niño event, characterized as the strongest since modern records began in 1950, is projected to persist until at least March 2027, with an 80 percent probability of continuing into May 2027.",
+      "significance": "This prolonged weather phenomenon exacerbates global temperature increases and natural disasters, potentially contributing to food insecurity for nearly 50 million additional people by the end of 2027.",
+      "caveat": "The reported temperature anomalies represent short-term monthly data rather than long-term climate averages, and the projections regarding the duration of the El Niño event are based on meteorological modeling.",
       "url": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027",
       "primarySourceUrl": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027",
       "source": {
@@ -516,8 +649,8 @@
       "sourceQuality": 1,
       "publishedAt": "2026-12-04T14:59:01Z",
       "firstSeenAt": "2026-12-05T11:01:01.187205Z",
-      "checkedAt": "2026-12-06T11:08:32.146628Z",
-      "verifiedAt": "2026-12-06T11:08:32.146628Z",
+      "checkedAt": "2026-12-08T11:01:01.055448Z",
+      "verifiedAt": "2026-12-08T11:01:01.055448Z",
       "evidenceType": "agency-announcement",
       "topics": [
         "earth-science"
@@ -525,7 +658,9 @@
       "entities": [
         "World Meteorological Organization",
         "El Niño",
-        "Copernicus Climate Change Service"
+        "Copernicus Climate Change Service",
+        "UN Food and Agriculture Organization",
+        "World Food Programme"
       ],
       "milestoneStatus": "unknown",
       "sourceUpdatedAt": "2026-12-04T15:22:59Z"
@@ -981,6 +1116,37 @@
       "paperUrl": "http://dx.doi.org/10.1080/00033790.2026.2661195"
     },
     {
+      "id": "science-ab4caa149f56c7e8",
+      "title": "NSF statement on advancing the Thirty-Meter Telescope to the Final Design Phase",
+      "summary": "The Thirty-Meter Telescope project has advanced to the Final Design Phase of the National Science Foundation's Major Facility Design Stage process.",
+      "finding": "The Thirty-Meter Telescope project has advanced to the Final Design Phase of the National Science Foundation's Major Facility Design Stage process.",
+      "significance": "This milestone represents progress toward developing a construction-ready project execution plan for the telescope, which is intended to support advanced astronomical research.",
+      "caveat": "Advancement to the Final Design Phase does not guarantee that the project will proceed to the construction phase, as it remains subject to future reviews and milestone requirements.",
+      "url": "https://www.nsf.gov/news/nsf-statement-advancing-thirty-meter-telescope-final-design",
+      "primarySourceUrl": "https://www.nsf.gov/news/nsf-statement-advancing-thirty-meter-telescope-final-design",
+      "source": {
+        "name": "NSF"
+      },
+      "sourceGroup": "NSF",
+      "sourceQuality": 2,
+      "publishedAt": "2026-12-02T22:00:06Z",
+      "firstSeenAt": "2026-12-08T11:01:01.055448Z",
+      "checkedAt": "2026-12-08T11:01:01.055448Z",
+      "verifiedAt": "2026-12-08T11:01:01.055448Z",
+      "evidenceType": "mission-milestone",
+      "topics": [
+        "astronomy",
+        "technology"
+      ],
+      "entities": [
+        "Thirty-Meter Telescope",
+        "National Science Foundation",
+        "Thirty-Meter Telescope International Organization"
+      ],
+      "milestoneStatus": "planned",
+      "sourceUpdatedAt": "2026-12-02T22:00:00Z"
+    },
+    {
       "id": "science-d194907bf7273b52",
       "title": "Starting HPV shots earlier could protect more kids from cancer",
       "summary": "A clinical trial involving over 62,000 pediatric patients demonstrated that initiating the HPV vaccine series at ages 9 or 10 resulted in a 62 percent completion rate by age 13, compared to a 45 percent completion rate for those starting at ages 11 or 12.",
@@ -1080,10 +1246,10 @@
     {
       "id": "science-aa216a681d8f0235",
       "title": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
-      "summary": "Mathematicians have demonstrated that 'envy-freeness up to any one item' (EFX), a proposed standard for fair division of indivisible goods, cannot always be achieved in all settings.",
-      "finding": "Mathematicians have demonstrated that 'envy-freeness up to any one item' (EFX), a proposed standard for fair division of indivisible goods, cannot always be achieved in all settings.",
-      "significance": "This result disproves the long-standing conjecture that EFX allocations are universally possible, forcing researchers to reconsider EFX as a definitive fairness benchmark and explore alternative concepts.",
-      "caveat": "Preprint / working paper; peer review is not established. The counterexamples rely on specific, non-natural valuation settings; it remains unknown if EFX allocations are always possible in more natural settings, such as those with additive valuations.",
+      "summary": "Mathematicians have demonstrated that the fairness benchmark known as 'envy-freeness up to any one item' (EFX) cannot always be achieved when distributing indivisible goods among a group of people.",
+      "finding": "Mathematicians have demonstrated that the fairness benchmark known as 'envy-freeness up to any one item' (EFX) cannot always be achieved when distributing indivisible goods among a group of people.",
+      "significance": "EFX was previously considered a promising, potentially universal standard for fair division. This finding disproves the conjecture that such allocations are always possible, forcing researchers to reconsider the limits of this fairness concept.",
+      "caveat": "Preprint / working paper; peer review is not established. The counterexamples identified rely on specific, non-natural valuation settings. It remains unknown whether EFX allocations are always achievable in more natural scenarios, such as those involving additive valuations.",
       "url": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202",
       "primarySourceUrl": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202",
       "source": {
@@ -1093,8 +1259,8 @@
       "sourceQuality": 1,
       "publishedAt": "2026-12-02T14:55:39Z",
       "firstSeenAt": "2026-12-06T11:08:32.146628Z",
-      "checkedAt": "2026-12-06T11:08:32.146628Z",
-      "verifiedAt": "2026-12-06T11:08:32.146628Z",
+      "checkedAt": "2026-12-08T11:01:01.055448Z",
+      "verifiedAt": "2026-12-08T11:01:01.055448Z",
       "evidenceType": "preprint",
       "topics": [
         "mathematics",
@@ -1114,9 +1280,9 @@
     {
       "id": "science-12544883d9906c25",
       "title": "Swarm unveils the impacts of different geomagnetic storms",
-      "summary": "Researchers identified that three distinct types of solar activity—shockwaves from fast solar eruptions, coronal mass ejections, and fast solar wind streams—exert different effects on the upper atmosphere, resulting in varying patterns of atmospheric drag on satellites.",
-      "finding": "Researchers identified that three distinct types of solar activity—shockwaves from fast solar eruptions, coronal mass ejections, and fast solar wind streams—exert different effects on the upper atmosphere, resulting in varying patterns of atmospheric drag on satellites.",
-      "significance": "Understanding these distinct atmospheric responses helps satellite operators better predict drag hazards, allowing for more accurate collision-avoidance maneuvers and improved protection of critical space-based and ground infrastructure.",
+      "summary": "Analysis of 278 geomagnetic storms reveals that three distinct types of solar activity—shockwaves from fast eruptions, coronal mass ejections, and fast solar wind streams—exert different patterns of atmospheric heating and drag on satellites in low Earth orbit.",
+      "finding": "Analysis of 278 geomagnetic storms reveals that three distinct types of solar activity—shockwaves from fast eruptions, coronal mass ejections, and fast solar wind streams—exert different patterns of atmospheric heating and drag on satellites in low Earth orbit.",
+      "significance": "Distinguishing between these storm types allows for improved predictions of atmospheric density changes, which helps satellite operators plan more accurate collision-avoidance maneuvers and protects critical space-based infrastructure.",
       "caveat": "The source does not specify material limitations; independent verification is not established.",
       "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/futureeo/swarm/swarm-unveils-the-impacts-of-different-geomagnetic-storms",
       "primarySourceUrl": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/futureeo/swarm/swarm-unveils-the-impacts-of-different-geomagnetic-storms",
@@ -1127,8 +1293,8 @@
       "sourceQuality": 2,
       "publishedAt": "2026-12-02T14:15:12Z",
       "firstSeenAt": "2026-12-03T11:01:01.954046Z",
-      "checkedAt": "2026-12-07T11:00:16.930802Z",
-      "verifiedAt": "2026-12-07T11:00:16.930802Z",
+      "checkedAt": "2026-12-08T11:01:01.055448Z",
+      "verifiedAt": "2026-12-08T11:01:01.055448Z",
       "evidenceType": "peer-reviewed-research",
       "topics": [
         "astronomy",
@@ -1824,10 +1990,10 @@
     {
       "id": "science-0f959239c215d14c",
       "title": "Does Behavior Emerge From Beyond the Physical World?",
-      "summary": "Michael Levin proposes the 'Platonic space hypothesis,' suggesting that complex behaviors and morphological forms in biological and synthetic systems, such as anthrobots and algorithms, originate from a nonphysical realm of ideal patterns rather than solely from evolution or programming.",
-      "finding": "Michael Levin proposes the 'Platonic space hypothesis,' suggesting that complex behaviors and morphological forms in biological and synthetic systems, such as anthrobots and algorithms, originate from a nonphysical realm of ideal patterns rather than solely from evolution or programming.",
-      "significance": "This hypothesis attempts to address the origin of goal-directed behaviors in novel life forms and agentic systems that do not have a clear evolutionary or programmed history, potentially expanding the understanding of intelligence and biological development.",
-      "caveat": "The hypothesis is highly speculative and lacks empirical validation; mainstream scientists express skepticism, suggesting that observed behaviors can be explained by existing biological and evolutionary mechanisms like atavism.",
+      "summary": "The Platonic space hypothesis proposes that complex behaviors and morphological forms in biological and synthetic systems, such as anthrobots and algorithms, originate from a nonphysical realm of ideal patterns rather than solely from evolution, engineering, or training.",
+      "finding": "The Platonic space hypothesis proposes that complex behaviors and morphological forms in biological and synthetic systems, such as anthrobots and algorithms, originate from a nonphysical realm of ideal patterns rather than solely from evolution, engineering, or training.",
+      "significance": "This hypothesis attempts to provide a framework for understanding goal-directed behavior and intelligence in novel life forms and agentic systems where traditional explanations like evolutionary history or explicit programming may appear insufficient.",
+      "caveat": "The hypothesis is speculative and lacks empirical validation; critics suggest that observed behaviors in synthetic organisms may be explained by evolutionary throwbacks or gene expression changes rather than nonphysical influences.",
       "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130",
       "primarySourceUrl": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130",
       "source": {
@@ -1837,23 +2003,21 @@
       "sourceQuality": 1,
       "publishedAt": "2026-11-30T15:14:15Z",
       "firstSeenAt": "2026-12-02T11:01:01.148943Z",
-      "checkedAt": "2026-12-06T11:08:32.146628Z",
-      "verifiedAt": "2026-12-06T11:08:32.146628Z",
-      "evidenceType": "peer-reviewed-research",
+      "checkedAt": "2026-12-08T11:01:01.055448Z",
+      "verifiedAt": "2026-12-08T11:01:01.055448Z",
+      "evidenceType": "unknown",
       "topics": [
         "biology",
-        "cell biology"
+        "technology"
       ],
       "entities": [
         "Michael Levin",
         "Tufts University",
-        "anthrobots",
-        "xenobots",
-        "Platonic space"
+        "Platonic space hypothesis"
       ],
       "milestoneStatus": "unknown",
       "paperUrl": "https://www.mdpi.com/2409-9287/11/5/161",
-      "sourceUpdatedAt": "2026-11-30T18:31:53Z"
+      "sourceUpdatedAt": "2026-12-07T20:09:54Z"
     },
     {
       "id": "science-ac7a023bab21e3e7",
@@ -5654,221 +5818,60 @@
         "Bureau of Meteorology"
       ],
       "milestoneStatus": "completed"
-    },
-    {
-      "id": "science-5ae5e660d522148e",
-      "title": "In the shadow of volcanic giants",
-      "summary": "Mars Express imagery reveals that the 8-km-tall Martian volcano Tharsis Tholus exhibits evidence of at least two caldera collapses, creating depressions nearly 3 km deep, alongside faults, grabens, and flank landslides.",
-      "finding": "Mars Express imagery reveals that the 8-km-tall Martian volcano Tharsis Tholus exhibits evidence of at least two caldera collapses, creating depressions nearly 3 km deep, alongside faults, grabens, and flank landslides.",
-      "significance": "The structural features illustrate the volcanic and tectonic history of Mars, showing how the lack of active plate tectonics and low gravity preserved massive volcanic structures over billions of years.",
-      "caveat": "The released images required borrowing color data from different orbits because specific orbit data lacked color, and vertical scales were exaggerated threefold to highlight topography.",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/mars-express/in-the-shadow-of-volcanic-giants",
-      "primarySourceUrl": "https://www.esa.int/articles/about-us/directorates/science/mars-express/in-the-shadow-of-volcanic-giants",
-      "source": {
-        "name": "ESA"
-      },
-      "sourceGroup": "ESA",
-      "sourceQuality": 2,
-      "publishedAt": "2026-11-18T10:00:00Z",
-      "firstSeenAt": "2026-11-19T11:01:01.495335Z",
-      "checkedAt": "2026-11-25T11:00:07.165954Z",
-      "verifiedAt": "2026-11-25T11:00:07.165954Z",
-      "evidenceType": "agency-announcement",
-      "topics": [
-        "astronomy"
-      ],
-      "entities": [
-        "Mars Express",
-        "Tharsis Tholus",
-        "Olympus Mons",
-        "German Aerospace Center",
-        "Freie Universität Berlin"
-      ],
-      "milestoneStatus": "unknown"
-    },
-    {
-      "id": "science-630372d2eb3bc82f",
-      "title": "Sierra Snow Season Spins Up",
-      "summary": "An early-season Pacific storm delivered widespread rain to lower elevations and around a foot of snow to areas of California's Sierra Nevada in mid-November 2026.",
-      "finding": "An early-season Pacific storm delivered widespread rain to lower elevations and around a foot of snow to areas of California's Sierra Nevada in mid-November 2026.",
-      "significance": "The event marked one of the first major snowfalls of the water year, initiating snowpack accumulation across California's mountains.",
-      "caveat": "The source does not specify material limitations; independent verification is not established.",
-      "url": "https://science.nasa.gov/earth/earth-observatory/sierra-snow-season-spins-up",
-      "primarySourceUrl": "https://science.nasa.gov/earth/earth-observatory/sierra-snow-season-spins-up",
-      "source": {
-        "name": "NASA"
-      },
-      "sourceGroup": "NASA",
-      "sourceQuality": 2,
-      "publishedAt": "2026-11-18T05:01:00Z",
-      "firstSeenAt": "2026-11-18T11:01:02.145560Z",
-      "checkedAt": "2026-11-18T11:01:02.145560Z",
-      "verifiedAt": "2026-11-18T11:01:02.145560Z",
-      "evidenceType": "agency-announcement",
-      "topics": [
-        "earth-science"
-      ],
-      "entities": [
-        "Sierra Nevada",
-        "MODIS",
-        "Terra",
-        "NASA Earth Observatory",
-        "National Weather Service"
-      ],
-      "milestoneStatus": "unknown",
-      "sourceUpdatedAt": "2026-11-18T05:01:00Z"
-    },
-    {
-      "id": "science-62844aafa0fbfb51",
-      "title": "The U.S. just lost its measles elimination status. What now?",
-      "summary": "The Pan American Health Organization declared measles endemic in the United States after uninterrupted transmission persisted for more than a year across multiple outbreaks.",
-      "finding": "The Pan American Health Organization declared measles endemic in the United States after uninterrupted transmission persisted for more than a year across multiple outbreaks.",
-      "significance": "Losing measles elimination status marks a significant reversal of decades of public health progress and underscores risks stemming from declining vaccination coverage.",
-      "caveat": "Underreporting and untested cases hamper accurate surveillance, making the true scope of outbreaks difficult to determine.",
-      "url": "https://www.sciencenews.org/article/measles-us-elimination-status-vaccine",
-      "primarySourceUrl": "https://www.sciencenews.org/article/measles-us-elimination-status-vaccine",
-      "source": {
-        "name": "Science News"
-      },
-      "sourceGroup": "Science News",
-      "sourceQuality": 1,
-      "publishedAt": "2026-11-17T16:09:29Z",
-      "firstSeenAt": "2026-11-18T11:01:02.145560Z",
-      "checkedAt": "2026-11-18T11:01:02.145560Z",
-      "verifiedAt": "2026-11-18T11:01:02.145560Z",
-      "evidenceType": "agency-announcement",
-      "topics": [
-        "health"
-      ],
-      "entities": [
-        "Pan American Health Organization",
-        "PAHO",
-        "Centers for Disease Control and Prevention",
-        "CDC",
-        "Brown University School of Public Health"
-      ],
-      "milestoneStatus": "unknown",
-      "sourceUpdatedAt": "2026-11-17T17:57:34Z"
-    },
-    {
-      "id": "science-c73e9142e8e7494d",
-      "title": "What to know about kratom and its powerful derivatives",
-      "summary": "An analysis of 44 commercial kratom products found that 85 percent contained ingredients that did not match their labels, frequently containing high levels of potent synthetic or concentrated derivatives.",
-      "finding": "An analysis of 44 commercial kratom products found that 85 percent contained ingredients that did not match their labels, frequently containing high levels of potent synthetic or concentrated derivatives.",
-      "significance": "Derivatives such as 7-hydroxymitragynine bind mu opioid receptors far more strongly than raw plant alkaloids, leading to severe withdrawal symptoms, cravings, and hospitalizations.",
-      "caveat": "The source does not specify material limitations; independent verification is not established.",
-      "url": "https://www.sciencenews.org/article/kratom-pain-addictive-potential-danger",
-      "primarySourceUrl": "https://www.sciencenews.org/article/kratom-pain-addictive-potential-danger",
-      "source": {
-        "name": "Science News"
-      },
-      "sourceGroup": "Science News",
-      "sourceQuality": 1,
-      "publishedAt": "2026-11-17T13:00:00Z",
-      "firstSeenAt": "2026-11-18T11:01:02.145560Z",
-      "checkedAt": "2026-11-18T11:01:02.145560Z",
-      "verifiedAt": "2026-11-18T11:01:02.145560Z",
-      "evidenceType": "peer-reviewed-research",
-      "topics": [
-        "health"
-      ],
-      "entities": [
-        "Roopa Sethi",
-        "Oliver Grundmann",
-        "Mallory Pullman",
-        "Drug Enforcement Administration",
-        "Food and Drug Administration"
-      ],
-      "milestoneStatus": "unknown",
-      "paperUrl": "https://analyticalsciencejournals.onlinelibrary.wiley.com/doi/abs/10.1002/dta.70122",
-      "sourceUpdatedAt": "2026-11-17T13:00:00Z"
-    },
-    {
-      "id": "science-b4f7444234143e65",
-      "title": "A mysterious twist in the universe’s oldest light could reveal new physics",
-      "summary": "Researchers developed a differential calibration method comparing separate detector maps to test whether the apparent polarization rotation in cosmic microwave background data is genuine or due to instrument errors.",
-      "finding": "Researchers developed a differential calibration method comparing separate detector maps to test whether the apparent polarization rotation in cosmic microwave background data is genuine or due to instrument errors.",
-      "significance": "Cosmic birefringence could indicate new physics beyond the Standard Model, including dark matter or dark energy fields, and the method helps avoid false detections of primordial B-mode gravitational waves.",
-      "caveat": "The method removes shared rotation across maps, preventing it from independently measuring the absolute polarization angle or definitively confirming that the light has rotated.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261116023348.htm",
-      "primarySourceUrl": "https://www.sciencedaily.com/releases/2026/11/261116023348.htm",
-      "source": {
-        "name": "ScienceDaily"
-      },
-      "sourceGroup": "ScienceDaily",
-      "sourceQuality": 1,
-      "publishedAt": "2026-11-17T12:14:04Z",
-      "firstSeenAt": "2026-11-18T11:01:02.145560Z",
-      "checkedAt": "2026-11-18T11:01:02.145560Z",
-      "verifiedAt": "2026-11-18T11:01:02.145560Z",
-      "evidenceType": "peer-reviewed-research",
-      "topics": [
-        "astronomy",
-        "physics"
-      ],
-      "entities": [
-        "University of California San Diego",
-        "Planck",
-        "Anto I. Lonappan",
-        "Brian Keating",
-        "The Astrophysical Journal Letters"
-      ],
-      "milestoneStatus": "unknown",
-      "paperUrl": "http://dx.doi.org/10.3847/2041-8213/aea401"
     }
   ],
   "scienceInterests": [],
   "selection": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "selectedIds": [
-      "science-39c184d4efa4c4f1",
+      "science-55b981cd9324dbc6",
+      "science-b98be4dabfe0c824",
       "science-8bdc611f5a25d9a9",
-      "science-1d65168ad59cf661",
-      "science-16eaa43da1b6b854",
-      "science-3b2248552b1b11fe",
-      "science-4995b97bd6bc5ac2"
+      "science-cca9f81512e14871",
+      "science-aa216a681d8f0235",
+      "science-0f1f535f85752bf9"
     ],
     "reasons": {
-      "science-39c184d4efa4c4f1": {
+      "science-55b981cd9324dbc6": {
         "score": 32,
+        "source": "New Scientist",
+        "topic": "biology",
+        "publishedAt": "2026-12-08T10:30:00Z",
+        "interestMatch": false
+      },
+      "science-b98be4dabfe0c824": {
+        "score": 31,
         "source": "Science News",
-        "topic": "social-science",
-        "publishedAt": "2026-12-07T10:00:00Z",
+        "topic": "technology",
+        "publishedAt": "2026-12-07T14:00:00Z",
         "interestMatch": false
       },
       "science-8bdc611f5a25d9a9": {
-        "score": 32,
+        "score": 31,
         "source": "ScienceDaily",
         "topic": "astronomy",
         "publishedAt": "2026-12-07T09:28:44Z",
         "interestMatch": false
       },
-      "science-1d65168ad59cf661": {
-        "score": 29,
-        "source": "Ars Technica Science",
-        "topic": "technology",
-        "publishedAt": "2026-12-04T17:37:42Z",
-        "interestMatch": false
-      },
-      "science-16eaa43da1b6b854": {
-        "score": 29,
-        "source": "Quanta Magazine",
-        "topic": "biology",
-        "publishedAt": "2026-12-04T15:16:26Z",
-        "interestMatch": false
-      },
-      "science-3b2248552b1b11fe": {
-        "score": 29,
-        "source": "NASA",
-        "topic": "earth-science",
-        "publishedAt": "2026-12-02T17:55:37Z",
-        "interestMatch": false
-      },
-      "science-4995b97bd6bc5ac2": {
+      "science-cca9f81512e14871": {
         "score": 28,
-        "source": "New Scientist",
-        "topic": "environment",
-        "publishedAt": "2026-12-03T05:01:00Z",
+        "source": "Ars Technica Science",
+        "topic": "earth-science",
+        "publishedAt": "2026-12-04T14:59:01Z",
+        "interestMatch": false
+      },
+      "science-aa216a681d8f0235": {
+        "score": 26,
+        "source": "Quanta Magazine",
+        "topic": "mathematics",
+        "publishedAt": "2026-12-02T14:55:39Z",
+        "interestMatch": false
+      },
+      "science-0f1f535f85752bf9": {
+        "score": 25,
+        "source": "NASA",
+        "topic": "astronomy",
+        "publishedAt": "2026-12-05T00:20:06Z",
         "interestMatch": false
       }
     }
