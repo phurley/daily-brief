@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-08T00:40:19Z",
+  "generatedAt": "2026-12-08T04:23:52Z",
   "location": {
     "name": "Canton",
     "region": "Michigan",
@@ -9,26 +9,26 @@
     "timeZone": "America/Detroit"
   },
   "current": {
-    "observedAt": "2026-12-07T19:30:00-05:00",
-    "temperatureF": 33.2,
-    "feelsLikeF": 25.8,
+    "observedAt": "2026-12-07T23:15:00-05:00",
+    "temperatureF": 31.6,
+    "feelsLikeF": 24.5,
     "conditionCode": 0,
     "conditionText": "Clear",
     "icon": "☀",
     "precipitationIn": 0.0,
-    "humidityPercent": 74,
+    "humidityPercent": 81,
     "wind": {
-      "speedMph": 6.2,
-      "directionDegrees": 258,
+      "speedMph": 6.0,
+      "directionDegrees": 237,
       "direction": "WSW",
-      "gustMph": 12.3
+      "gustMph": 13.4
     }
   },
   "daily": [
     {
       "date": "2026-12-07",
       "highF": 48.7,
-      "lowF": 31.7,
+      "lowF": 31.5,
       "conditionCode": 3,
       "conditionText": "Overcast",
       "icon": "☁",
@@ -39,27 +39,27 @@
     },
     {
       "date": "2026-12-08",
-      "highF": 41.4,
-      "lowF": 31.5,
+      "highF": 44.0,
+      "lowF": 31.4,
       "conditionCode": 3,
       "conditionText": "Overcast",
       "icon": "☁",
       "precipitationChancePercent": 0,
       "sunrise": "2026-12-08T07:50:00-05:00",
       "sunset": "2026-12-08T17:01:00-05:00",
-      "narrative": "Overcast with a high near 41°F and a low around 32°F; 0% chance of precipitation."
+      "narrative": "Overcast with a high near 44°F and a low around 31°F; 0% chance of precipitation."
     },
     {
       "date": "2026-12-09",
-      "highF": 44.7,
-      "lowF": 31.9,
-      "conditionCode": 45,
-      "conditionText": "Fog",
-      "icon": "🌫",
+      "highF": 42.3,
+      "lowF": 31.3,
+      "conditionCode": 3,
+      "conditionText": "Overcast",
+      "icon": "☁",
       "precipitationChancePercent": 0,
       "sunrise": "2026-12-09T07:51:00-05:00",
       "sunset": "2026-12-09T17:01:00-05:00",
-      "narrative": "Fog with a high near 45°F and a low around 32°F; 0% chance of precipitation."
+      "narrative": "Overcast with a high near 42°F and a low around 31°F; 0% chance of precipitation."
     },
     {
       "date": "2026-12-10",
@@ -68,10 +68,10 @@
       "conditionCode": 3,
       "conditionText": "Overcast",
       "icon": "☁",
-      "precipitationChancePercent": 11,
+      "precipitationChancePercent": 14,
       "sunrise": "2026-12-10T07:51:00-05:00",
       "sunset": "2026-12-10T17:01:00-05:00",
-      "narrative": "Overcast with a high near 43°F and a low around 33°F; 11% chance of precipitation."
+      "narrative": "Overcast with a high near 43°F and a low around 33°F; 14% chance of precipitation."
     },
     {
       "date": "2026-12-11",
@@ -80,10 +80,10 @@
       "conditionCode": 51,
       "conditionText": "Light drizzle",
       "icon": "🌦",
-      "precipitationChancePercent": 11,
+      "precipitationChancePercent": 14,
       "sunrise": "2026-12-11T07:52:00-05:00",
       "sunset": "2026-12-11T17:01:00-05:00",
-      "narrative": "Light drizzle with a high near 41°F and a low around 33°F; 11% chance of precipitation."
+      "narrative": "Light drizzle with a high near 41°F and a low around 33°F; 14% chance of precipitation."
     },
     {
       "date": "2026-12-12",
@@ -92,10 +92,10 @@
       "conditionCode": 51,
       "conditionText": "Light drizzle",
       "icon": "🌦",
-      "precipitationChancePercent": 7,
+      "precipitationChancePercent": 5,
       "sunrise": "2026-12-12T07:53:00-05:00",
       "sunset": "2026-12-12T17:01:00-05:00",
-      "narrative": "Light drizzle with a high near 46°F and a low around 33°F; 7% chance of precipitation."
+      "narrative": "Light drizzle with a high near 46°F and a low around 33°F; 5% chance of precipitation."
     },
     {
       "date": "2026-12-13",
@@ -104,17 +104,17 @@
       "conditionCode": 55,
       "conditionText": "Heavy drizzle",
       "icon": "🌧",
-      "precipitationChancePercent": 42,
+      "precipitationChancePercent": 33,
       "sunrise": "2026-12-13T07:54:00-05:00",
       "sunset": "2026-12-13T17:01:00-05:00",
-      "narrative": "Heavy drizzle with a high near 50°F and a low around 44°F; 42% chance of precipitation."
+      "narrative": "Heavy drizzle with a high near 50°F and a low around 44°F; 33% chance of precipitation."
     }
   ],
   "sources": [
     {
       "name": "Open-Meteo",
       "url": "https://api.open-meteo.com/v1/forecast?latitude=42.3086&longitude=-83.4824&current=temperature_2m,apparent_temperature,precipitation,weather_code,relative_humidity_2m,wind_speed_10m,wind_gusts_10m,wind_direction_10m&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FDetroit&forecast_days=7",
-      "retrievedAt": "2026-12-08T00:40:19Z"
+      "retrievedAt": "2026-12-08T04:23:52Z"
     }
   ]
 }
