@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-08T11:01:01.055448Z",
-  "editionDate": "2026-12-08",
+  "generatedAt": "2026-12-09T11:01:01.392054Z",
+  "editionDate": "2026-12-09",
   "starshipEstimatedLaunch": {
     "status": "targeted",
     "estimateLabel": "No earlier than September 18, 2026",
@@ -20,6 +20,101 @@
     ]
   },
   "stories": [
+    {
+      "id": "science-3a97acb050286afa",
+      "title": "Hunting for Hidden Fires in the Amazon",
+      "summary": "NASA researchers identified tens of thousands of candidate fires in the Amazon that are smaller, cooler, and harder to detect than those captured by standard automated satellite algorithms, suggesting the actual number of hotspots may be twice as high as previously reported.",
+      "finding": "NASA researchers identified tens of thousands of candidate fires in the Amazon that are smaller, cooler, and harder to detect than those captured by standard automated satellite algorithms, suggesting the actual number of hotspots may be twice as high as previously reported.",
+      "significance": "Standard fire-monitoring algorithms are conservative to avoid false alarms, often missing low-intensity understory fires that spread beneath dense rainforest canopies, which have different ecological impacts and carbon emissions than open-field fires.",
+      "caveat": "The researchers note that the identification of these candidate fires relies on manual scrutiny of satellite data and triangulation with other datasets, and the study acknowledges that automated algorithms systematically underestimate certain fire types.",
+      "url": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon",
+      "primarySourceUrl": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon",
+      "source": {
+        "name": "NASA"
+      },
+      "sourceGroup": "NASA",
+      "sourceQuality": 2,
+      "publishedAt": "2026-12-09T05:01:00Z",
+      "firstSeenAt": "2026-12-09T11:01:01.392054Z",
+      "checkedAt": "2026-12-09T11:01:01.392054Z",
+      "verifiedAt": "2026-12-09T11:01:01.392054Z",
+      "evidenceType": "agency-announcement",
+      "topics": [
+        "earth-science",
+        "technology"
+      ],
+      "entities": [
+        "NASA",
+        "Amazon",
+        "Santarém",
+        "VIIRS",
+        "Landsat 9"
+      ],
+      "milestoneStatus": "unknown",
+      "sourceUpdatedAt": "2026-12-09T05:01:00Z"
+    },
+    {
+      "id": "science-e4c0dffd1b89b9df",
+      "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
+      "summary": "The Perseverance rover identified small, striped mineral grains within the Arathusa outcrop on Mars. These stripes consist of two distinct types of pyroxenes, though the specific geological process that formed these patterns remains unknown.",
+      "finding": "The Perseverance rover identified small, striped mineral grains within the Arathusa outcrop on Mars. These stripes consist of two distinct types of pyroxenes, though the specific geological process that formed these patterns remains unknown.",
+      "significance": "Identifying mineralogical textures like these stripes provides insight into the geological history and potential formation processes of Martian rock outcrops, helping researchers understand the planet's past environmental conditions.",
+      "caveat": "The exact geological process responsible for the formation of these striped pyroxene grains is currently unknown.",
+      "url": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras",
+      "primarySourceUrl": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras",
+      "source": {
+        "name": "NASA"
+      },
+      "sourceGroup": "NASA",
+      "sourceQuality": 2,
+      "publishedAt": "2026-12-09T02:03:37Z",
+      "firstSeenAt": "2026-12-09T11:01:01.392054Z",
+      "checkedAt": "2026-12-09T11:01:01.392054Z",
+      "verifiedAt": "2026-12-09T11:01:01.392054Z",
+      "evidenceType": "agency-announcement",
+      "topics": [
+        "astronomy"
+      ],
+      "entities": [
+        "Perseverance",
+        "Arathusa",
+        "Mars"
+      ],
+      "milestoneStatus": "unknown",
+      "sourceUpdatedAt": "2026-12-09T02:06:38Z"
+    },
+    {
+      "id": "science-126104f915699de0",
+      "title": "NASA’s Mars Rovers Close Out Year of Records, New Science",
+      "summary": "The Curiosity rover has identified rock formations containing crystal-like flakes, suggesting that the transition to a drier climate on Mars involved wet conditions, which may have extended the period of habitability in Gale Crater.",
+      "finding": "The Curiosity rover has identified rock formations containing crystal-like flakes, suggesting that the transition to a drier climate on Mars involved wet conditions, which may have extended the period of habitability in Gale Crater.",
+      "significance": "These findings provide evidence that Mars remained habitable for longer than previously understood, as the presence of these crystalline structures indicates water persisted into the planet's drier era.",
+      "caveat": "The source does not specify material limitations; independent verification is not established.",
+      "url": "https://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science",
+      "primarySourceUrl": "https://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science",
+      "source": {
+        "name": "NASA JPL"
+      },
+      "sourceGroup": "NASA",
+      "sourceQuality": 2,
+      "publishedAt": "2026-12-08T16:58:13Z",
+      "firstSeenAt": "2026-12-09T11:01:01.392054Z",
+      "checkedAt": "2026-12-09T11:01:01.392054Z",
+      "verifiedAt": "2026-12-09T11:01:01.392054Z",
+      "evidenceType": "agency-announcement",
+      "topics": [
+        "astronomy",
+        "earth-science"
+      ],
+      "entities": [
+        "Curiosity",
+        "Mars",
+        "Gale Crater",
+        "NASA"
+      ],
+      "milestoneStatus": "unknown",
+      "sourceUpdatedAt": "2026-12-08T19:45:36Z"
+    },
     {
       "id": "science-55b981cd9324dbc6",
       "title": "Is having red hair bad for your health? Our fiery-haired reporter finds out",
@@ -5722,156 +5817,60 @@
         "Arrakihs"
       ],
       "milestoneStatus": "completed"
-    },
-    {
-      "id": "science-507722eb2e0093ed",
-      "title": "Two stars in the Andromeda galaxy merged before astronomers’ eyes",
-      "summary": "Astronomers observed evidence of two stars merging in the Andromeda galaxy after a smaller star orbited inside a giant companion and culminated in an eruption.",
-      "finding": "Astronomers observed evidence of two stars merging in the Andromeda galaxy after a smaller star orbited inside a giant companion and culminated in an eruption.",
-      "significance": "The event offers a rare, directly observed view of the elusive common-envelope evolution phase and stellar merger process.",
-      "caveat": "Excessive dust currently obscures the system, preventing astronomers from directly viewing the final remnant for years or decades.",
-      "url": "https://www.sciencenews.org/article/stars-andromeda-galaxy-merge-little-bao",
-      "primarySourceUrl": "https://www.sciencenews.org/article/stars-andromeda-galaxy-merge-little-bao",
-      "source": {
-        "name": "Science News"
-      },
-      "sourceGroup": "Science News",
-      "sourceQuality": 1,
-      "publishedAt": "2026-11-18T16:00:00Z",
-      "firstSeenAt": "2026-11-19T11:01:01.495335Z",
-      "checkedAt": "2026-11-19T11:01:01.495335Z",
-      "verifiedAt": "2026-11-19T11:01:01.495335Z",
-      "evidenceType": "peer-reviewed-research",
-      "topics": [
-        "astronomy",
-        "physics"
-      ],
-      "entities": [
-        "Andromeda galaxy",
-        "Columbia University",
-        "Viraj Karambelkar"
-      ],
-      "milestoneStatus": "unknown",
-      "paperUrl": "https://www.nature.com/articles/s41586-026-11221-z",
-      "sourceUpdatedAt": "2026-11-18T16:00:00Z"
-    },
-    {
-      "id": "science-04d8dbeaed4da292",
-      "title": "Cracks in public health grew in 2026",
-      "summary": "In 2026, dropping vaccination rates contributed to 5,412 confirmed U.S. measles cases by mid-November, prompting the Pan American Health Organization to declare the disease endemic and strip the country of elimination status.",
-      "finding": "In 2026, dropping vaccination rates contributed to 5,412 confirmed U.S. measles cases by mid-November, prompting the Pan American Health Organization to declare the disease endemic and strip the country of elimination status.",
-      "significance": "This marks the highest number of annual U.S. measles cases since 1991, accompanied by declining kindergarten MMR coverage below the 95 percent threshold needed to prevent outbreaks.",
-      "caveat": "Epidemiologists note that states like California and New York previously recovered vaccination rates above 95 percent after outbreaks, showing the resurgence is not necessarily irreversible.",
-      "url": "https://www.sciencenews.org/article/public-health-2026-outbreaks-measles",
-      "primarySourceUrl": "https://www.sciencenews.org/article/public-health-2026-outbreaks-measles",
-      "source": {
-        "name": "Science News"
-      },
-      "sourceGroup": "Science News",
-      "sourceQuality": 1,
-      "publishedAt": "2026-11-18T14:00:00Z",
-      "firstSeenAt": "2026-11-19T11:01:01.495335Z",
-      "checkedAt": "2026-11-19T11:01:01.495335Z",
-      "verifiedAt": "2026-11-19T11:01:01.495335Z",
-      "evidenceType": "peer-reviewed-research",
-      "topics": [
-        "health"
-      ],
-      "entities": [
-        "Pan American Health Organization",
-        "CDC",
-        "Nature Medicine",
-        "Lori Handy",
-        "Ana Bento"
-      ],
-      "milestoneStatus": "unknown",
-      "paperUrl": "https://www.nature.com/articles/s41591-026-04561-w",
-      "sourceUpdatedAt": "2026-11-18T14:00:00Z"
-    },
-    {
-      "id": "science-0901ad34c63ebe80",
-      "title": "First thermal images from Sentinel-3C radiometer",
-      "summary": "The Copernicus Sentinel-3C satellite successfully produced its first thermal infrared and shortwave infrared images using its Sea and Land Surface Temperature Radiometer prior to full commissioning.",
-      "finding": "The Copernicus Sentinel-3C satellite successfully produced its first thermal infrared and shortwave infrared images using its Sea and Land Surface Temperature Radiometer prior to full commissioning.",
-      "significance": "Enabling these channels confirms the instrument is operating effectively to measure land- and sea-surface temperatures and monitor wildfire intensity for Copernicus services.",
-      "caveat": "The satellite is not yet fully commissioned, and the brightness temperature recorded at the top of the atmosphere differs from physical surface temperatures.",
-      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/copernicus/sentinel-3/first-thermal-images-from-sentinel-3c-radiometer",
-      "primarySourceUrl": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/copernicus/sentinel-3/first-thermal-images-from-sentinel-3c-radiometer",
-      "source": {
-        "name": "ESA"
-      },
-      "sourceGroup": "ESA",
-      "sourceQuality": 2,
-      "publishedAt": "2026-11-18T11:00:00Z",
-      "firstSeenAt": "2026-11-19T11:01:01.495335Z",
-      "checkedAt": "2026-11-24T11:01:01.050443Z",
-      "verifiedAt": "2026-11-24T11:01:01.050443Z",
-      "evidenceType": "mission-milestone",
-      "topics": [
-        "earth-science",
-        "technology"
-      ],
-      "entities": [
-        "Copernicus",
-        "Sentinel-3",
-        "Sentinel-3C",
-        "Bureau of Meteorology"
-      ],
-      "milestoneStatus": "completed"
     }
   ],
   "scienceInterests": [],
   "selection": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "selectedIds": [
+      "science-3a97acb050286afa",
       "science-55b981cd9324dbc6",
       "science-b98be4dabfe0c824",
       "science-8bdc611f5a25d9a9",
-      "science-cca9f81512e14871",
-      "science-aa216a681d8f0235",
-      "science-0f1f535f85752bf9"
+      "science-3f633f3aa856bb86",
+      "science-aa216a681d8f0235"
     ],
     "reasons": {
+      "science-3a97acb050286afa": {
+        "score": 34,
+        "source": "NASA",
+        "topic": "earth-science",
+        "publishedAt": "2026-12-09T05:01:00Z",
+        "interestMatch": false
+      },
       "science-55b981cd9324dbc6": {
-        "score": 32,
+        "score": 31,
         "source": "New Scientist",
         "topic": "biology",
         "publishedAt": "2026-12-08T10:30:00Z",
         "interestMatch": false
       },
       "science-b98be4dabfe0c824": {
-        "score": 31,
+        "score": 30,
         "source": "Science News",
         "topic": "technology",
         "publishedAt": "2026-12-07T14:00:00Z",
         "interestMatch": false
       },
       "science-8bdc611f5a25d9a9": {
-        "score": 31,
+        "score": 30,
         "source": "ScienceDaily",
         "topic": "astronomy",
         "publishedAt": "2026-12-07T09:28:44Z",
         "interestMatch": false
       },
-      "science-cca9f81512e14871": {
-        "score": 28,
+      "science-3f633f3aa856bb86": {
+        "score": 26,
         "source": "Ars Technica Science",
-        "topic": "earth-science",
-        "publishedAt": "2026-12-04T14:59:01Z",
+        "topic": "archaeology",
+        "publishedAt": "2026-12-03T20:35:00Z",
         "interestMatch": false
       },
       "science-aa216a681d8f0235": {
-        "score": 26,
+        "score": 25,
         "source": "Quanta Magazine",
         "topic": "mathematics",
         "publishedAt": "2026-12-02T14:55:39Z",
-        "interestMatch": false
-      },
-      "science-0f1f535f85752bf9": {
-        "score": 25,
-        "source": "NASA",
-        "topic": "astronomy",
-        "publishedAt": "2026-12-05T00:20:06Z",
         "interestMatch": false
       }
     }
