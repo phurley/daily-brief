@@ -1,212 +1,243 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-09T11:01:01.392054Z",
+  "generatedAt": "2026-12-10T11:01:01.210043Z",
   "status": "partial",
   "lastSuccessfulCheckAt": "2026-11-27T11:00:47.402580Z",
-  "documentGeneratedAt": "2026-12-09T11:01:01.392054Z",
+  "documentGeneratedAt": "2026-12-10T11:01:01.210043Z",
   "newestVerifiedStoryAt": "2026-12-09T05:01:00Z",
   "sources": {
     "nasa": {
       "name": "NASA",
       "staleAfterHours": 36,
-      "lastAttemptAt": "2026-12-09T11:01:01.392054Z",
-      "lastSuccessAt": "2026-12-09T11:01:01.392054Z",
+      "lastAttemptAt": "2026-12-10T11:01:01.210043Z",
+      "lastSuccessAt": "2026-12-10T11:01:01.210043Z",
       "lastNewStoryAt": "2026-12-09T11:01:01.392054Z",
       "errors": [
-        "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/: ValueError: caveatQuote not present in article",
-        "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/: ValueError: caveatQuote not present in article"
+        "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi",
+        "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi",
+        "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi",
+        "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi"
       ],
       "candidateCount": 10,
-      "acceptedCount": 2,
+      "acceptedCount": 0,
       "deferredCount": 6,
       "rejectedCount": 0,
-      "lastFullAttemptAt": "2026-12-09T11:01:01.392054Z",
+      "lastFullAttemptAt": "2026-12-10T11:01:01.210043Z",
       "failedUrls": [
-        "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/",
-        "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/"
+        "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
+        "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
+        "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/",
+        "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/"
       ],
       "feedFailed": false,
-      "retryCount": 6,
-      "nextRetryAt": "2026-12-09T17:01:01.392054Z"
+      "retryCount": 7,
+      "nextRetryAt": "2026-12-10T17:01:01.210043Z"
     },
     "jpl": {
       "name": "NASA JPL",
       "staleAfterHours": 36,
-      "lastAttemptAt": "2026-12-09T11:01:01.392054Z",
-      "lastSuccessAt": "2026-12-09T11:01:01.392054Z",
+      "lastAttemptAt": "2026-12-10T11:01:01.210043Z",
+      "lastSuccessAt": "2026-12-10T11:01:01.210043Z",
       "lastNewStoryAt": "2026-12-09T11:01:01.392054Z",
       "errors": [
+        "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi",
+        "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi",
         "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi",
-        "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi",
-        "https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi"
+        "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi"
       ],
       "candidateCount": 10,
-      "acceptedCount": 1,
+      "acceptedCount": 0,
       "deferredCount": 5,
-      "rejectedCount": 1,
-      "lastFullAttemptAt": "2026-12-09T11:01:01.392054Z",
+      "rejectedCount": 0,
+      "lastFullAttemptAt": "2026-12-10T11:01:01.210043Z",
       "failedUrls": [
+        "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/",
+        "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/",
         "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
-        "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/",
-        "https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/"
+        "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/"
       ],
       "feedFailed": false,
-      "retryCount": 6,
-      "nextRetryAt": "2026-12-09T17:01:01.392054Z"
+      "retryCount": 7,
+      "nextRetryAt": "2026-12-10T17:01:01.210043Z"
     },
     "esa": {
       "name": "ESA",
       "staleAfterHours": 36,
-      "lastAttemptAt": "2026-12-09T11:01:01.392054Z",
-      "lastSuccessAt": "2026-12-09T11:01:01.392054Z",
+      "lastAttemptAt": "2026-12-10T11:01:01.210043Z",
+      "lastSuccessAt": "2026-12-10T11:01:01.210043Z",
       "lastNewStoryAt": "2026-12-05T11:01:01.187205Z",
       "errors": [
-        "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled: ValueError: caveatQuote not present in article",
-        "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi",
-        "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/didymos-and-dimorphos-2: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi",
-        "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/futureeo/swarm/swarm-unveils-the-impacts-of-different-geomagnetic-storms: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi"
+        "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi",
+        "https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/deep-space-first-hera-asteroid-mission-learns-to-fly-itself: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi",
+        "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi",
+        "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi"
       ],
       "candidateCount": 15,
       "acceptedCount": 0,
       "deferredCount": 11,
       "rejectedCount": 0,
-      "lastFullAttemptAt": "2026-12-09T11:01:01.392054Z",
+      "lastFullAttemptAt": "2026-12-10T11:01:01.210043Z",
       "failedUrls": [
+        "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+        "https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/deep-space-first-hera-asteroid-mission-learns-to-fly-itself",
         "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled",
-        "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
-        "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/didymos-and-dimorphos-2",
-        "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/futureeo/swarm/swarm-unveils-the-impacts-of-different-geomagnetic-storms"
+        "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december"
       ],
       "feedFailed": false,
-      "retryCount": 7,
-      "nextRetryAt": "2026-12-09T17:01:01.392054Z"
+      "retryCount": 8,
+      "nextRetryAt": "2026-12-10T17:01:01.210043Z"
     },
     "nsf": {
       "name": "NSF",
       "staleAfterHours": 36,
-      "lastAttemptAt": "2026-12-09T11:01:01.392054Z",
-      "lastSuccessAt": "2026-12-09T11:01:01.392054Z",
+      "lastAttemptAt": "2026-12-10T11:01:01.210043Z",
+      "lastSuccessAt": "2026-12-10T11:01:01.210043Z",
       "lastNewStoryAt": "2026-12-08T11:01:01.055448Z",
       "errors": [
-        "https://www.nsf.gov/news/nsf-launches-quantumx-grand-research-challenge-33m-national: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi",
+        "https://www.nsf.gov/news/podcast-3d-printing-about-go-beyond-plastic: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi",
         "https://www.nsf.gov/news/nsf-announces-inaugural-x-labs-selections-focused-advancing: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi",
-        "https://www.nsf.gov/news/nsf-launches-accelerated-bachelors-phd-program-fast-track: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi",
-        "https://www.nsf.gov/news/podcast-lasers-so-powerful-we-cant-measure-them: ValueError: caveatQuote not present in article"
+        "https://www.nsf.gov/news/nsf-launches-accelerated-bachelors-phd-program-fast-track: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi"
       ],
       "candidateCount": 15,
       "acceptedCount": 0,
-      "deferredCount": 7,
+      "deferredCount": 8,
       "rejectedCount": 4,
-      "lastFullAttemptAt": "2026-12-09T11:01:01.392054Z",
+      "lastFullAttemptAt": "2026-12-10T11:01:01.210043Z",
       "failedUrls": [
-        "https://www.nsf.gov/news/nsf-launches-quantumx-grand-research-challenge-33m-national",
+        "https://www.nsf.gov/news/podcast-3d-printing-about-go-beyond-plastic",
         "https://www.nsf.gov/news/nsf-announces-inaugural-x-labs-selections-focused-advancing",
-        "https://www.nsf.gov/news/nsf-launches-accelerated-bachelors-phd-program-fast-track",
-        "https://www.nsf.gov/news/podcast-lasers-so-powerful-we-cant-measure-them"
+        "https://www.nsf.gov/news/nsf-launches-accelerated-bachelors-phd-program-fast-track"
       ],
       "feedFailed": false,
-      "retryCount": 7,
-      "nextRetryAt": "2026-12-09T17:01:01.392054Z"
+      "retryCount": 8,
+      "nextRetryAt": "2026-12-10T17:01:01.210043Z"
     },
     "umich": {
       "name": "University of Michigan News",
       "staleAfterHours": 36,
-      "lastAttemptAt": "2026-12-09T11:01:01.392054Z",
-      "lastSuccessAt": "2026-12-09T11:01:01.392054Z",
+      "lastAttemptAt": "2026-12-10T11:01:01.210043Z",
+      "lastSuccessAt": "2026-12-10T11:01:01.210043Z",
       "lastNewStoryAt": "2026-11-05T11:24:38.846856Z",
       "errors": [
-        "https://news.umich.edu/five-u-m-researchers-named-american-physical-society-fellows/: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi",
-        "https://news.umich.edu/its-not-just-the-heat-its-the-humidity-examining-the-impact-of-intensifying-humid-heat-on-pregnancies/: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi",
-        "https://news.umich.edu/midterm-elections-voters-want-solutions-but-campaigns-deliver-polarization/: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi",
-        "https://news.umich.edu/chimpanzees-at-war-u-m-researcher-finds-hope-for-humanity/: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi"
+        "https://news.umich.edu/federal-cuts-severely-disrupted-great-lakes-research-and-monitoring/: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi",
+        "https://news.umich.edu/why-self-driving-cars-arent-everywhere-yet/: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi",
+        "https://news.umich.edu/were-seeing-a-lot-of-things-weve-never-seen-before-jwsts-sweeping-survey-of-substellar-worlds-2/: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi",
+        "https://news.umich.edu/fit-check-how-the-carrier-snail-carefully-dresses-itself/: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi"
       ],
       "candidateCount": 20,
       "acceptedCount": 0,
-      "deferredCount": 9,
-      "rejectedCount": 7,
-      "lastFullAttemptAt": "2026-12-09T11:01:01.392054Z",
+      "deferredCount": 16,
+      "rejectedCount": 0,
+      "lastFullAttemptAt": "2026-12-10T11:01:01.210043Z",
       "failedUrls": [
-        "https://news.umich.edu/five-u-m-researchers-named-american-physical-society-fellows/",
-        "https://news.umich.edu/its-not-just-the-heat-its-the-humidity-examining-the-impact-of-intensifying-humid-heat-on-pregnancies/",
-        "https://news.umich.edu/midterm-elections-voters-want-solutions-but-campaigns-deliver-polarization/",
-        "https://news.umich.edu/chimpanzees-at-war-u-m-researcher-finds-hope-for-humanity/"
+        "https://news.umich.edu/federal-cuts-severely-disrupted-great-lakes-research-and-monitoring/",
+        "https://news.umich.edu/why-self-driving-cars-arent-everywhere-yet/",
+        "https://news.umich.edu/were-seeing-a-lot-of-things-weve-never-seen-before-jwsts-sweeping-survey-of-substellar-worlds-2/",
+        "https://news.umich.edu/fit-check-how-the-carrier-snail-carefully-dresses-itself/"
       ],
       "feedFailed": false,
-      "retryCount": 7,
-      "nextRetryAt": "2026-12-09T17:01:01.392054Z"
+      "retryCount": 8,
+      "nextRetryAt": "2026-12-10T17:01:01.210043Z"
     },
     "sciencedaily": {
       "name": "ScienceDaily",
       "staleAfterHours": 36,
-      "lastAttemptAt": "2026-12-09T11:01:01.392054Z",
-      "lastSuccessAt": "2026-12-09T11:01:01.392054Z",
+      "lastAttemptAt": "2026-12-10T11:01:01.210043Z",
+      "lastSuccessAt": "2026-12-10T11:01:01.210043Z",
       "lastNewStoryAt": "2026-12-07T11:00:16.930802Z",
-      "lastFullAttemptAt": "2026-12-09T11:01:01.392054Z",
+      "lastFullAttemptAt": "2026-12-10T11:01:01.210043Z",
       "errors": [
-        "https://www.sciencedaily.com/releases/2026/12/261208005142.htm: ValueError: feed publication date not corroborated by article",
-        "https://www.sciencedaily.com/releases/2026/12/261207182448.htm: ValueError: feed publication date not corroborated by article",
-        "https://www.sciencedaily.com/releases/2026/12/261207182505.htm: ValueError: feed publication date not corroborated by article",
-        "https://www.sciencedaily.com/releases/2026/12/261207182459.htm: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi"
+        "https://www.sciencedaily.com/releases/2026/12/261208005146.htm: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi",
+        "https://www.sciencedaily.com/releases/2026/12/261207182501.htm: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi",
+        "https://www.sciencedaily.com/releases/2026/12/261207182458.htm: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi",
+        "https://www.sciencedaily.com/releases/2026/12/261207182456.htm: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi"
       ],
       "failedUrls": [
-        "https://www.sciencedaily.com/releases/2026/12/261208005142.htm",
-        "https://www.sciencedaily.com/releases/2026/12/261207182448.htm",
-        "https://www.sciencedaily.com/releases/2026/12/261207182505.htm",
-        "https://www.sciencedaily.com/releases/2026/12/261207182459.htm"
+        "https://www.sciencedaily.com/releases/2026/12/261208005146.htm",
+        "https://www.sciencedaily.com/releases/2026/12/261207182501.htm",
+        "https://www.sciencedaily.com/releases/2026/12/261207182458.htm",
+        "https://www.sciencedaily.com/releases/2026/12/261207182456.htm"
       ],
       "feedFailed": false,
       "candidateCount": 60,
       "acceptedCount": 0,
       "deferredCount": 56,
       "rejectedCount": 0,
-      "retryCount": 11,
-      "nextRetryAt": "2026-12-09T17:01:01.392054Z"
+      "retryCount": 12,
+      "nextRetryAt": "2026-12-10T17:01:01.210043Z"
     },
     "quanta": {
       "name": "Quanta Magazine",
       "staleAfterHours": 36,
-      "lastAttemptAt": "2026-12-09T11:01:01.392054Z",
-      "lastSuccessAt": "2026-12-09T11:01:01.392054Z",
+      "lastAttemptAt": "2026-12-10T11:01:01.210043Z",
+      "lastSuccessAt": "2026-12-10T11:01:01.210043Z",
       "lastNewStoryAt": "2026-12-06T11:08:32.146628Z",
-      "lastFullAttemptAt": "2026-12-09T11:01:01.392054Z",
+      "lastFullAttemptAt": "2026-12-10T11:01:01.210043Z",
       "errors": [
+        "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi",
         "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi",
         "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi",
-        "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi",
-        "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi"
+        "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi"
       ],
       "failedUrls": [
+        "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
         "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/",
         "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
-        "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
-        "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/"
+        "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/"
       ],
       "feedFailed": false,
       "candidateCount": 5,
       "acceptedCount": 0,
       "deferredCount": 1,
       "rejectedCount": 0,
-      "retryCount": 3,
-      "nextRetryAt": "2026-12-09T15:01:01.392054Z"
+      "retryCount": 4,
+      "nextRetryAt": "2026-12-10T17:01:01.210043Z"
     },
     "sciencenews": {
       "name": "Science News",
       "staleAfterHours": 36,
-      "lastAttemptAt": "2026-12-09T11:01:01.392054Z",
-      "lastSuccessAt": "2026-12-09T11:01:01.392054Z",
+      "lastAttemptAt": "2026-12-10T11:01:01.210043Z",
+      "lastSuccessAt": "2026-12-10T11:01:01.210043Z",
       "lastNewStoryAt": "2026-12-08T11:01:01.055448Z",
-      "lastFullAttemptAt": "2026-12-09T11:01:01.392054Z",
+      "lastFullAttemptAt": "2026-12-10T11:01:01.210043Z",
       "errors": [
+        "https://www.sciencenews.org/article/ai-internet-security-encryption-data: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi",
+        "https://www.sciencenews.org/article/apps-skin-cancer-scan-ai-mole-benign: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi",
         "https://www.sciencenews.org/article/carrier-snails-picky-decorators-shells: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi",
-        "https://www.sciencenews.org/article/never-home-alone-critters-indoors-database: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi",
-        "https://www.sciencenews.org/article/first-images-nasa-roman-space-telescope: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi",
-        "https://www.sciencenews.org/article/ai-question-languages-energy-english: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi"
+        "https://www.sciencenews.org/article/never-home-alone-critters-indoors-database: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi"
       ],
       "failedUrls": [
+        "https://www.sciencenews.org/article/ai-internet-security-encryption-data",
+        "https://www.sciencenews.org/article/apps-skin-cancer-scan-ai-mole-benign",
         "https://www.sciencenews.org/article/carrier-snails-picky-decorators-shells",
-        "https://www.sciencenews.org/article/never-home-alone-critters-indoors-database",
-        "https://www.sciencenews.org/article/first-images-nasa-roman-space-telescope",
-        "https://www.sciencenews.org/article/ai-question-languages-energy-english"
+        "https://www.sciencenews.org/article/never-home-alone-critters-indoors-database"
+      ],
+      "feedFailed": false,
+      "candidateCount": 20,
+      "acceptedCount": 0,
+      "deferredCount": 16,
+      "rejectedCount": 0,
+      "retryCount": 4,
+      "nextRetryAt": "2026-12-10T17:01:01.210043Z"
+    },
+    "ars-science": {
+      "name": "Ars Technica Science",
+      "staleAfterHours": 36,
+      "lastAttemptAt": "2026-12-10T11:01:01.210043Z",
+      "lastSuccessAt": "2026-12-10T11:01:01.210043Z",
+      "lastNewStoryAt": "2026-12-07T11:00:16.930802Z",
+      "lastFullAttemptAt": "2026-12-10T11:01:01.210043Z",
+      "errors": [
+        "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi",
+        "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi",
+        "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi",
+        "https://arstechnica.com/science/2026/12/chiding-epa-scientists-say-its-clear-climate-change-impacts-health/: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi"
+      ],
+      "failedUrls": [
+        "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/",
+        "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/",
+        "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+        "https://arstechnica.com/science/2026/12/chiding-epa-scientists-say-its-clear-climate-change-impacts-health/"
       ],
       "feedFailed": false,
       "candidateCount": 20,
@@ -214,61 +245,34 @@
       "deferredCount": 16,
       "rejectedCount": 0,
       "retryCount": 3,
-      "nextRetryAt": "2026-12-09T15:01:01.392054Z"
-    },
-    "ars-science": {
-      "name": "Ars Technica Science",
-      "staleAfterHours": 36,
-      "lastAttemptAt": "2026-12-09T11:01:01.392054Z",
-      "lastSuccessAt": "2026-12-09T11:01:01.392054Z",
-      "lastNewStoryAt": "2026-12-07T11:00:16.930802Z",
-      "lastFullAttemptAt": "2026-12-09T11:01:01.392054Z",
-      "errors": [
-        "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi",
-        "https://arstechnica.com/science/2026/12/toba-supervolcano-has-fuel-for-eruptions-but-not-as-big-as-its-past-ones/: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi",
-        "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi",
-        "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi"
-      ],
-      "failedUrls": [
-        "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/",
-        "https://arstechnica.com/science/2026/12/toba-supervolcano-has-fuel-for-eruptions-but-not-as-big-as-its-past-ones/",
-        "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
-        "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/"
-      ],
-      "feedFailed": false,
-      "candidateCount": 20,
-      "acceptedCount": 0,
-      "deferredCount": 16,
-      "rejectedCount": 0,
-      "retryCount": 2,
-      "nextRetryAt": "2026-12-09T13:01:01.392054Z"
+      "nextRetryAt": "2026-12-10T15:01:01.210043Z"
     },
     "newscientist": {
       "name": "New Scientist",
       "staleAfterHours": 36,
-      "lastAttemptAt": "2026-12-09T11:01:01.392054Z",
-      "lastSuccessAt": "2026-12-09T11:01:01.392054Z",
+      "lastAttemptAt": "2026-12-10T11:01:01.210043Z",
+      "lastSuccessAt": "2026-12-10T11:01:01.210043Z",
       "lastNewStoryAt": "2026-12-08T11:01:01.055448Z",
-      "lastFullAttemptAt": "2026-12-09T11:01:01.392054Z",
+      "lastFullAttemptAt": "2026-12-10T11:01:01.210043Z",
       "errors": [
-        "https://www.newscientist.com/article/2601056-dont-miss-this-bleak-but-inspiring-documentary-about-the-dangers-of-pfas/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi",
-        "https://www.newscientist.com/article/2596077-we-are-closer-than-ever-to-building-synthetic-life/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi",
-        "https://www.newscientist.com/article/2596817-there-is-growing-evidence-that-the-amoc-is-already-weakening/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi",
-        "https://www.newscientist.com/article/2603239-covid-variants-like-perijove-emerge-in-people-with-persistent-infections/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi"
+        "https://www.newscientist.com/article/2600676-tracking-sharks-in-the-galapagos-helps-uncover-threats-to-endangered-species/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi",
+        "https://www.newscientist.com/article/2603572-fruit-fly-maggots-may-be-a-vital-part-of-winemaking/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi",
+        "https://www.newscientist.com/article/2603561-twisteddoodles-on-safety-labels-for-gifts/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi",
+        "https://www.newscientist.com/article/2603541-tom-gauld-on-a-mysterious-scientific-gathering/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS: LLMError: HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/bi"
       ],
       "failedUrls": [
-        "https://www.newscientist.com/article/2601056-dont-miss-this-bleak-but-inspiring-documentary-about-the-dangers-of-pfas/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-        "https://www.newscientist.com/article/2596077-we-are-closer-than-ever-to-building-synthetic-life/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-        "https://www.newscientist.com/article/2596817-there-is-growing-evidence-that-the-amoc-is-already-weakening/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-        "https://www.newscientist.com/article/2603239-covid-variants-like-perijove-emerge-in-people-with-persistent-infections/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+        "https://www.newscientist.com/article/2600676-tracking-sharks-in-the-galapagos-helps-uncover-threats-to-endangered-species/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+        "https://www.newscientist.com/article/2603572-fruit-fly-maggots-may-be-a-vital-part-of-winemaking/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+        "https://www.newscientist.com/article/2603561-twisteddoodles-on-safety-labels-for-gifts/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+        "https://www.newscientist.com/article/2603541-tom-gauld-on-a-mysterious-scientific-gathering/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
       ],
       "feedFailed": false,
       "candidateCount": 10,
       "acceptedCount": 0,
-      "deferredCount": 6,
-      "rejectedCount": 0,
-      "retryCount": 1,
-      "nextRetryAt": "2026-12-09T12:01:01.392054Z"
+      "deferredCount": 3,
+      "rejectedCount": 3,
+      "retryCount": 2,
+      "nextRetryAt": "2026-12-10T13:01:01.210043Z"
     }
   },
   "error": "Incomplete source checks: nasa, jpl, esa, nsf, umich, sciencedaily, quanta, sciencenews, ars-science, newscientist",
@@ -314,7 +318,7 @@
       "space": 1,
       "technology": 63
     },
-    "newestStoryAgeHours": 6.0,
+    "newestStoryAgeHours": 30.0,
     "maxPublicationLagHours": 133.02
   }
 }
