@@ -1,9 +1,24 @@
 {
   "schemaVersion": "1.0.0",
   "section": "science",
-  "generatedAt": "2026-12-10T07:12:30.568721-05:00",
+  "generatedAt": "2026-12-11T06:53:54.710406-05:00",
   "stories": [],
   "corrections": [
+    {
+      "id": "science-12e28250a739ce2f",
+      "inputFacts": {
+        "id": "science-12e28250a739ce2f",
+        "title": "AI found a weakness in internet security. Here’s what that could mean",
+        "url": "https://www.sciencenews.org/article/ai-internet-security-encryption-data",
+        "publishedAt": "2026-12-09T18:13:48Z",
+        "summary": "Anthropic and OpenAI have identified vulnerabilities in elliptic curve cryptography, a standard method used to secure internet communications, suggesting that classical computers may be capable of compromising this encryption.",
+        "finding": "Anthropic and OpenAI have identified vulnerabilities in elliptic curve cryptography, a standard method used to secure internet communications, suggesting that classical computers may be capable of compromising this encryption.",
+        "sourceUpdatedAt": "2026-12-09T19:40:34Z"
+      },
+      "publishedAt": "2026-12-09T13:13:48-05:00",
+      "publicationEvidence": "2026-12-09T13:13:48-05:00",
+      "datePrecision": "time"
+    },
     {
       "id": "science-3a97acb050286afa",
       "inputFacts": {
@@ -168,34 +183,19 @@
       "publishedAt": "2026-12-04T19:20:06-05:00",
       "publicationEvidence": "2026-12-04T19:20:06-05:00",
       "datePrecision": "time"
-    },
-    {
-      "id": "science-1d65168ad59cf661",
-      "inputFacts": {
-        "id": "science-1d65168ad59cf661",
-        "title": "Robot dogs and drones win DARPA's disaster triage challenge",
-        "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge",
-        "publishedAt": "2026-12-04T17:37:42Z",
-        "summary": "A robotic system combining drones and ground-based robot dogs successfully identified and triaged simulated disaster casualties, outperforming human medics working alone in controlled test scenarios.",
-        "finding": "A robotic system combining drones and ground-based robot dogs successfully identified and triaged simulated disaster casualties, outperforming human medics working alone in controlled test scenarios.",
-        "sourceUpdatedAt": "2026-12-04T17:52:39Z"
-      },
-      "publishedAt": "2026-12-04T17:37:42+00:00",
-      "publicationEvidence": "2026-12-04T17:37:42+00:00",
-      "datePrecision": "time"
     }
   ],
   "days": [
-    {
-      "date": "2026-12-09",
-      "selectedIds": []
-    },
     {
       "date": "2026-12-10",
       "selectedIds": []
     },
     {
       "date": "2026-12-11",
+      "selectedIds": []
+    },
+    {
+      "date": "2026-12-12",
       "selectedIds": []
     }
   ]

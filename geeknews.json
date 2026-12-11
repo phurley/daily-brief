@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-10T11:01:01.210043Z",
-  "editionDate": "2026-12-10",
+  "generatedAt": "2026-12-11T11:01:01.761996Z",
+  "editionDate": "2026-12-11",
   "starshipEstimatedLaunch": {
     "status": "targeted",
     "estimateLabel": "No earlier than September 18, 2026",
@@ -20,6 +20,37 @@
     ]
   },
   "stories": [
+    {
+      "id": "science-12e28250a739ce2f",
+      "title": "AI found a weakness in internet security. Here’s what that could mean",
+      "summary": "Anthropic and OpenAI have identified vulnerabilities in elliptic curve cryptography, a standard method used to secure internet communications, suggesting that classical computers may be capable of compromising this encryption.",
+      "finding": "Anthropic and OpenAI have identified vulnerabilities in elliptic curve cryptography, a standard method used to secure internet communications, suggesting that classical computers may be capable of compromising this encryption.",
+      "significance": "Elliptic curve cryptography is foundational to modern internet security, protecting sensitive data such as credit card information, secure messaging, and VPN traffic. Identifying weaknesses in this system necessitates a transition to more secure post-quantum cryptography.",
+      "caveat": "The specific nature, severity, and scalability of the identified vulnerability remain unclear, as the technical details have not been publicly disclosed.",
+      "url": "https://www.sciencenews.org/article/ai-internet-security-encryption-data",
+      "primarySourceUrl": "https://www.sciencenews.org/article/ai-internet-security-encryption-data",
+      "source": {
+        "name": "Science News"
+      },
+      "sourceGroup": "Science News",
+      "sourceQuality": 1,
+      "publishedAt": "2026-12-09T18:13:48Z",
+      "firstSeenAt": "2026-12-11T11:01:01.761996Z",
+      "checkedAt": "2026-12-11T11:01:01.761996Z",
+      "verifiedAt": "2026-12-11T11:01:01.761996Z",
+      "evidenceType": "agency-announcement",
+      "topics": [
+        "technology"
+      ],
+      "entities": [
+        "Anthropic",
+        "OpenAI",
+        "National Security Agency",
+        "elliptic curve cryptography"
+      ],
+      "milestoneStatus": "unknown",
+      "sourceUpdatedAt": "2026-12-09T19:40:34Z"
+    },
     {
       "id": "science-3a97acb050286afa",
       "title": "Hunting for Hidden Fires in the Amazon",
@@ -5787,87 +5818,57 @@
       ],
       "milestoneStatus": "unknown",
       "paperUrl": "http://dx.doi.org/10.1080/02724634.2026.2698799"
-    },
-    {
-      "id": "science-714469f2faf59155",
-      "title": "Seven-spacecraft observatory to study plasma universe",
-      "summary": "European Space Agency Member States decided to extend current science missions and adopt the next fast-class mission, Arrakihs.",
-      "finding": "European Space Agency Member States decided to extend current science missions and adopt the next fast-class mission, Arrakihs.",
-      "significance": "The decision secures ongoing mission operations and commits to future European space science exploration.",
-      "caveat": "The source does not specify material limitations; independent verification is not established.",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/seven-spacecraft-observatory-to-study-plasma-universe",
-      "primarySourceUrl": "https://www.esa.int/articles/about-us/directorates/science/seven-spacecraft-observatory-to-study-plasma-universe",
-      "source": {
-        "name": "ESA"
-      },
-      "sourceGroup": "ESA",
-      "sourceQuality": 2,
-      "publishedAt": "2026-11-18T23:00:00Z",
-      "firstSeenAt": "2026-11-20T11:01:01.132205Z",
-      "checkedAt": "2026-11-24T11:01:01.050443Z",
-      "verifiedAt": "2026-11-20T11:01:01.132205Z",
-      "evidenceType": "mission-milestone",
-      "topics": [
-        "astronomy",
-        "technology"
-      ],
-      "entities": [
-        "European Space Agency",
-        "ESA",
-        "Arrakihs"
-      ],
-      "milestoneStatus": "completed"
     }
   ],
   "scienceInterests": [],
   "selection": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "selectedIds": [
       "science-3a97acb050286afa",
+      "science-12e28250a739ce2f",
       "science-55b981cd9324dbc6",
-      "science-b98be4dabfe0c824",
       "science-8bdc611f5a25d9a9",
       "science-3f633f3aa856bb86",
       "science-aa216a681d8f0235"
     ],
     "reasons": {
       "science-3a97acb050286afa": {
-        "score": 33,
+        "score": 32,
         "source": "NASA",
         "topic": "earth-science",
         "publishedAt": "2026-12-09T05:01:00Z",
         "interestMatch": false
       },
-      "science-55b981cd9324dbc6": {
+      "science-12e28250a739ce2f": {
         "score": 30,
+        "source": "Science News",
+        "topic": "technology",
+        "publishedAt": "2026-12-09T18:13:48Z",
+        "interestMatch": false
+      },
+      "science-55b981cd9324dbc6": {
+        "score": 29,
         "source": "New Scientist",
         "topic": "biology",
         "publishedAt": "2026-12-08T10:30:00Z",
         "interestMatch": false
       },
-      "science-b98be4dabfe0c824": {
-        "score": 29,
-        "source": "Science News",
-        "topic": "technology",
-        "publishedAt": "2026-12-07T14:00:00Z",
-        "interestMatch": false
-      },
       "science-8bdc611f5a25d9a9": {
-        "score": 29,
+        "score": 28,
         "source": "ScienceDaily",
         "topic": "astronomy",
         "publishedAt": "2026-12-07T09:28:44Z",
         "interestMatch": false
       },
       "science-3f633f3aa856bb86": {
-        "score": 25,
+        "score": 24,
         "source": "Ars Technica Science",
         "topic": "archaeology",
         "publishedAt": "2026-12-03T20:35:00Z",
         "interestMatch": false
       },
       "science-aa216a681d8f0235": {
-        "score": 24,
+        "score": 23,
         "source": "Quanta Magazine",
         "topic": "mathematics",
         "publishedAt": "2026-12-02T14:55:39Z",
