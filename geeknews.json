@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-11T11:01:01.761996Z",
-  "editionDate": "2026-12-11",
+  "generatedAt": "2026-12-12T11:00:59.956045Z",
+  "editionDate": "2026-12-12",
   "starshipEstimatedLaunch": {
     "status": "targeted",
     "estimateLabel": "No earlier than September 18, 2026",
@@ -20,6 +20,133 @@
     ]
   },
   "stories": [
+    {
+      "id": "science-2f6a43ff9832c3c0",
+      "title": "Motion of Free Falling Object",
+      "summary": "In a vacuum, objects in free fall experience constant gravitational acceleration regardless of their weight, size, or shape. This motion is characterized by linearly increasing velocity and quadratically increasing displacement over time.",
+      "finding": "In a vacuum, objects in free fall experience constant gravitational acceleration regardless of their weight, size, or shape. This motion is characterized by linearly increasing velocity and quadratically increasing displacement over time.",
+      "significance": "Understanding the principles of free fall is fundamental to classical mechanics and aeronautics, providing the basis for calculating the motion of objects under the influence of gravity alone.",
+      "caveat": "The described physics applies specifically to motion in a vacuum; objects falling through an atmosphere are subject to additional drag forces, which significantly complicate the motion and lead to different terminal velocities.",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object",
+      "primarySourceUrl": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object",
+      "source": {
+        "name": "NASA"
+      },
+      "sourceGroup": "NASA",
+      "sourceQuality": 2,
+      "publishedAt": "2026-12-11T17:04:57Z",
+      "firstSeenAt": "2026-12-12T11:00:59.956045Z",
+      "checkedAt": "2026-12-12T11:00:59.956045Z",
+      "verifiedAt": "2026-12-12T11:00:59.956045Z",
+      "evidenceType": "explanatory-background",
+      "topics": [
+        "physics",
+        "aeronautics"
+      ],
+      "entities": [
+        "Galileo",
+        "Newton",
+        "Earth"
+      ],
+      "milestoneStatus": "unknown",
+      "sourceUpdatedAt": "2026-12-11T17:04:59Z"
+    },
+    {
+      "id": "science-10ad59d9239c6162",
+      "title": "Cannabis may be ruining your sleep without you even realizing it",
+      "summary": "A longitudinal study indicates that both recent and cumulative lifetime cannabis use are associated with objective markers of poorer sleep quality, such as increased fragmentation and reduced efficiency, despite users reporting no subjective decline in their sleep quality.",
+      "finding": "A longitudinal study indicates that both recent and cumulative lifetime cannabis use are associated with objective markers of poorer sleep quality, such as increased fragmentation and reduced efficiency, despite users reporting no subjective decline in their sleep quality.",
+      "significance": "The findings challenge the common perception that cannabis acts as an effective sleep aid, suggesting that users may experience sleep disturbances without being aware of them.",
+      "caveat": "The study cannot establish a direct causal link between cannabis use and sleep disturbances, and it did not account for variations in consumption methods, such as smoking versus edibles.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235648.htm",
+      "primarySourceUrl": "https://www.sciencedaily.com/releases/2026/12/261209235648.htm",
+      "source": {
+        "name": "ScienceDaily"
+      },
+      "sourceGroup": "ScienceDaily",
+      "sourceQuality": 1,
+      "publishedAt": "2026-12-11T13:44:59Z",
+      "firstSeenAt": "2026-12-12T11:00:59.956045Z",
+      "checkedAt": "2026-12-12T11:00:59.956045Z",
+      "verifiedAt": "2026-12-12T11:00:59.956045Z",
+      "evidenceType": "peer-reviewed-research",
+      "topics": [
+        "health",
+        "biology"
+      ],
+      "entities": [
+        "Northwestern University",
+        "JAMA Network Open",
+        "CARDIA"
+      ],
+      "milestoneStatus": "unknown",
+      "paperUrl": "http://dx.doi.org/10.1001/jamanetworkopen.2026.38303"
+    },
+    {
+      "id": "science-add86fb9321e6b15",
+      "title": "Earth may owe its existence to giant magnetic storms on dying stars",
+      "summary": "Observations of the red giant star Mira indicate that strong magnetic fields, rather than starlight alone, can shape and power stellar winds, which distribute essential elements like carbon, nitrogen, and oxygen throughout the galaxy.",
+      "finding": "Observations of the red giant star Mira indicate that strong magnetic fields, rather than starlight alone, can shape and power stellar winds, which distribute essential elements like carbon, nitrogen, and oxygen throughout the galaxy.",
+      "significance": "This mechanism challenges long-standing astronomical models regarding how aging stars release material into space, potentially altering our understanding of the cosmic origins of the chemical elements necessary for life and planetary formation.",
+      "caveat": "The source does not specify material limitations; independent verification is not established.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm",
+      "primarySourceUrl": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm",
+      "source": {
+        "name": "ScienceDaily"
+      },
+      "sourceGroup": "ScienceDaily",
+      "sourceQuality": 1,
+      "publishedAt": "2026-12-11T11:19:31Z",
+      "firstSeenAt": "2026-12-12T11:00:59.956045Z",
+      "checkedAt": "2026-12-12T11:00:59.956045Z",
+      "verifiedAt": "2026-12-12T11:00:59.956045Z",
+      "evidenceType": "peer-reviewed-research",
+      "topics": [
+        "astronomy",
+        "physics"
+      ],
+      "entities": [
+        "Mira",
+        "Chalmers University of Technology",
+        "ALMA",
+        "Wouter Vlemmings",
+        "Miora Andriantsaralaza"
+      ],
+      "milestoneStatus": "unknown",
+      "paperUrl": "http://dx.doi.org/10.1051/0004-6361/202662604"
+    },
+    {
+      "id": "science-9bc90a2da729870e",
+      "title": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
+      "summary": "The BepiColombo mission successfully separated its two orbiters, the Mercury Planetary Orbiter (MPO) and the Mio orbiter, marking the first time two spacecraft have orbited Mercury simultaneously.",
+      "finding": "The BepiColombo mission successfully separated its two orbiters, the Mercury Planetary Orbiter (MPO) and the Mio orbiter, marking the first time two spacecraft have orbited Mercury simultaneously.",
+      "significance": "Operating two spacecraft from different locations around Mercury will enable a more comprehensive study of the planet, including its magnetic field, internal structure, and surface composition, aiding understanding of planetary formation and evolution.",
+      "caveat": "The source does not specify material limitations; independent verification is not established.",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+      "primarySourceUrl": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+      "source": {
+        "name": "ESA"
+      },
+      "sourceGroup": "ESA",
+      "sourceQuality": 2,
+      "publishedAt": "2026-12-10T09:40:00Z",
+      "firstSeenAt": "2026-12-12T11:00:59.956045Z",
+      "checkedAt": "2026-12-12T11:00:59.956045Z",
+      "verifiedAt": "2026-12-12T11:00:59.956045Z",
+      "evidenceType": "mission-milestone",
+      "topics": [
+        "astronomy",
+        "technology"
+      ],
+      "entities": [
+        "BepiColombo",
+        "Mercury Planetary Orbiter",
+        "Mio",
+        "ESA",
+        "JAXA"
+      ],
+      "milestoneStatus": "completed"
+    },
     {
       "id": "science-12e28250a739ce2f",
       "title": "AI found a weakness in internet security. Here’s what that could mean",
@@ -50,6 +177,73 @@
       ],
       "milestoneStatus": "unknown",
       "sourceUpdatedAt": "2026-12-09T19:40:34Z"
+    },
+    {
+      "id": "science-c635a615f115b533",
+      "title": "Federal cuts severely disrupted Great Lakes research and monitoring",
+      "summary": "Federal staffing cuts and administrative restrictions implemented in 2025 reduced the U.S. federal workforce supporting Great Lakes research by approximately 1,800 positions, leading to delayed fieldwork, reduced data collection, and weakened binational scientific infrastructure.",
+      "finding": "Federal staffing cuts and administrative restrictions implemented in 2025 reduced the U.S. federal workforce supporting Great Lakes research by approximately 1,800 positions, leading to delayed fieldwork, reduced data collection, and weakened binational scientific infrastructure.",
+      "significance": "These reductions threaten long-term monitoring efforts essential for public health, ecosystem protection, and informed decision-making regarding the Great Lakes, potentially increasing risks to communities that rely on these resources.",
+      "caveat": "The report is a preliminary accounting based on available evidence, media scans, budget data, and interviews, rather than a comprehensive longitudinal study.",
+      "url": "https://news.umich.edu/federal-cuts-severely-disrupted-great-lakes-research-and-monitoring",
+      "primarySourceUrl": "https://news.umich.edu/federal-cuts-severely-disrupted-great-lakes-research-and-monitoring",
+      "source": {
+        "name": "University of Michigan News"
+      },
+      "sourceGroup": "U-M",
+      "sourceQuality": 2,
+      "publishedAt": "2026-12-09T16:00:00Z",
+      "firstSeenAt": "2026-12-12T11:00:59.956045Z",
+      "checkedAt": "2026-12-12T11:00:59.956045Z",
+      "verifiedAt": "2026-12-12T11:00:59.956045Z",
+      "evidenceType": "agency-announcement",
+      "topics": [
+        "environment",
+        "science"
+      ],
+      "entities": [
+        "University of Michigan Water Center",
+        "International Association for Great Lakes Research",
+        "NOAA Great Lakes Environmental Research Lab",
+        "LimnoTech"
+      ],
+      "milestoneStatus": "unknown",
+      "paperUrl": "https://graham.umich.edu/project/great-lakes-science-capacity-declines",
+      "sourceUpdatedAt": "2026-12-11T16:11:08Z",
+      "localConnection": "University of Michigan research in Ann Arbor."
+    },
+    {
+      "id": "science-3c3b2ab5fd399a69",
+      "title": "‘We’re seeing a lot of things we’ve never seen before’: JWST’s sweeping survey of substellar worlds",
+      "summary": "A survey of the Orion Nebula Cluster using the James Webb Space Telescope identified potential exomoons, stellar-like flares on planetary-mass objects, and light-intensity variations in substellar worlds, suggesting these young objects exhibit complex atmospheric or environmental behaviors.",
+      "finding": "A survey of the Orion Nebula Cluster using the James Webb Space Telescope identified potential exomoons, stellar-like flares on planetary-mass objects, and light-intensity variations in substellar worlds, suggesting these young objects exhibit complex atmospheric or environmental behaviors.",
+      "significance": "These observations provide new insights into the formation and early evolution of planetary-mass objects, potentially clarifying the history of our own solar system and the physics governing young, substellar bodies.",
+      "caveat": "The identified exomoons are currently candidates requiring confirmation, and the causes of light variability, while narrowed down, remain subject to ongoing interpretation.",
+      "url": "https://news.umich.edu/were-seeing-a-lot-of-things-weve-never-seen-before-jwsts-sweeping-survey-of-substellar-worlds-2",
+      "primarySourceUrl": "https://news.umich.edu/were-seeing-a-lot-of-things-weve-never-seen-before-jwsts-sweeping-survey-of-substellar-worlds-2",
+      "source": {
+        "name": "University of Michigan News"
+      },
+      "sourceGroup": "U-M",
+      "sourceQuality": 2,
+      "publishedAt": "2026-12-09T15:00:00Z",
+      "firstSeenAt": "2026-12-12T11:00:59.956045Z",
+      "checkedAt": "2026-12-12T11:00:59.956045Z",
+      "verifiedAt": "2026-12-12T11:00:59.956045Z",
+      "evidenceType": "peer-reviewed-research",
+      "topics": [
+        "astronomy"
+      ],
+      "entities": [
+        "James Webb Space Telescope",
+        "Orion Nebula Cluster",
+        "University of Michigan",
+        "NASA"
+      ],
+      "milestoneStatus": "completed",
+      "paperUrl": "https://dx.doi.org/10.3847/2041-8213/aec003",
+      "sourceUpdatedAt": "2026-12-09T19:07:10Z",
+      "localConnection": "University of Michigan research in Ann Arbor."
     },
     {
       "id": "science-3a97acb050286afa",
@@ -113,6 +307,38 @@
       ],
       "milestoneStatus": "unknown",
       "sourceUpdatedAt": "2026-12-09T02:06:38Z"
+    },
+    {
+      "id": "science-6b103bd1c107fdbb",
+      "title": "Deep space first: Hera asteroid mission learns to fly itself",
+      "summary": "The European Space Agency's Hera spacecraft successfully performed an autonomous trajectory adjustment using its own guidance, navigation, and control system, marking the first time a European deep space mission has navigated without ground control supervision.",
+      "finding": "The European Space Agency's Hera spacecraft successfully performed an autonomous trajectory adjustment using its own guidance, navigation, and control system, marking the first time a European deep space mission has navigated without ground control supervision.",
+      "significance": "This demonstration of autonomous navigation technology could enable future deep space missions to operate more efficiently and safely, including potential applications for autonomous landings on the Moon and other celestial bodies.",
+      "caveat": "The source does not specify material limitations; independent verification is not established.",
+      "url": "https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/deep-space-first-hera-asteroid-mission-learns-to-fly-itself",
+      "primarySourceUrl": "https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/deep-space-first-hera-asteroid-mission-learns-to-fly-itself",
+      "source": {
+        "name": "ESA"
+      },
+      "sourceGroup": "ESA",
+      "sourceQuality": 2,
+      "publishedAt": "2026-12-08T23:00:00Z",
+      "firstSeenAt": "2026-12-12T11:00:59.956045Z",
+      "checkedAt": "2026-12-12T11:00:59.956045Z",
+      "verifiedAt": "2026-12-12T11:00:59.956045Z",
+      "evidenceType": "mission-milestone",
+      "topics": [
+        "technology",
+        "astronomy"
+      ],
+      "entities": [
+        "Hera",
+        "European Space Agency",
+        "Didymos",
+        "Dimorphos",
+        "GMV"
+      ],
+      "milestoneStatus": "completed"
     },
     {
       "id": "science-126104f915699de0",
@@ -244,6 +470,40 @@
       ],
       "milestoneStatus": "unknown",
       "paperUrl": "https://iopscience.iop.org/article/10.3847/1538-4357/acdcf5"
+    },
+    {
+      "id": "science-b4001ca2e19ee742",
+      "title": "What Can We Learn From the Absurdity of Boltzmann Brains?",
+      "summary": "Cosmological models that incorporate the second law of thermodynamics and infinite time suggest that random quantum fluctuations could produce disembodied brains, making it statistically more probable that an observer is such a fluctuation rather than an evolved being.",
+      "finding": "Cosmological models that incorporate the second law of thermodynamics and infinite time suggest that random quantum fluctuations could produce disembodied brains, making it statistically more probable that an observer is such a fluctuation rather than an evolved being.",
+      "significance": "The Boltzmann brain paradox serves as a theoretical tool for cosmologists to evaluate and refine models of the universe's origin, evolution, and the definition of probabilities in infinite systems.",
+      "caveat": "There is no consensus on the validity of the paradox, and some physicists argue that theories predicting Boltzmann brains are cognitively unstable or that the paradox is a misapplication of statistical mechanics.",
+      "url": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207",
+      "primarySourceUrl": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207",
+      "source": {
+        "name": "Quanta Magazine"
+      },
+      "sourceGroup": "Quanta Magazine",
+      "sourceQuality": 1,
+      "publishedAt": "2026-12-07T15:30:54Z",
+      "firstSeenAt": "2026-12-12T11:00:59.956045Z",
+      "checkedAt": "2026-12-12T11:00:59.956045Z",
+      "verifiedAt": "2026-12-12T11:00:59.956045Z",
+      "evidenceType": "unknown",
+      "topics": [
+        "cosmology",
+        "physics",
+        "astrophysics"
+      ],
+      "entities": [
+        "Boltzmann",
+        "Alan Guth",
+        "Sean Carroll",
+        "Ludwig Boltzmann",
+        "Arthur Eddington"
+      ],
+      "milestoneStatus": "unknown",
+      "sourceUpdatedAt": "2026-12-09T14:38:22Z"
     },
     {
       "id": "science-b98be4dabfe0c824",
@@ -5560,318 +5820,60 @@
       ],
       "milestoneStatus": "unknown",
       "paperUrl": "http://dx.doi.org/10.1016/j.nxener.2026.100962"
-    },
-    {
-      "id": "science-729d18e502d3da0d",
-      "title": "Watch live: Hera’s first images of post-impact asteroid Dimorphos",
-      "summary": "The European Space Agency's Hera spacecraft has arrived at the binary asteroid system Didymos and Dimorphos following a two-year journey through deep space.",
-      "finding": "The European Space Agency's Hera spacecraft has arrived at the binary asteroid system Didymos and Dimorphos following a two-year journey through deep space.",
-      "significance": "Hera will collect close-up data on Dimorphos following NASA's DART impact, helping validate kinetic impact techniques for planetary defense.",
-      "caveat": "The source does not specify material limitations; independent verification is not established.",
-      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/watch-live-hera-s-first-images-of-post-impact-asteroid-dimorphos",
-      "primarySourceUrl": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/watch-live-hera-s-first-images-of-post-impact-asteroid-dimorphos",
-      "source": {
-        "name": "ESA"
-      },
-      "sourceGroup": "ESA",
-      "sourceQuality": 2,
-      "publishedAt": "2026-11-19T10:10:00Z",
-      "firstSeenAt": "2026-11-20T11:01:01.132205Z",
-      "checkedAt": "2026-11-30T11:01:01.157087Z",
-      "verifiedAt": "2026-11-30T11:01:01.157087Z",
-      "evidenceType": "mission-milestone",
-      "topics": [
-        "astronomy",
-        "technology"
-      ],
-      "entities": [
-        "Hera",
-        "DART",
-        "Dimorphos",
-        "Didymos",
-        "European Space Agency"
-      ],
-      "milestoneStatus": "completed"
-    },
-    {
-      "id": "science-9980fa1e3bdcdb7e",
-      "title": "How aquanauts could help save Florida’s reefs",
-      "summary": "Scientists are using the Vanguard underwater habitat at Tennessee Reef to relocate heat-stressed coral species to deeper, cooler water in a temporary nursery for continuous monitoring.",
-      "finding": "Scientists are using the Vanguard underwater habitat at Tennessee Reef to relocate heat-stressed coral species to deeper, cooler water in a temporary nursery for continuous monitoring.",
-      "significance": "Long-stay underwater habitats allow continuous day and night marine research without the strict time limits and decompression restrictions of boat-based diving.",
-      "caveat": "The source does not specify material limitations; independent verification is not established.",
-      "url": "https://www.newscientist.com/article/2599340-how-aquanauts-could-help-save-floridas-reefs",
-      "primarySourceUrl": "https://www.newscientist.com/article/2599340-how-aquanauts-could-help-save-floridas-reefs",
-      "source": {
-        "name": "New Scientist"
-      },
-      "sourceGroup": "New Scientist",
-      "sourceQuality": 1,
-      "publishedAt": "2026-11-19T05:57:00Z",
-      "firstSeenAt": "2026-11-19T11:01:01.495335Z",
-      "checkedAt": "2026-11-19T11:01:01.495335Z",
-      "verifiedAt": "2026-11-19T11:01:01.495335Z",
-      "evidenceType": "unknown",
-      "topics": [
-        "biology",
-        "earth-science",
-        "technology"
-      ],
-      "entities": [
-        "Vanguard",
-        "Tennessee Reef",
-        "Florida Keys National Marine Sanctuary",
-        "DEEP",
-        "Jim Brittsan"
-      ],
-      "milestoneStatus": "unknown"
-    },
-    {
-      "id": "science-6f3f4555c9292586",
-      "title": "El Niño Rains Paint the Atacama",
-      "summary": "Unusually wet winter conditions driven by El Niño triggered what may be the most extensive flowering event in Chile's Atacama Desert during the satellite era.",
-      "finding": "Unusually wet winter conditions driven by El Niño triggered what may be the most extensive flowering event in Chile's Atacama Desert during the satellite era.",
-      "significance": "Understanding these rare desert blooms through satellite and drone data helps map spatial and temporal biodiversity variations to aid regional land-use and conservation planning.",
-      "caveat": "The assessment of record significance is bounded by the historical limits of remote sensing observations.",
-      "url": "https://science.nasa.gov/earth/earth-observatory/el-nino-rains-paint-the-atacama",
-      "primarySourceUrl": "https://science.nasa.gov/earth/earth-observatory/el-nino-rains-paint-the-atacama",
-      "source": {
-        "name": "NASA"
-      },
-      "sourceGroup": "NASA",
-      "sourceQuality": 2,
-      "publishedAt": "2026-11-19T05:00:00Z",
-      "firstSeenAt": "2026-11-19T11:01:01.495335Z",
-      "checkedAt": "2026-11-19T11:01:01.495335Z",
-      "verifiedAt": "2026-11-19T11:01:01.495335Z",
-      "evidenceType": "agency-announcement",
-      "topics": [
-        "earth-science",
-        "biology"
-      ],
-      "entities": [
-        "Atacama Desert",
-        "Landsat 8",
-        "Landsat 9",
-        "NASA Earth Observatory",
-        "Pontificia Universidad Católica de Valparaíso"
-      ],
-      "milestoneStatus": "unknown",
-      "sourceUpdatedAt": "2026-11-19T05:00:00Z"
-    },
-    {
-      "id": "science-64dc9c41f612e6c1",
-      "title": "Stonehenge’s six-ton mystery deepens as scientists narrow their search",
-      "summary": "A geological investigation of Stonehenge's six-ton Altar Stone has established precise physical, mineral, chemical, and isotopic characteristics, ruling out several candidate source locations in northeastern Scotland.",
-      "finding": "A geological investigation of Stonehenge's six-ton Altar Stone has established precise physical, mineral, chemical, and isotopic characteristics, ruling out several candidate source locations in northeastern Scotland.",
-      "significance": "Defining the stone's exact geological fingerprint narrows the search for its origin, offering insights into prehistoric transport methods, organization, and engineering capabilities across Britain.",
-      "caveat": "The stone's exact birthplace remains unknown, as none of the locations examined so far matched the Altar Stone's combination of characteristics.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261117033914.htm",
-      "primarySourceUrl": "https://www.sciencedaily.com/releases/2026/11/261117033914.htm",
-      "source": {
-        "name": "ScienceDaily"
-      },
-      "sourceGroup": "ScienceDaily",
-      "sourceQuality": 1,
-      "publishedAt": "2026-11-19T03:11:22Z",
-      "firstSeenAt": "2026-11-19T11:01:01.495335Z",
-      "checkedAt": "2026-11-19T11:01:01.495335Z",
-      "verifiedAt": "2026-11-19T11:01:01.495335Z",
-      "evidenceType": "peer-reviewed-research",
-      "topics": [
-        "earth-science",
-        "social-science"
-      ],
-      "entities": [
-        "Stonehenge",
-        "Altar Stone",
-        "Journal of the Geological Society",
-        "Salisbury Plain",
-        "Aberystwyth University"
-      ],
-      "milestoneStatus": "unknown",
-      "paperUrl": "http://dx.doi.org/10.1144/jgs2026-090"
-    },
-    {
-      "id": "science-b87dfb2c8aa34617",
-      "title": "Is free will an illusion? New brain research reveals a surprising twist",
-      "summary": "Human brains process free choices and forced decisions through remarkably similar neural mechanisms, with brain activity ramping up to a peak level before a decision is finalized.",
-      "finding": "Human brains process free choices and forced decisions through remarkably similar neural mechanisms, with brain activity ramping up to a peak level before a decision is finalized.",
-      "significance": "The findings challenge long-standing assumptions that voluntary decisions rely on distinct brain processes compared to forced choices, suggesting internal evidence accumulation operates similarly across decision types.",
-      "caveat": "The source does not specify material limitations; independent verification is not established.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261118065524.htm",
-      "primarySourceUrl": "https://www.sciencedaily.com/releases/2026/11/261118065524.htm",
-      "source": {
-        "name": "ScienceDaily"
-      },
-      "sourceGroup": "ScienceDaily",
-      "sourceQuality": 1,
-      "publishedAt": "2026-11-19T01:21:35Z",
-      "firstSeenAt": "2026-11-20T11:01:01.132205Z",
-      "checkedAt": "2026-11-20T11:01:01.132205Z",
-      "verifiedAt": "2026-11-20T11:01:01.132205Z",
-      "evidenceType": "peer-reviewed-research",
-      "topics": [
-        "biology",
-        "social-science"
-      ],
-      "entities": [
-        "Imaging Neuroscience",
-        "Benjamin Libet",
-        "The Conversation"
-      ],
-      "milestoneStatus": "unknown",
-      "paperUrl": "https://doi.org/10.1162/IMAG.a.1184"
-    },
-    {
-      "id": "science-40b9a343748aceeb",
-      "title": "Turmeric supplements offer little benefit for knee osteoarthritis",
-      "summary": "A review of four randomized controlled trials found that turmeric supplements have little to no meaningful effect on pain, mobility, or quality of life for individuals with knee osteoarthritis.",
-      "finding": "A review of four randomized controlled trials found that turmeric supplements have little to no meaningful effect on pain, mobility, or quality of life for individuals with knee osteoarthritis.",
-      "significance": "Turmeric and curcumin are widely used alternative remedies for joint issues, but rigorous evaluation suggests they offer negligible relief over placebo for knee osteoarthritis.",
-      "caveat": "The included trials used varied turmeric formulations and doses, reducing evidence certainty, and evidence was insufficient to evaluate potential adverse effects.",
-      "url": "https://www.newscientist.com/article/2599636-turmeric-supplements-offer-little-benefit-for-knee-osteoarthritis",
-      "primarySourceUrl": "https://www.newscientist.com/article/2599636-turmeric-supplements-offer-little-benefit-for-knee-osteoarthritis",
-      "source": {
-        "name": "New Scientist"
-      },
-      "sourceGroup": "New Scientist",
-      "sourceQuality": 1,
-      "publishedAt": "2026-11-19T01:00:00Z",
-      "firstSeenAt": "2026-11-19T11:01:01.495335Z",
-      "checkedAt": "2026-11-19T11:01:01.495335Z",
-      "verifiedAt": "2026-11-19T11:01:01.495335Z",
-      "evidenceType": "peer-reviewed-research",
-      "topics": [
-        "health",
-        "biology"
-      ],
-      "entities": [
-        "University of Leeds",
-        "Ivan Shirinsky",
-        "Philip Conaghan",
-        "Cochrane Library",
-        "Research Institute of Internal and Preventive Medicine"
-      ],
-      "milestoneStatus": "unknown",
-      "paperUrl": "https://doi.org/10.1002/14651858.CD014683"
-    },
-    {
-      "id": "science-5510d063745de8f9",
-      "title": "Voyager 1 reaches a historic milestone: one light-day from Earth",
-      "summary": "Nearly 50 years after its 1977 launch, the Voyager 1 spacecraft is reaching the distance milestone of one light-day from Earth.",
-      "finding": "Nearly 50 years after its 1977 launch, the Voyager 1 spacecraft is reaching the distance milestone of one light-day from Earth.",
-      "significance": "Voyager 1 has traveled farther than any other human-made object as it continues to explore interstellar space.",
-      "caveat": "The source does not specify material limitations; independent verification is not established.",
-      "url": "https://www.sciencenews.org/article/voyager-1-light-day-earth-distance",
-      "primarySourceUrl": "https://www.sciencenews.org/article/voyager-1-light-day-earth-distance",
-      "source": {
-        "name": "Science News"
-      },
-      "sourceGroup": "Science News",
-      "sourceQuality": 1,
-      "publishedAt": "2026-11-19T00:50:00Z",
-      "firstSeenAt": "2026-11-19T11:01:01.495335Z",
-      "checkedAt": "2026-11-19T11:01:01.495335Z",
-      "verifiedAt": "2026-11-19T11:01:01.495335Z",
-      "evidenceType": "mission-milestone",
-      "topics": [
-        "astronomy",
-        "technology"
-      ],
-      "entities": [
-        "Voyager 1",
-        "Earth"
-      ],
-      "milestoneStatus": "unknown",
-      "sourceUpdatedAt": "2026-11-19T00:50:00Z"
-    },
-    {
-      "id": "science-15a4fd19cddf995d",
-      "title": "This strange creature lived 309 million years ago, long before the dinosaurs",
-      "summary": "Scientists identified a previously unrecognized 309-million-year-old amphibian ancestor species, Jeanerpeton mazonensis, from a re-examined fossil specimen collected from Illinois.",
-      "finding": "Scientists identified a previously unrecognized 309-million-year-old amphibian ancestor species, Jeanerpeton mazonensis, from a re-examined fossil specimen collected from Illinois.",
-      "significance": "The exceptionally preserved fossil shows features shared with modern frogs and salamanders, resolving specimens previously grouped into an ambiguous waste-basket taxon.",
-      "caveat": "The source does not specify material limitations; independent verification is not established.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261117033928.htm",
-      "primarySourceUrl": "https://www.sciencedaily.com/releases/2026/11/261117033928.htm",
-      "source": {
-        "name": "ScienceDaily"
-      },
-      "sourceGroup": "ScienceDaily",
-      "sourceQuality": 1,
-      "publishedAt": "2026-11-18T23:24:05Z",
-      "firstSeenAt": "2026-11-20T11:01:01.132205Z",
-      "checkedAt": "2026-11-20T11:01:01.132205Z",
-      "verifiedAt": "2026-11-20T11:01:01.132205Z",
-      "evidenceType": "peer-reviewed-research",
-      "topics": [
-        "biology",
-        "earth-science"
-      ],
-      "entities": [
-        "Field Museum",
-        "Jeanerpeton mazonensis",
-        "Amphibamus grandiceps",
-        "Allison Sefcovic",
-        "Payton Kohlberg"
-      ],
-      "milestoneStatus": "unknown",
-      "paperUrl": "http://dx.doi.org/10.1080/02724634.2026.2698799"
     }
   ],
   "scienceInterests": [],
   "selection": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "selectedIds": [
+      "science-9bc90a2da729870e",
+      "science-10ad59d9239c6162",
+      "science-c635a615f115b533",
       "science-3a97acb050286afa",
       "science-12e28250a739ce2f",
-      "science-55b981cd9324dbc6",
-      "science-8bdc611f5a25d9a9",
-      "science-3f633f3aa856bb86",
-      "science-aa216a681d8f0235"
+      "science-55b981cd9324dbc6"
     ],
     "reasons": {
-      "science-3a97acb050286afa": {
+      "science-9bc90a2da729870e": {
         "score": 32,
+        "source": "ESA",
+        "topic": "astronomy",
+        "publishedAt": "2026-12-10T09:40:00Z",
+        "interestMatch": false
+      },
+      "science-10ad59d9239c6162": {
+        "score": 31,
+        "source": "ScienceDaily",
+        "topic": "health",
+        "publishedAt": "2026-12-11T13:44:59Z",
+        "interestMatch": false
+      },
+      "science-c635a615f115b533": {
+        "score": 31,
+        "source": "U-M",
+        "topic": "environment",
+        "publishedAt": "2026-12-09T16:00:00Z",
+        "interestMatch": false
+      },
+      "science-3a97acb050286afa": {
+        "score": 31,
         "source": "NASA",
         "topic": "earth-science",
         "publishedAt": "2026-12-09T05:01:00Z",
         "interestMatch": false
       },
       "science-12e28250a739ce2f": {
-        "score": 30,
+        "score": 29,
         "source": "Science News",
         "topic": "technology",
         "publishedAt": "2026-12-09T18:13:48Z",
         "interestMatch": false
       },
       "science-55b981cd9324dbc6": {
-        "score": 29,
+        "score": 28,
         "source": "New Scientist",
         "topic": "biology",
         "publishedAt": "2026-12-08T10:30:00Z",
-        "interestMatch": false
-      },
-      "science-8bdc611f5a25d9a9": {
-        "score": 28,
-        "source": "ScienceDaily",
-        "topic": "astronomy",
-        "publishedAt": "2026-12-07T09:28:44Z",
-        "interestMatch": false
-      },
-      "science-3f633f3aa856bb86": {
-        "score": 24,
-        "source": "Ars Technica Science",
-        "topic": "archaeology",
-        "publishedAt": "2026-12-03T20:35:00Z",
-        "interestMatch": false
-      },
-      "science-aa216a681d8f0235": {
-        "score": 23,
-        "source": "Quanta Magazine",
-        "topic": "mathematics",
-        "publishedAt": "2026-12-02T14:55:39Z",
         "interestMatch": false
       }
     }
