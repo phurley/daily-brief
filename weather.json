@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-14T00:51:46Z",
+  "generatedAt": "2026-12-14T04:31:08Z",
   "location": {
     "name": "Canton",
     "region": "Michigan",
@@ -9,57 +9,57 @@
     "timeZone": "America/Detroit"
   },
   "current": {
-    "observedAt": "2026-12-13T19:45:00-05:00",
-    "temperatureF": 36.8,
-    "feelsLikeF": 30.9,
+    "observedAt": "2026-12-13T23:30:00-05:00",
+    "temperatureF": 33.2,
+    "feelsLikeF": 27.6,
     "conditionCode": 3,
     "conditionText": "Overcast",
     "icon": "☁",
     "precipitationIn": 0.0,
-    "humidityPercent": 60,
+    "humidityPercent": 80,
     "wind": {
-      "speedMph": 2.6,
-      "directionDegrees": 241,
-      "direction": "WSW",
-      "gustMph": 5.1
+      "speedMph": 2.7,
+      "directionDegrees": 269,
+      "direction": "W",
+      "gustMph": 7.4
     }
   },
   "daily": [
     {
       "date": "2026-12-13",
       "highF": 51.5,
-      "lowF": 34.2,
+      "lowF": 33.1,
       "conditionCode": 3,
       "conditionText": "Overcast",
       "icon": "☁",
       "precipitationChancePercent": 10,
       "sunrise": "2026-12-13T07:54:00-05:00",
       "sunset": "2026-12-13T17:01:00-05:00",
-      "narrative": "Overcast with a high near 52°F and a low around 34°F; 10% chance of precipitation."
+      "narrative": "Overcast with a high near 52°F and a low around 33°F; 10% chance of precipitation."
     },
     {
       "date": "2026-12-14",
-      "highF": 37.4,
-      "lowF": 31.9,
+      "highF": 36.7,
+      "lowF": 29.6,
       "conditionCode": 75,
       "conditionText": "Heavy snow",
       "icon": "❄",
-      "precipitationChancePercent": 98,
+      "precipitationChancePercent": 91,
       "sunrise": "2026-12-14T07:55:00-05:00",
       "sunset": "2026-12-14T17:01:00-05:00",
-      "narrative": "Heavy snow with a high near 37°F and a low around 32°F; 98% chance of precipitation."
+      "narrative": "Heavy snow with a high near 37°F and a low around 30°F; 91% chance of precipitation."
     },
     {
       "date": "2026-12-15",
-      "highF": 33.1,
+      "highF": 35.7,
       "lowF": 26.0,
       "conditionCode": 73,
       "conditionText": "Snow",
       "icon": "🌨",
-      "precipitationChancePercent": 83,
+      "precipitationChancePercent": 76,
       "sunrise": "2026-12-15T07:55:00-05:00",
       "sunset": "2026-12-15T17:02:00-05:00",
-      "narrative": "Snow with a high near 33°F and a low around 26°F; 83% chance of precipitation."
+      "narrative": "Snow with a high near 36°F and a low around 26°F; 76% chance of precipitation."
     },
     {
       "date": "2026-12-16",
@@ -68,10 +68,10 @@
       "conditionCode": 3,
       "conditionText": "Overcast",
       "icon": "☁",
-      "precipitationChancePercent": 2,
+      "precipitationChancePercent": 4,
       "sunrise": "2026-12-16T07:56:00-05:00",
       "sunset": "2026-12-16T17:02:00-05:00",
-      "narrative": "Overcast with a high near 32°F and a low around 24°F; 2% chance of precipitation."
+      "narrative": "Overcast with a high near 32°F and a low around 24°F; 4% chance of precipitation."
     },
     {
       "date": "2026-12-17",
@@ -80,10 +80,10 @@
       "conditionCode": 73,
       "conditionText": "Snow",
       "icon": "🌨",
-      "precipitationChancePercent": 40,
+      "precipitationChancePercent": 39,
       "sunrise": "2026-12-17T07:57:00-05:00",
       "sunset": "2026-12-17T17:02:00-05:00",
-      "narrative": "Snow with a high near 34°F and a low around 26°F; 40% chance of precipitation."
+      "narrative": "Snow with a high near 34°F and a low around 26°F; 39% chance of precipitation."
     },
     {
       "date": "2026-12-18",
@@ -92,29 +92,29 @@
       "conditionCode": 71,
       "conditionText": "Light snow",
       "icon": "🌨",
-      "precipitationChancePercent": 23,
+      "precipitationChancePercent": 19,
       "sunrise": "2026-12-18T07:57:00-05:00",
       "sunset": "2026-12-18T17:03:00-05:00",
-      "narrative": "Light snow with a high near 34°F and a low around 25°F; 23% chance of precipitation."
+      "narrative": "Light snow with a high near 34°F and a low around 25°F; 19% chance of precipitation."
     },
     {
       "date": "2026-12-19",
       "highF": 32.3,
       "lowF": 24.3,
-      "conditionCode": 45,
-      "conditionText": "Fog",
-      "icon": "🌫",
-      "precipitationChancePercent": 7,
+      "conditionCode": 0,
+      "conditionText": "Clear",
+      "icon": "☀",
+      "precipitationChancePercent": 5,
       "sunrise": "2026-12-19T07:58:00-05:00",
       "sunset": "2026-12-19T17:03:00-05:00",
-      "narrative": "Fog with a high near 32°F and a low around 24°F; 7% chance of precipitation."
+      "narrative": "Clear with a high near 32°F and a low around 24°F; 5% chance of precipitation."
     }
   ],
   "sources": [
     {
       "name": "Open-Meteo",
       "url": "https://api.open-meteo.com/v1/forecast?latitude=42.3086&longitude=-83.4824&current=temperature_2m,apparent_temperature,precipitation,weather_code,relative_humidity_2m,wind_speed_10m,wind_gusts_10m,wind_direction_10m&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FDetroit&forecast_days=7",
-      "retrievedAt": "2026-12-14T00:51:46Z"
+      "retrievedAt": "2026-12-14T04:31:08Z"
     }
   ]
 }
