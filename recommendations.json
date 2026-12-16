@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "rankingVersion": 1,
-  "generatedAt": "2026-12-16T05:13:04.481Z",
+  "generatedAt": "2026-12-16T08:08:24.233Z",
   "days": [
     {
       "date": "2026-12-16",
@@ -9,11 +9,12 @@
         {
           "id": "occ-f0f978b75e48a2c35992a077",
           "title": "Books & Bites",
-          "summary": "Join the Books & Bites Teen Book Club to discuss \"My Killer Family Reunion.\" This mystery novel features a family reunion turned chaotic with secrets and potential murder. Snacks are provided, and the first five registrants receive a free book copy.",
+          "summary": "Join the Books & Bites Teen Book Club to discuss \"My Killer Family Reunion.\" This mystery novel features a family reunion turned chaotic. Snacks are provided, and the first five registrants receive a free copy of the book.",
           "url": "https://plymouth.librarycalendar.com/event/books-bites-30207",
           "start": "2026-12-16T19:00:00-05:00",
           "venue": "Plymouth District Library",
           "city": "Plymouth",
+          "price": "Free",
           "category": "Discussion",
           "imageUrl": "https://plymouth.librarycalendar.com/sites/default/files/2026-09/Dec%2026%20B%26B.png",
           "imageAlt": "Books & Bites",
@@ -21,17 +22,19 @@
           "occurrenceId": "occ-f0f978b75e48a2c35992a077",
           "seriesId": "series-6c397079b69687c6ad17e91b",
           "sourceUpdatedAt": "2026-11-02T15:11:40-05:00",
-          "lastCheckedAt": "2026-12-15T02:40:09.135503-05:00",
+          "priceCurrency": "USD",
+          "availability": "InStock",
+          "lastCheckedAt": "2026-12-16T03:07:55.035971-05:00",
           "canonicalUrl": "https://plymouth.librarycalendar.com/event/books-bites-30207",
           "venueId": "plymouth district library|plymouth",
           "timePrecision": "time",
           "aliases": [
             "books-bites-event-2026-12-16",
-            "src-396a49a5e175da684c77afc5"
+            "src-ba93942966fd23542b750605"
           ],
           "legacyOccurrenceKeys": [
             "books-bites-event-2026-12-16|2026-12-16T19:00:00-05:00",
-            "src-396a49a5e175da684c77afc5|2026-12-16T19:00:00-05:00"
+            "src-ba93942966fd23542b750605|2026-12-16T19:00:00-05:00"
           ],
           "legacySeriesKeys": [
             "series-1d31e8409fe1ffae0af76374",
@@ -40,7 +43,7 @@
           ],
           "sources": [
             {
-              "sourceRecordId": "src-396a49a5e175da684c77afc5",
+              "sourceRecordId": "src-ba93942966fd23542b750605",
               "sourceId": "plymouth-district-library-events-calendar",
               "canonicalUrl": "https://plymouth.librarycalendar.com/event/books-bites-30207",
               "observedAt": "2026-11-07T01:38:58-05:00",
@@ -52,20 +55,22 @@
           "identity": {
             "ruleVersion": "occurrence-v1",
             "reasons": [
-              "new-occurrence"
+              "native-occurrence"
             ],
             "fields": {
-              "title": "src-396a49a5e175da684c77afc5",
-              "start": "src-396a49a5e175da684c77afc5",
-              "end": "src-396a49a5e175da684c77afc5",
-              "venue": "src-396a49a5e175da684c77afc5",
-              "url": "src-396a49a5e175da684c77afc5",
-              "registration": "src-396a49a5e175da684c77afc5",
-              "imageUrl": "src-396a49a5e175da684c77afc5",
-              "status": "src-396a49a5e175da684c77afc5"
+              "title": "src-ba93942966fd23542b750605",
+              "start": "src-ba93942966fd23542b750605",
+              "end": "src-ba93942966fd23542b750605",
+              "venue": "src-ba93942966fd23542b750605",
+              "url": "src-ba93942966fd23542b750605",
+              "registration": "src-ba93942966fd23542b750605",
+              "imageUrl": "src-ba93942966fd23542b750605",
+              "status": "src-ba93942966fd23542b750605"
             },
             "conflicts": {}
           },
+          "priceMin": 0,
+          "priceMax": 0,
           "score": 72,
           "scoring": {
             "signals": {
@@ -101,18 +106,14 @@
           },
           "localityTier": "nearby",
           "experienceId": "experience:[\"plymouth\",\"plymouth district library\",\"books bites\"]",
-          "price": "Free",
           "end": "2026-12-16T20:00:00-05:00",
           "registration": "Registration is required for this event. Registration will close on December 16, 2026 @ 7:00pm.",
           "bookingUrl": "https://plymouth.librarycalendar.com/event/books-bites-30207",
           "statusEvidence": "Organizer detail reviewed",
-          "priceMin": 0,
-          "priceMax": 0,
-          "priceCurrency": "USD",
           "editorial": {
             "state": "verified",
-            "reviewedAt": "2026-12-15T02:40:09.135503-05:00",
-            "expiresAt": "2026-12-16T02:40:09.135503-05:00",
+            "reviewedAt": "2026-12-16T03:07:55.035971-05:00",
+            "expiresAt": "2026-12-17T03:07:55.035971-05:00",
             "sourceUrl": "https://plymouth.librarycalendar.com/event/books-bites-30207",
             "sourceHash": "ebff68966b44d58e8cda52ee3ebcdc7223d2c9a221f83044b07fec63920d34f4",
             "inputFacts": {
@@ -122,7 +123,7 @@
               "end": "2026-12-16T20:00:00-05:00",
               "venue": "Plymouth District Library",
               "city": "Plymouth",
-              "price": null,
+              "price": "Free",
               "status": "scheduled"
             },
             "evidence": {
@@ -135,7 +136,7 @@
               "end": "8:00pm"
             }
           },
-          "reviewExpiresAt": "2026-12-16T02:40:09.135503-05:00",
+          "reviewExpiresAt": "2026-12-17T03:07:55.035971-05:00",
           "recommendation": {
             "occurrenceId": "occ-f0f978b75e48a2c35992a077",
             "score": 91,
@@ -174,7 +175,7 @@
           "seriesId": "series-b8015c888876658d4d9a2653",
           "sourceUpdatedAt": "2026-10-14T19:32:22-04:00",
           "priceCurrency": "USD",
-          "lastCheckedAt": "2026-12-15T02:40:09.135503-05:00",
+          "lastCheckedAt": "2026-12-16T03:07:55.035971-05:00",
           "canonicalUrl": "https://www.nstarlounge.com/events/hhjosephgroele12-16",
           "venueId": "north star lounge|ann arbor",
           "timePrecision": "time",
@@ -258,8 +259,8 @@
           "statusEvidence": "Organizer detail reviewed",
           "editorial": {
             "state": "verified",
-            "reviewedAt": "2026-12-15T02:40:09.135503-05:00",
-            "expiresAt": "2026-12-16T02:40:09.135503-05:00",
+            "reviewedAt": "2026-12-16T03:07:55.035971-05:00",
+            "expiresAt": "2026-12-17T03:07:55.035971-05:00",
             "sourceUrl": "https://www.nstarlounge.com/events/hhjosephgroele12-16",
             "sourceHash": "e189bba7bc3e267aa7e1646da38b65c375f689ae25c9ff3e1cc350a0296848a8",
             "inputFacts": {
@@ -281,7 +282,7 @@
               "end": "6:30 PM"
             }
           },
-          "reviewExpiresAt": "2026-12-16T02:40:09.135503-05:00",
+          "reviewExpiresAt": "2026-12-17T03:07:55.035971-05:00",
           "recommendation": {
             "occurrenceId": "occ-09af22837cc4176e5e3a0bd8",
             "score": 90,
@@ -294,153 +295,6 @@
             "reasons": [
               "live music +12",
               "artsy +10",
-              "Available on selected day +12",
-              "Confirmed/recent source information +4"
-            ],
-            "unknowns": [
-              "Distance unknown"
-            ]
-          }
-        },
-        {
-          "id": "occ-3e744f766ef7b300ef259bd8",
-          "title": "Order of the Engineer Ceremony",
-          "summary": "The Order of the Engineer Ceremony promotes professionalism and ethics in engineering. Participants receive a ring symbolizing their responsibility to society. This event is for engineers to commemorate their accomplishments and join the Order.",
-          "url": "https://events.umich.edu/event/153721",
-          "start": "2026-12-16T10:00:00-05:00",
-          "venue": "Palmer Commons",
-          "city": "Ann Arbor",
-          "price": "$25",
-          "category": "Ceremony / Service",
-          "imageUrl": "https://events.umich.edu/media/attachments/2026/10/event_153721_original-1.png",
-          "imageAlt": "Order of the Engineer Ceremony",
-          "status": "confirmed",
-          "occurrenceId": "occ-3e744f766ef7b300ef259bd8",
-          "seriesId": "series-90ea7470f69aeec1ade24b21",
-          "sourceUpdatedAt": "2026-10-15T09:13:59-04:00",
-          "lastCheckedAt": "2026-12-15T02:40:09.135503-05:00",
-          "canonicalUrl": "https://events.umich.edu/event/153721",
-          "venueId": "palmer commons|ann arbor",
-          "timePrecision": "time",
-          "aliases": [
-            "order-of-the-engineer-ceremony-event-2026-12-16",
-            "src-2bf7760e00aa8893cc3a083d"
-          ],
-          "legacyOccurrenceKeys": [
-            "order-of-the-engineer-ceremony-event-2026-12-16|2026-12-16T10:00:00-05:00",
-            "src-2bf7760e00aa8893cc3a083d|2026-12-16T10:00:00-05:00"
-          ],
-          "legacySeriesKeys": [
-            "series-90ea7470f69aeec1ade24b21"
-          ],
-          "sources": [
-            {
-              "sourceRecordId": "src-2bf7760e00aa8893cc3a083d",
-              "sourceId": "happening-at-michigan",
-              "canonicalUrl": "https://events.umich.edu/event/153721",
-              "observedAt": "2026-10-16T07:40:08-04:00",
-              "sourceUpdatedAt": "2026-10-15T09:13:59-04:00",
-              "sourceAuthority": "organizer",
-              "status": "scheduled"
-            }
-          ],
-          "identity": {
-            "ruleVersion": "occurrence-v1",
-            "reasons": [
-              "new-occurrence"
-            ],
-            "fields": {
-              "title": "src-2bf7760e00aa8893cc3a083d",
-              "start": "src-2bf7760e00aa8893cc3a083d",
-              "end": "src-2bf7760e00aa8893cc3a083d",
-              "venue": "src-2bf7760e00aa8893cc3a083d",
-              "url": "src-2bf7760e00aa8893cc3a083d",
-              "imageUrl": "src-2bf7760e00aa8893cc3a083d",
-              "status": "src-2bf7760e00aa8893cc3a083d"
-            },
-            "conflicts": {}
-          },
-          "score": 71,
-          "scoring": {
-            "signals": {
-              "funny": 0.02,
-              "distinctive": 0.49,
-              "eclectic": 0.07,
-              "technical_science": 0.99,
-              "artsy": 0.08,
-              "progressive": 0.21,
-              "outdoors": 0.02,
-              "theatre": 0.03,
-              "live_music": 0.01,
-              "live_comedy": 0.01,
-              "farmer_market": 0.01,
-              "sporting": 0.01,
-              "recurring": 0.28,
-              "craft_fair_shopping": 0.01,
-              "religious": 0.05,
-              "large_venue": 0.07,
-              "substance_recovery": 0.01,
-              "popular_music_cover_band": 0.01,
-              "market_or_shop": 0.02,
-              "punk_metal_or_rock": 0.01,
-              "dance": 0.01,
-              "sales_related": 0.15,
-              "children_activity": 0.02,
-              "running": 0.01,
-              "exercise": 0.01,
-              "employment_related": 0.03
-            },
-            "score": 71,
-            "rulesVersion": 2
-          },
-          "localityTier": "regional",
-          "experienceId": "experience:[\"ann arbor\",\"palmer commons\",\"order of the engineer ceremony\"]",
-          "end": "2026-12-16T14:00:00-05:00",
-          "registration": "Sign-up by November 30",
-          "bookingUrl": "http://tbpmig.org/ooe",
-          "statusEvidence": "Organizer detail reviewed",
-          "priceMin": 25,
-          "priceMax": 25,
-          "priceCurrency": "USD",
-          "editorial": {
-            "state": "verified",
-            "reviewedAt": "2026-12-15T02:40:09.135503-05:00",
-            "expiresAt": "2026-12-16T02:40:09.135503-05:00",
-            "sourceUrl": "https://events.umich.edu/event/153721",
-            "sourceHash": "0e27434d8ee87f4869cf7a5008d79be2e31a33fb709529dfa39aea667276276e",
-            "inputFacts": {
-              "id": "occ-3e744f766ef7b300ef259bd8",
-              "url": "https://events.umich.edu/event/153721",
-              "start": "2026-12-16T10:00:00-05:00",
-              "end": "2026-12-16T14:00:00-05:00",
-              "venue": "Palmer Commons",
-              "city": "Ann Arbor",
-              "price": "25",
-              "status": "scheduled"
-            },
-            "evidence": {
-              "date": "December 16, 2026",
-              "time": "10:00am",
-              "venue": "Palmer Commons",
-              "admission": "25",
-              "description": "Tau Beta Pi will be hosting the Order of the Engineer Ceremony on December 16, 2026.\n\nThe Order of the Engineer Ceremony seeks to promote professionalism and ethics in engineering. Those who participate in the ceremony receive a special ring to remind them of their responsibility to society. Come commemorate your accomplishments as an engineer from this prestigious university and join the Order of the Engineer! \n\nSign-up by November 30: tbpmig.org/ooe\nFAQ: tbpmig.org/ooe_faq",
-              "registration": "Sign-up by November 30",
-              "end": "2:00pm"
-            }
-          },
-          "reviewExpiresAt": "2026-12-16T02:40:09.135503-05:00",
-          "recommendation": {
-            "occurrenceId": "occ-3e744f766ef7b300ef259bd8",
-            "score": 87,
-            "components": {
-              "taste": 71,
-              "practicality": 12,
-              "novelty": 0,
-              "quality": 4
-            },
-            "reasons": [
-              "technical science +14",
-              "distinctive +12",
               "Available on selected day +12",
               "Confirmed/recent source information +4"
             ],
@@ -473,18 +327,19 @@
           "priceMin": 11.84,
           "priceMax": 11.84,
           "priceCurrency": "USD",
-          "lastCheckedAt": "2026-12-15T02:40:09.135503-05:00",
+          "availability": "InStock",
+          "lastCheckedAt": "2026-12-16T03:07:55.035971-05:00",
           "canonicalUrl": "https://www.crowdwork.com/e/comedy-l-an-improvised-christmas-carol?date=2026-12-17T20%3A00%3A00.000-05%3A00",
           "venueId": "black box 2357 caniff hamtramck mi 48212 entrance in the rear|hamtramck",
           "timePrecision": "time",
           "statusEvidence": "Organizer detail reviewed",
           "aliases": [
             "comedy-l-an-improvised-christmas-carol-event-2026-12-17",
-            "src-f9db75ba1bdba2c37735a355"
+            "src-a546d56ea2a8989e06ce8bfa"
           ],
           "legacyOccurrenceKeys": [
             "comedy-l-an-improvised-christmas-carol-event-2026-12-17|2026-12-17T20:00:00-05:00",
-            "src-f9db75ba1bdba2c37735a355|2026-12-17T20:00:00-05:00"
+            "src-a546d56ea2a8989e06ce8bfa|2026-12-17T20:00:00-05:00"
           ],
           "legacySeriesKeys": [
             "series-14a707cb84abe5b3c93feb03",
@@ -492,7 +347,7 @@
           ],
           "sources": [
             {
-              "sourceRecordId": "src-f9db75ba1bdba2c37735a355",
+              "sourceRecordId": "src-a546d56ea2a8989e06ce8bfa",
               "sourceId": "planet-ant-theatre",
               "canonicalUrl": "https://www.crowdwork.com/e/comedy-l-an-improvised-christmas-carol?date=2026-12-17T20%3A00%3A00.000-05%3A00",
               "observedAt": "2026-11-30T04:17:05-05:00",
@@ -505,15 +360,15 @@
           "identity": {
             "ruleVersion": "occurrence-v1",
             "reasons": [
-              "new-occurrence"
+              "native-occurrence"
             ],
             "fields": {
-              "title": "src-f9db75ba1bdba2c37735a355",
-              "start": "src-f9db75ba1bdba2c37735a355",
-              "venue": "src-f9db75ba1bdba2c37735a355",
-              "url": "src-f9db75ba1bdba2c37735a355",
-              "status": "src-f9db75ba1bdba2c37735a355",
-              "imageUrl": "src-f9db75ba1bdba2c37735a355"
+              "title": "src-a546d56ea2a8989e06ce8bfa",
+              "start": "src-a546d56ea2a8989e06ce8bfa",
+              "venue": "src-a546d56ea2a8989e06ce8bfa",
+              "url": "src-a546d56ea2a8989e06ce8bfa",
+              "status": "src-a546d56ea2a8989e06ce8bfa",
+              "imageUrl": "src-a546d56ea2a8989e06ce8bfa"
             },
             "conflicts": {}
           },
@@ -556,8 +411,8 @@
           "bookingUrl": "https://www.crowdwork.com/e/comedy-l-an-improvised-christmas-carol?date=2026-12-17T20%3A00%3A00.000-05%3A00",
           "editorial": {
             "state": "verified",
-            "reviewedAt": "2026-12-15T02:40:09.135503-05:00",
-            "expiresAt": "2026-12-16T02:40:09.135503-05:00",
+            "reviewedAt": "2026-12-16T03:07:55.035971-05:00",
+            "expiresAt": "2026-12-17T03:07:55.035971-05:00",
             "sourceUrl": "https://www.crowdwork.com/e/comedy-l-an-improvised-christmas-carol?date=2026-12-17T20%3A00%3A00.000-05%3A00",
             "sourceHash": "52ca09360eb7511a251b462917d9e84f818ddb9e5426f5373fbf77328e1efc2d",
             "inputFacts": {
@@ -567,7 +422,7 @@
               "end": null,
               "venue": "Black Box - 2357 Caniff Hamtramck, MI 48212 - Entrance in the rear",
               "city": "Hamtramck",
-              "price": "$11.84–$22.35 including fees",
+              "price": "$11.84",
               "status": "scheduled"
             },
             "evidence": {
@@ -579,7 +434,7 @@
               "registration": "Online sales end 1 (one) hour before the start of a performance."
             }
           },
-          "reviewExpiresAt": "2026-12-16T02:40:09.135503-05:00",
+          "reviewExpiresAt": "2026-12-17T03:07:55.035971-05:00",
           "recommendation": {
             "occurrenceId": "occ-7f115e9ca01d36ee08929c3a",
             "score": 116,
@@ -592,6 +447,153 @@
             "reasons": [
               "distinctive +22",
               "funny +12",
+              "Available on selected day +12",
+              "Confirmed/recent source information +4"
+            ],
+            "unknowns": [
+              "Distance unknown"
+            ]
+          }
+        },
+        {
+          "id": "occ-751b0d069bcc941c4b65d72a",
+          "title": "Julia’s Super Sick Totally Gay Comedy Night | A Night of Stand Up Comedy",
+          "summary": "Enjoy an hour of stand-up comedy featuring local LGBT+ comedians at Go Comedy Improv Theater. This event is open to all audiences and promises hilarious jokes and a fun night out.",
+          "url": "https://www.crowdwork.com/e/julia-s-super-sick-totally-gay-comedy-night?date=2026-12-17T21%3A30%3A00.000-05%3A00",
+          "start": "2026-12-17T21:00:00-05:00",
+          "venue": "Go Comedy Improv Theater",
+          "city": "Ferndale",
+          "price": "$11.74",
+          "category": "Comedy",
+          "imageUrl": "https://cdn.fourthwalltickets.com/uploads/event/imgs/17324/Julias_Super_Sick_Generic_Poster.png",
+          "imageAlt": "Julia’s Super Sick Totally Gay Comedy Night | A Night of Stand Up Comedy",
+          "status": "confirmed",
+          "occurrenceId": "occ-751b0d069bcc941c4b65d72a",
+          "seriesId": "series-4a88e7ab9fbddbbfbf5f4340",
+          "sourceUpdatedAt": "2026-08-24T17:31:25.037000+00:00",
+          "priceMin": 11.74,
+          "priceMax": 11.74,
+          "priceCurrency": "USD",
+          "lastCheckedAt": "2026-12-16T03:07:55.035971-05:00",
+          "canonicalUrl": "https://www.crowdwork.com/e/julia-s-super-sick-totally-gay-comedy-night?date=2026-12-17T21%3A30%3A00.000-05%3A00",
+          "venueId": "go comedy improv theater|ferndale",
+          "timePrecision": "time",
+          "statusEvidence": "Organizer detail reviewed",
+          "aliases": [
+            "julia-s-super-sick-totally-gay-comedy-ni-event-2026-12-17",
+            "src-3ef8168cafb95ce88b43b228"
+          ],
+          "legacyOccurrenceKeys": [
+            "julia-s-super-sick-totally-gay-comedy-ni-event-2026-12-17|2026-12-17T21:30:00-05:00",
+            "src-3ef8168cafb95ce88b43b228|2026-12-17T21:30:00-05:00"
+          ],
+          "legacySeriesKeys": [
+            "series-4a88e7ab9fbddbbfbf5f4340",
+            "series-7f7ba2f9cfdf6535c81b1f81",
+            "series-de11c79fe19c6c7590b6f485"
+          ],
+          "sources": [
+            {
+              "sourceRecordId": "src-3ef8168cafb95ce88b43b228",
+              "sourceId": "go-comedy-improv-theater",
+              "canonicalUrl": "https://www.crowdwork.com/e/julia-s-super-sick-totally-gay-comedy-night?date=2026-12-17T21%3A30%3A00.000-05%3A00",
+              "observedAt": "2026-11-10T03:24:46-05:00",
+              "sourceUpdatedAt": "2026-08-24T17:31:25.037000+00:00",
+              "sourceAuthority": "organizer",
+              "status": "scheduled",
+              "statusEvidence": "https://schema.org/EventScheduled"
+            }
+          ],
+          "identity": {
+            "ruleVersion": "occurrence-v1",
+            "reasons": [
+              "new-occurrence"
+            ],
+            "fields": {
+              "title": "src-3ef8168cafb95ce88b43b228",
+              "start": "src-3ef8168cafb95ce88b43b228",
+              "venue": "src-3ef8168cafb95ce88b43b228",
+              "url": "src-3ef8168cafb95ce88b43b228",
+              "status": "src-3ef8168cafb95ce88b43b228",
+              "imageUrl": "src-3ef8168cafb95ce88b43b228"
+            },
+            "conflicts": {}
+          },
+          "score": 85,
+          "scoring": {
+            "signals": {
+              "funny": 0.99,
+              "distinctive": 0.37,
+              "eclectic": 0.1,
+              "technical_science": 0.02,
+              "artsy": 0.93,
+              "progressive": 0.86,
+              "outdoors": 0.02,
+              "theatre": 0.1,
+              "live_music": 0.02,
+              "live_comedy": 0.98,
+              "farmer_market": 0.02,
+              "sporting": 0.01,
+              "recurring": 0.22,
+              "craft_fair_shopping": 0.02,
+              "religious": 0.02,
+              "large_venue": 0.03,
+              "substance_recovery": 0.01,
+              "popular_music_cover_band": 0.02,
+              "market_or_shop": 0.02,
+              "punk_metal_or_rock": 0.02,
+              "dance": 0.02,
+              "sales_related": 0.53,
+              "children_activity": 0.02,
+              "running": 0.01,
+              "exercise": 0.01,
+              "employment_related": 0.01
+            },
+            "score": 85,
+            "rulesVersion": 2
+          },
+          "localityTier": "unknown",
+          "experienceId": "experience:[\"ferndale\",\"go comedy improv theater\",\"julia s super sick totally gay comedy night a night of stand up comedy\"]",
+          "registration": "Get Tickets!",
+          "bookingUrl": "https://www.crowdwork.com/e/julia-s-super-sick-totally-gay-comedy-night?date=2026-12-17T21:00:00",
+          "editorial": {
+            "state": "verified",
+            "reviewedAt": "2026-12-16T03:07:55.035971-05:00",
+            "expiresAt": "2026-12-17T03:07:55.035971-05:00",
+            "sourceUrl": "https://www.crowdwork.com/e/julia-s-super-sick-totally-gay-comedy-night?date=2026-12-17T21%3A30%3A00.000-05%3A00",
+            "sourceHash": "a8fe59bb4158d307b6f2aca07787250ea21154787dde16cba1b6736f4d3a9c42",
+            "inputFacts": {
+              "id": "occ-751b0d069bcc941c4b65d72a",
+              "url": "https://www.crowdwork.com/e/julia-s-super-sick-totally-gay-comedy-night?date=2026-12-17T21%3A30%3A00.000-05%3A00",
+              "start": "2026-12-17T21:30:00-05:00",
+              "end": null,
+              "venue": "Go Comedy Improv Theater",
+              "city": "Ferndale",
+              "price": "$11.74 including fees",
+              "status": "scheduled"
+            },
+            "evidence": {
+              "date": "Dec 17, 2026",
+              "time": "9:00 PM EST",
+              "venue": "Go Comedy Improv Theater",
+              "admission": "{\"@type\": \"Offer\", \"url\": \"https://www.crowdwork.com/e/julia-s-super-sick-totally-gay-comedy-night?date=2026-12-17T21:00:00\", \"price\": 11.74, \"priceCurrency\": \"USD\", \"availability\": \"https://schema.org/InStock\"}",
+              "description": "Are you a little stand-up curious? Local comedian Julia Lynn Marsh serves hot local talent in a night of stand up comedy. For one hour listen to unbelievable and hilarious jokes from local LGBT+ comedians. Straight audiences are encouraged to come out, you know, for a night of comedy.",
+              "registration": "Get Tickets!"
+            }
+          },
+          "reviewExpiresAt": "2026-12-17T03:07:55.035971-05:00",
+          "recommendation": {
+            "occurrenceId": "occ-751b0d069bcc941c4b65d72a",
+            "score": 101,
+            "components": {
+              "taste": 85,
+              "practicality": 12,
+              "novelty": 0,
+              "quality": 4
+            },
+            "reasons": [
+              "funny +12",
+              "live comedy +12",
               "Available on selected day +12",
               "Confirmed/recent source information +4"
             ],
