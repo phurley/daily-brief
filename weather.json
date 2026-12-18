@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-18T00:37:31Z",
+  "generatedAt": "2026-12-18T04:22:53Z",
   "location": {
     "name": "Canton",
     "region": "Michigan",
@@ -9,19 +9,19 @@
     "timeZone": "America/Detroit"
   },
   "current": {
-    "observedAt": "2026-12-17T19:30:00-05:00",
+    "observedAt": "2026-12-17T23:15:00-05:00",
     "temperatureF": 32.3,
-    "feelsLikeF": 26.0,
+    "feelsLikeF": 26.4,
     "conditionCode": 3,
     "conditionText": "Overcast",
     "icon": "☁",
     "precipitationIn": 0.0,
     "humidityPercent": 95,
     "wind": {
-      "speedMph": 5.7,
-      "directionDegrees": 219,
-      "direction": "SW",
-      "gustMph": 17.7
+      "speedMph": 4.3,
+      "directionDegrees": 244,
+      "direction": "WSW",
+      "gustMph": 18.8
     }
   },
   "daily": [
@@ -39,27 +39,27 @@
     },
     {
       "date": "2026-12-18",
-      "highF": 33.2,
-      "lowF": 24.4,
+      "highF": 34.6,
+      "lowF": 21.3,
       "conditionCode": 3,
       "conditionText": "Overcast",
       "icon": "☁",
-      "precipitationChancePercent": 2,
+      "precipitationChancePercent": 5,
       "sunrise": "2026-12-18T07:57:00-05:00",
       "sunset": "2026-12-18T17:03:00-05:00",
-      "narrative": "Overcast with a high near 33°F and a low around 24°F; 2% chance of precipitation."
+      "narrative": "Overcast with a high near 35°F and a low around 21°F; 5% chance of precipitation."
     },
     {
       "date": "2026-12-19",
       "highF": 34.3,
-      "lowF": 23.0,
+      "lowF": 11.9,
       "conditionCode": 71,
       "conditionText": "Light snow",
       "icon": "🌨",
-      "precipitationChancePercent": 15,
+      "precipitationChancePercent": 6,
       "sunrise": "2026-12-19T07:58:00-05:00",
       "sunset": "2026-12-19T17:03:00-05:00",
-      "narrative": "Light snow with a high near 34°F and a low around 23°F; 15% chance of precipitation."
+      "narrative": "Light snow with a high near 34°F and a low around 12°F; 6% chance of precipitation."
     },
     {
       "date": "2026-12-20",
@@ -68,10 +68,10 @@
       "conditionCode": 3,
       "conditionText": "Overcast",
       "icon": "☁",
-      "precipitationChancePercent": 15,
+      "precipitationChancePercent": 6,
       "sunrise": "2026-12-20T07:59:00-05:00",
       "sunset": "2026-12-20T17:04:00-05:00",
-      "narrative": "Overcast with a high near 37°F and a low around 30°F; 15% chance of precipitation."
+      "narrative": "Overcast with a high near 37°F and a low around 30°F; 6% chance of precipitation."
     },
     {
       "date": "2026-12-21",
@@ -92,10 +92,10 @@
       "conditionCode": 3,
       "conditionText": "Overcast",
       "icon": "☁",
-      "precipitationChancePercent": 32,
+      "precipitationChancePercent": 36,
       "sunrise": "2026-12-22T08:00:00-05:00",
       "sunset": "2026-12-22T17:05:00-05:00",
-      "narrative": "Overcast with a high near 51°F and a low around 38°F; 32% chance of precipitation."
+      "narrative": "Overcast with a high near 51°F and a low around 38°F; 36% chance of precipitation."
     },
     {
       "date": "2026-12-23",
@@ -104,17 +104,17 @@
       "conditionCode": 80,
       "conditionText": "Light rain showers",
       "icon": "🌦",
-      "precipitationChancePercent": 66,
+      "precipitationChancePercent": 67,
       "sunrise": "2026-12-23T08:00:00-05:00",
       "sunset": "2026-12-23T17:05:00-05:00",
-      "narrative": "Light rain showers with a high near 55°F and a low around 45°F; 66% chance of precipitation."
+      "narrative": "Light rain showers with a high near 55°F and a low around 45°F; 67% chance of precipitation."
     }
   ],
   "sources": [
     {
       "name": "Open-Meteo",
       "url": "https://api.open-meteo.com/v1/forecast?latitude=42.3086&longitude=-83.4824&current=temperature_2m,apparent_temperature,precipitation,weather_code,relative_humidity_2m,wind_speed_10m,wind_gusts_10m,wind_direction_10m&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FDetroit&forecast_days=7",
-      "retrievedAt": "2026-12-18T00:37:31Z"
+      "retrievedAt": "2026-12-18T04:22:53Z"
     }
   ]
 }
