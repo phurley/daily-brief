@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-19T12:23:34Z",
+  "generatedAt": "2026-12-19T16:21:35Z",
   "location": {
     "name": "Canton",
     "region": "Michigan",
@@ -9,45 +9,45 @@
     "timeZone": "America/Detroit"
   },
   "current": {
-    "observedAt": "2026-12-19T07:15:00-05:00",
-    "temperatureF": 27.0,
-    "feelsLikeF": 21.2,
-    "conditionCode": 0,
-    "conditionText": "Clear",
-    "icon": "☀",
+    "observedAt": "2026-12-19T11:15:00-05:00",
+    "temperatureF": 31.5,
+    "feelsLikeF": 24.6,
+    "conditionCode": 3,
+    "conditionText": "Overcast",
+    "icon": "☁",
     "precipitationIn": 0.0,
-    "humidityPercent": 81,
+    "humidityPercent": 70,
     "wind": {
-      "speedMph": 1.8,
-      "directionDegrees": 9,
-      "direction": "N",
-      "gustMph": 3.1
+      "speedMph": 4.5,
+      "directionDegrees": 183,
+      "direction": "S",
+      "gustMph": 8.9
     }
   },
   "daily": [
     {
       "date": "2026-12-19",
-      "highF": 34.1,
-      "lowF": 26.9,
+      "highF": 33.4,
+      "lowF": 27.3,
       "conditionCode": 3,
       "conditionText": "Overcast",
       "icon": "☁",
       "precipitationChancePercent": 9,
       "sunrise": "2026-12-19T07:58:00-05:00",
       "sunset": "2026-12-19T17:03:00-05:00",
-      "narrative": "Overcast with a high near 34°F and a low around 27°F; 9% chance of precipitation."
+      "narrative": "Overcast with a high near 33°F and a low around 27°F; 9% chance of precipitation."
     },
     {
       "date": "2026-12-20",
-      "highF": 39.8,
-      "lowF": 31.8,
-      "conditionCode": 3,
-      "conditionText": "Overcast",
-      "icon": "☁",
-      "precipitationChancePercent": 15,
+      "highF": 39.4,
+      "lowF": 32.3,
+      "conditionCode": 51,
+      "conditionText": "Light drizzle",
+      "icon": "🌦",
+      "precipitationChancePercent": 14,
       "sunrise": "2026-12-20T07:59:00-05:00",
       "sunset": "2026-12-20T17:04:00-05:00",
-      "narrative": "Overcast with a high near 40°F and a low around 32°F; 15% chance of precipitation."
+      "narrative": "Light drizzle with a high near 39°F and a low around 32°F; 14% chance of precipitation."
     },
     {
       "date": "2026-12-21",
@@ -68,10 +68,10 @@
       "conditionCode": 63,
       "conditionText": "Rain",
       "icon": "🌧",
-      "precipitationChancePercent": 20,
+      "precipitationChancePercent": 26,
       "sunrise": "2026-12-22T08:00:00-05:00",
       "sunset": "2026-12-22T17:05:00-05:00",
-      "narrative": "Rain with a high near 49°F and a low around 34°F; 20% chance of precipitation."
+      "narrative": "Rain with a high near 49°F and a low around 34°F; 26% chance of precipitation."
     },
     {
       "date": "2026-12-23",
@@ -80,10 +80,10 @@
       "conditionCode": 80,
       "conditionText": "Light rain showers",
       "icon": "🌦",
-      "precipitationChancePercent": 79,
+      "precipitationChancePercent": 75,
       "sunrise": "2026-12-23T08:00:00-05:00",
       "sunset": "2026-12-23T17:05:00-05:00",
-      "narrative": "Light rain showers with a high near 53°F and a low around 44°F; 79% chance of precipitation."
+      "narrative": "Light rain showers with a high near 53°F and a low around 44°F; 75% chance of precipitation."
     },
     {
       "date": "2026-12-24",
@@ -92,10 +92,10 @@
       "conditionCode": 73,
       "conditionText": "Snow",
       "icon": "🌨",
-      "precipitationChancePercent": 62,
+      "precipitationChancePercent": 74,
       "sunrise": "2026-12-24T08:01:00-05:00",
       "sunset": "2026-12-24T17:06:00-05:00",
-      "narrative": "Snow with a high near 46°F and a low around 31°F; 62% chance of precipitation."
+      "narrative": "Snow with a high near 46°F and a low around 31°F; 74% chance of precipitation."
     },
     {
       "date": "2026-12-25",
@@ -114,7 +114,7 @@
     {
       "name": "Open-Meteo",
       "url": "https://api.open-meteo.com/v1/forecast?latitude=42.3086&longitude=-83.4824&current=temperature_2m,apparent_temperature,precipitation,weather_code,relative_humidity_2m,wind_speed_10m,wind_gusts_10m,wind_direction_10m&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FDetroit&forecast_days=7",
-      "retrievedAt": "2026-12-19T12:23:34Z"
+      "retrievedAt": "2026-12-19T16:21:35Z"
     }
   ]
 }
