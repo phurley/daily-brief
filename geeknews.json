@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-20T11:01:00.740244Z",
-  "editionDate": "2026-12-20",
+  "generatedAt": "2026-12-21T11:01:01.548967Z",
+  "editionDate": "2026-12-21",
   "starshipEstimatedLaunch": {
     "status": "targeted",
     "estimateLabel": "No earlier than September 18, 2026",
@@ -20,6 +20,72 @@
     ]
   },
   "stories": [
+    {
+      "id": "science-166ca7279458bbf6",
+      "title": "A 70-year-old idea may make cold fusion possible within the next decade",
+      "summary": "Researchers are investigating muon-catalyzed fusion as a potential method for achieving nuclear fusion at lower temperatures than traditional hot fusion. Recent advancements in X-ray imaging and magnetic confinement are being explored to overcome the efficiency losses caused by muon decay and trapping.",
+      "finding": "Researchers are investigating muon-catalyzed fusion as a potential method for achieving nuclear fusion at lower temperatures than traditional hot fusion. Recent advancements in X-ray imaging and magnetic confinement are being explored to overcome the efficiency losses caused by muon decay and trapping.",
+      "significance": "Muon-catalyzed fusion could theoretically provide a clean, abundant energy source that avoids the extreme temperature requirements and safety risks associated with conventional nuclear fusion and fission, potentially addressing climate change.",
+      "caveat": "The process faces significant technical hurdles, primarily the short lifespan of muons and the tendency for muons to become trapped in helium nuclei, which reduces energy efficiency. Proposed solutions, such as using electromagnetic fields to strip trapped muons, remain untested in practice.",
+      "url": "https://www.newscientist.com/article/2600642-a-70-year-old-idea-may-make-cold-fusion-possible-within-the-next-decade",
+      "primarySourceUrl": "https://www.newscientist.com/article/2600642-a-70-year-old-idea-may-make-cold-fusion-possible-within-the-next-decade",
+      "source": {
+        "name": "New Scientist"
+      },
+      "sourceGroup": "New Scientist",
+      "sourceQuality": 1,
+      "publishedAt": "2026-12-21T10:30:00Z",
+      "firstSeenAt": "2026-12-21T11:01:01.548967Z",
+      "checkedAt": "2026-12-21T11:01:01.548967Z",
+      "verifiedAt": "2026-12-21T11:01:01.548967Z",
+      "evidenceType": "unknown",
+      "topics": [
+        "physics",
+        "technology",
+        "nuclear fusion"
+      ],
+      "entities": [
+        "Acceleron",
+        "Chubu University",
+        "Chinese Academy of Sciences",
+        "Luis Alvarez",
+        "Andrei Sakharov"
+      ],
+      "milestoneStatus": "unknown"
+    },
+    {
+      "id": "science-711c2630c5f8ad59",
+      "title": "A mysterious octopus explosion is taking the UK coast by storm – will it last?",
+      "summary": "Common octopus populations in south-west England have experienced an unprecedented, sustained increase since 2025, likely driven by unusually mild ocean temperatures and specific current patterns associated with climate change.",
+      "finding": "Common octopus populations in south-west England have experienced an unprecedented, sustained increase since 2025, likely driven by unusually mild ocean temperatures and specific current patterns associated with climate change.",
+      "significance": "This population surge has significantly impacted local shellfish fisheries, causing declines in crab, lobster, and scallop catches, and highlights the need for more flexible, ecosystem-based fisheries management in response to rapid ecological shifts.",
+      "caveat": "It remains unclear if the bloom will persist, as population numbers are influenced by complex environmental factors and potential overfishing, and current data collection methods for octopus catches have historical limitations.",
+      "url": "https://www.newscientist.com/article/2604787-uks-unprecedented-octopus-explosion-set-to-continue-as-seas-heat-up",
+      "primarySourceUrl": "https://www.newscientist.com/article/2604787-uks-unprecedented-octopus-explosion-set-to-continue-as-seas-heat-up",
+      "source": {
+        "name": "New Scientist"
+      },
+      "sourceGroup": "New Scientist",
+      "sourceQuality": 1,
+      "publishedAt": "2026-12-21T08:00:00Z",
+      "firstSeenAt": "2026-12-21T11:01:01.548967Z",
+      "checkedAt": "2026-12-21T11:01:01.548967Z",
+      "verifiedAt": "2026-12-21T11:01:01.548967Z",
+      "evidenceType": "unknown",
+      "topics": [
+        "marine biology",
+        "ecology",
+        "oceans"
+      ],
+      "entities": [
+        "common octopus",
+        "UK",
+        "Marine Biological Association",
+        "Cornwall"
+      ],
+      "milestoneStatus": "unknown",
+      "sourceUpdatedAt": "2026-12-21T10:56:48Z"
+    },
     {
       "id": "science-fccdc1d37c541ff8",
       "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
@@ -86,8 +152,8 @@
       "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
       "summary": "Researchers developed a method to create supramolecular plastics by reacting amines and guanidines with carbon dioxide at room temperature. These plastics are held together by reversible salt bridges, allowing them to be broken down and the carbon dioxide mineralized into limestone.",
       "finding": "Researchers developed a method to create supramolecular plastics by reacting amines and guanidines with carbon dioxide at room temperature. These plastics are held together by reversible salt bridges, allowing them to be broken down and the carbon dioxide mineralized into limestone.",
-      "significance": "This approach offers a potential pathway for carbon capture and utilization, as the plastic can be recycled and the captured carbon dioxide permanently stored as a mineral, addressing some of the environmental impacts associated with conventional plastic production and disposal.",
-      "caveat": "The material is currently weaker than commodity plastics, highly sensitive to humidity, and requires further life-cycle assessment to determine if the process is carbon-negative, as the raw ingredients are currently derived from fossil carbon.",
+      "significance": "This approach offers a potential pathway for carbon-negative plastic production and recycling, as the material can be synthesized from atmospheric carbon dioxide and subsequently processed to recover the original chemical components while sequestering carbon as a stable mineral.",
+      "caveat": "The resulting plastics are currently weaker than conventional commodity plastics and highly sensitive to moisture, which causes them to degrade. Additionally, the environmental impact remains uncertain as the chemical precursors are currently derived from fossil sources.",
       "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic",
       "primarySourceUrl": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic",
       "source": {
@@ -97,8 +163,8 @@
       "sourceQuality": 1,
       "publishedAt": "2026-12-18T23:23:02Z",
       "firstSeenAt": "2026-12-19T11:01:01.450712Z",
-      "checkedAt": "2026-12-19T11:01:01.450712Z",
-      "verifiedAt": "2026-12-19T11:01:01.450712Z",
+      "checkedAt": "2026-12-21T11:01:01.548967Z",
+      "verifiedAt": "2026-12-21T11:01:01.548967Z",
       "evidenceType": "peer-reviewed-research",
       "topics": [
         "technology",
@@ -117,10 +183,10 @@
     {
       "id": "science-c64a5891b80b37d4",
       "title": "Foxfire is the key to this wooden necklace's green glow",
-      "summary": "Researchers developed biohybrid glowing wood by infecting four wood species with the white-rot fungus Desarmillaria tabescens, which produces bioluminescence through the foxfire effect. The study established design principles for engineering living luminous wood based on wood structure and hydration.",
-      "finding": "Researchers developed biohybrid glowing wood by infecting four wood species with the white-rot fungus Desarmillaria tabescens, which produces bioluminescence through the foxfire effect. The study established design principles for engineering living luminous wood based on wood structure and hydration.",
-      "significance": "This research provides a framework for integrating living organisms into renewable structural materials, potentially enabling self-luminous wood-based materials for decorative, interior design, and architectural applications.",
-      "caveat": "The fungal colonization process causes the wood to lose mass and structural integrity over time. Additionally, the bioluminescence requires specific hydration levels; if the wood dries out, the fungi die and the light ceases.",
+      "summary": "Researchers developed biohybrid glowing wood by infecting four wood species with the fungus Desarmillaria tabescens, establishing design principles for engineering living luminous materials based on wood structure, hydration, and fungal degradation.",
+      "finding": "Researchers developed biohybrid glowing wood by infecting four wood species with the fungus Desarmillaria tabescens, establishing design principles for engineering living luminous materials based on wood structure, hydration, and fungal degradation.",
+      "significance": "This research provides a framework for creating self-luminous, renewable structural materials for decorative and architectural applications by integrating living organisms into wood.",
+      "caveat": "The process causes the wood to lose mass and structural integrity as the fungi consume it, and the bioluminescence requires constant hydration to persist.",
       "url": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood",
       "primarySourceUrl": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood",
       "source": {
@@ -130,8 +196,8 @@
       "sourceQuality": 1,
       "publishedAt": "2026-12-18T19:40:03Z",
       "firstSeenAt": "2026-12-19T11:01:01.450712Z",
-      "checkedAt": "2026-12-19T11:01:01.450712Z",
-      "verifiedAt": "2026-12-19T11:01:01.450712Z",
+      "checkedAt": "2026-12-21T11:01:01.548967Z",
+      "verifiedAt": "2026-12-21T11:01:01.548967Z",
       "evidenceType": "peer-reviewed-research",
       "topics": [
         "biology",
@@ -140,8 +206,8 @@
       "entities": [
         "Desarmillaria tabescens",
         "Empa Research Institute",
-        "Francis Schwarze",
-        "Matter & Light"
+        "Matter & Light",
+        "Francis Schwarze"
       ],
       "milestoneStatus": "unknown",
       "paperUrl": "https://www.cell.com/matter-light/fulltext/S3117-5848(26)00169-9",
@@ -150,10 +216,10 @@
     {
       "id": "science-407c23e742cf834e",
       "title": "White-tailed deer could help Rudolph pull Santa’s sleigh",
-      "summary": "Researchers found that specific body parts of white-tailed deer, particularly their tails and glands on their hind legs, exhibit fluorescence when exposed to ultraviolet light, with the intensity of this glow varying by the animal's age and the season.",
-      "finding": "Researchers found that specific body parts of white-tailed deer, particularly their tails and glands on their hind legs, exhibit fluorescence when exposed to ultraviolet light, with the intensity of this glow varying by the animal's age and the season.",
-      "significance": "This discovery adds to the understanding of biofluorescence in mammals and suggests that this trait might serve as a form of communication, potentially signaling reproductive readiness during the fall breeding season.",
-      "caveat": "The researchers have not confirmed the specific function of this fluorescence, and the study was limited to harvested body parts rather than observations of live, interacting animals in their natural environment.",
+      "summary": "White-tailed deer exhibit biofluorescence under ultraviolet light, with the intensity of the glow varying by age and season. Specifically, the tails and glands on the hind legs are the brightest areas, with fluorescence peaking in the fall.",
+      "finding": "White-tailed deer exhibit biofluorescence under ultraviolet light, with the intensity of the glow varying by age and season. Specifically, the tails and glands on the hind legs are the brightest areas, with fluorescence peaking in the fall.",
+      "significance": "This discovery suggests that biofluorescence may serve as a form of communication in white-tailed deer, potentially signaling readiness for the breeding season or aiding in group cohesion, similar to how other mammals use light for social interaction.",
+      "caveat": "The researchers note that the exact function of this fluorescence remains unclear, and the study was conducted on harvested body parts rather than observing live, free-ranging deer behavior.",
       "url": "https://www.sciencenews.org/article/white-tailed-deer-rudolph-santa-uv",
       "primarySourceUrl": "https://www.sciencenews.org/article/white-tailed-deer-rudolph-santa-uv",
       "source": {
@@ -163,8 +229,8 @@
       "sourceQuality": 1,
       "publishedAt": "2026-12-18T17:15:03Z",
       "firstSeenAt": "2026-12-19T11:01:01.450712Z",
-      "checkedAt": "2026-12-19T11:01:01.450712Z",
-      "verifiedAt": "2026-12-19T11:01:01.450712Z",
+      "checkedAt": "2026-12-21T11:01:01.548967Z",
+      "verifiedAt": "2026-12-21T11:01:01.548967Z",
       "evidenceType": "peer-reviewed-research",
       "topics": [
         "biology"
@@ -172,9 +238,9 @@
       "entities": [
         "white-tailed deer",
         "Odocoileus virginianus",
-        "Scientific Reports",
         "Gino D’Angelo",
-        "University of Georgia"
+        "University of Georgia",
+        "Scientific Reports"
       ],
       "milestoneStatus": "unknown",
       "paperUrl": "https://www.nature.com/articles/s41598-026-81780-8",
@@ -213,10 +279,10 @@
     {
       "id": "science-90732c7d18e0c6a6",
       "title": "Anthropic wants to solve biology. It needs scientists’ help.",
-      "summary": "Anthropic has released a catalog of biological conjectures generated by its AI model, Claude, and is funding external researchers to experimentally validate these claims, which include potential new gene editors and protein-related discoveries.",
-      "finding": "Anthropic has released a catalog of biological conjectures generated by its AI model, Claude, and is funding external researchers to experimentally validate these claims, which include potential new gene editors and protein-related discoveries.",
-      "significance": "This initiative represents an attempt to use AI for hypothesis generation in biology, potentially accelerating discovery, though it raises questions about the role of AI in setting scientific research agendas.",
-      "caveat": "The conjectures are preliminary and require experimental validation; some may prove incorrect. Additionally, critics note that the AI may lack the scientific intuition and taste of human experts.",
+      "summary": "Anthropic has released a catalog of hundreds of biological conjectures generated by its AI model, Claude, and is providing funding for external researchers to experimentally validate these claims, which include potential new gene editors and protein-related discoveries.",
+      "finding": "Anthropic has released a catalog of hundreds of biological conjectures generated by its AI model, Claude, and is providing funding for external researchers to experimentally validate these claims, which include potential new gene editors and protein-related discoveries.",
+      "significance": "This initiative represents an attempt to use AI for hypothesis generation in biology, potentially accelerating discovery, though it faces criticism regarding whether AI models possess the scientific intuition necessary to identify meaningful research directions.",
+      "caveat": "The conjectures are unverified and may be incorrect; they require experimental confirmation in a laboratory setting to determine their validity.",
       "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help",
       "primarySourceUrl": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help",
       "source": {
@@ -226,8 +292,8 @@
       "sourceQuality": 1,
       "publishedAt": "2026-12-18T17:00:22Z",
       "firstSeenAt": "2026-12-19T11:01:01.450712Z",
-      "checkedAt": "2026-12-19T11:01:01.450712Z",
-      "verifiedAt": "2026-12-19T11:01:01.450712Z",
+      "checkedAt": "2026-12-21T11:01:01.548967Z",
+      "verifiedAt": "2026-12-21T11:01:01.548967Z",
       "evidenceType": "peer-reviewed-research",
       "topics": [
         "biology",
@@ -237,7 +303,8 @@
         "Anthropic",
         "Claude",
         "Stephen Fried",
-        "Johns Hopkins University"
+        "Seth Shipman",
+        "Anshul Kundaje"
       ],
       "milestoneStatus": "unknown",
       "paperUrl": "https://assets.claude.com/2f8597c2309bb90e3d0ff585508583bc4a045f3b.pdf",
@@ -280,10 +347,10 @@
     {
       "id": "science-5ce4b83596e7c6fb",
       "title": "Energy drinks may raise kids’ blood pressure. What would a sales ban change?",
-      "summary": "A systematic review indicates that consuming a single energy drink can cause a temporary increase in blood pressure in children and adolescents. The research suggests that even caffeine levels below current regulatory thresholds may result in measurable blood pressure shifts.",
-      "finding": "A systematic review indicates that consuming a single energy drink can cause a temporary increase in blood pressure in children and adolescents. The research suggests that even caffeine levels below current regulatory thresholds may result in measurable blood pressure shifts.",
-      "significance": "Elevated blood pressure in childhood is associated with early markers of cardiovascular disease and can track into adulthood. Understanding these effects is critical for evaluating the efficacy of proposed sales restrictions and protecting youth health.",
-      "caveat": "The review found limited data on the long-term effects of regular energy drink consumption in youth. The existing studies on regular intake were too imprecise to rule out harm, and the current evidence is based on temporary, modest shifts in blood pressure.",
+      "summary": "A systematic review indicates that consuming energy drinks can cause a temporary increase in blood pressure among children and adolescents. While these shifts are modest, they challenge the validity of current caffeine intake thresholds for youth.",
+      "finding": "A systematic review indicates that consuming energy drinks can cause a temporary increase in blood pressure among children and adolescents. While these shifts are modest, they challenge the validity of current caffeine intake thresholds for youth.",
+      "significance": "Elevated blood pressure in childhood is associated with early markers of cardiovascular disease and can track into adulthood, raising concerns about the potential long-term health impacts of regular energy drink consumption.",
+      "caveat": "Scientists do not yet know if regular consumption has lasting effects on blood pressure, and the review found insufficient data to rule out harm from long-term high-caffeine intake.",
       "url": "https://www.sciencenews.org/article/energy-drinks-kids-sales-ban-caffeine",
       "primarySourceUrl": "https://www.sciencenews.org/article/energy-drinks-kids-sales-ban-caffeine",
       "source": {
@@ -293,8 +360,8 @@
       "sourceQuality": 1,
       "publishedAt": "2026-12-18T14:00:00Z",
       "firstSeenAt": "2026-12-19T11:01:01.450712Z",
-      "checkedAt": "2026-12-19T11:01:01.450712Z",
-      "verifiedAt": "2026-12-19T11:01:01.450712Z",
+      "checkedAt": "2026-12-21T11:01:01.548967Z",
+      "verifiedAt": "2026-12-21T11:01:01.548967Z",
       "evidenceType": "peer-reviewed-research",
       "topics": [
         "health"
@@ -302,7 +369,6 @@
       "entities": [
         "Archives of Disease in Childhood",
         "European Food Safety Authority",
-        "Centers for Disease Control and Prevention",
         "Nemours Children’s Health"
       ],
       "milestoneStatus": "unknown",
@@ -345,10 +411,10 @@
     {
       "id": "science-238cb74c0cb7ba0d",
       "title": "Evidence stacks up: Webb details some of first stars to form",
-      "summary": "Observations of the primordial galaxy Hebe, which existed 440 million years after the Big Bang, suggest it contains a significant population of Population III stars. These stars are theorized to be massive, composed primarily of hydrogen and helium, and formed in clusters.",
-      "finding": "Observations of the primordial galaxy Hebe, which existed 440 million years after the Big Bang, suggest it contains a significant population of Population III stars. These stars are theorized to be massive, composed primarily of hydrogen and helium, and formed in clusters.",
-      "significance": "This provides the first direct evidence supporting long-standing theoretical models regarding the nature and formation of the Universe's earliest stars, which are thought to have initiated the chemical enrichment of the cosmos.",
-      "caveat": "The findings are based on spectral data models that best fit the observations; however, the identification of these stars remains an interpretation of indirect evidence, as individual Population III stars have not been directly resolved.",
+      "summary": "Observations of the primordial galaxy Hebe suggest it contains a significant population of Population III stars, which are massive, pristine stars composed primarily of hydrogen and helium without heavier elements. These stars appear to form in clusters.",
+      "finding": "Observations of the primordial galaxy Hebe suggest it contains a significant population of Population III stars, which are massive, pristine stars composed primarily of hydrogen and helium without heavier elements. These stars appear to form in clusters.",
+      "significance": "This provides the first direct evidence supporting long-standing theoretical models regarding the nature and formation of the Universe's earliest stars, which are thought to have initiated chemical enrichment in the cosmos.",
+      "caveat": "The findings are based on spectral analysis and models that best fit the observed data; however, the identification of these stars remains an interpretation of indirect evidence rather than direct imaging of individual stars.",
       "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
       "primarySourceUrl": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
       "source": {
@@ -358,11 +424,12 @@
       "sourceQuality": 2,
       "publishedAt": "2026-12-18T13:00:00Z",
       "firstSeenAt": "2026-12-19T11:01:01.450712Z",
-      "checkedAt": "2026-12-19T11:01:01.450712Z",
-      "verifiedAt": "2026-12-19T11:01:01.450712Z",
+      "checkedAt": "2026-12-21T11:01:01.548967Z",
+      "verifiedAt": "2026-12-21T11:01:01.548967Z",
       "evidenceType": "peer-reviewed-research",
       "topics": [
-        "astronomy"
+        "astronomy",
+        "physics"
       ],
       "entities": [
         "James Webb Space Telescope",
@@ -372,6 +439,70 @@
       ],
       "milestoneStatus": "unknown",
       "paperUrl": "https://www.aanda.org/articles/aa/full_html/2026/12/aa59959-26/aa59959-26.html"
+    },
+    {
+      "id": "science-657e882212e830b6",
+      "title": "One of earth’s toughest creatures could survive on Mars for over 1,000 years",
+      "summary": "Dormant tardigrades, known as tuns, could potentially survive on the Martian surface for over 1,000 years if shielded from ultraviolet radiation, though exposure to Martian regolith and high radiation levels significantly reduces their survival rates.",
+      "finding": "Dormant tardigrades, known as tuns, could potentially survive on the Martian surface for over 1,000 years if shielded from ultraviolet radiation, though exposure to Martian regolith and high radiation levels significantly reduces their survival rates.",
+      "significance": "Understanding the survival limits of extremophiles like tardigrades provides a framework for assessing the potential for terrestrial life to persist in extraterrestrial environments and informs strategies for human space exploration.",
+      "caveat": "The study utilized simulated Martian regolith, which may not perfectly replicate the actual mineral composition of the Martian surface, and the findings are based on laboratory experiments rather than direct exposure to the planet.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
+      "primarySourceUrl": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
+      "source": {
+        "name": "ScienceDaily"
+      },
+      "sourceGroup": "ScienceDaily",
+      "sourceQuality": 1,
+      "publishedAt": "2026-12-18T12:40:54Z",
+      "firstSeenAt": "2026-12-21T11:01:01.548967Z",
+      "checkedAt": "2026-12-21T11:01:01.548967Z",
+      "verifiedAt": "2026-12-21T11:01:01.548967Z",
+      "evidenceType": "peer-reviewed-research",
+      "topics": [
+        "biology",
+        "astronomy"
+      ],
+      "entities": [
+        "tardigrades",
+        "Mars",
+        "Penn State Altoona",
+        "Astrobiology"
+      ],
+      "milestoneStatus": "unknown",
+      "paperUrl": "http://dx.doi.org/10.1177/15311074261507683"
+    },
+    {
+      "id": "science-3da21397ce1cd01f",
+      "title": "Ancient Romans may have loved this mysterious plant into extinction",
+      "summary": "The ancient plant silphium, highly valued by Greeks and Romans for medicinal and contraceptive purposes, likely went extinct due to a combination of overharvesting, environmental changes, and its inability to be cultivated. A recently identified giant fennel in Turkey resembles the plant, though its identity remains unconfirmed.",
+      "finding": "The ancient plant silphium, highly valued by Greeks and Romans for medicinal and contraceptive purposes, likely went extinct due to a combination of overharvesting, environmental changes, and its inability to be cultivated. A recently identified giant fennel in Turkey resembles the plant, though its identity remains unconfirmed.",
+      "significance": "Understanding the extinction of silphium provides insight into the historical intersection of human demand, indigenous knowledge exploitation, and environmental sustainability in antiquity, while highlighting the challenges of identifying extinct species.",
+      "caveat": "The efficacy of silphium as a contraceptive or abortive agent remains unproven, and the link between the modern Turkish giant fennel and the ancient silphium is speculative, requiring archaeological evidence for verification.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213004709.htm",
+      "primarySourceUrl": "https://www.sciencedaily.com/releases/2026/12/261213004709.htm",
+      "source": {
+        "name": "ScienceDaily"
+      },
+      "sourceGroup": "ScienceDaily",
+      "sourceQuality": 1,
+      "publishedAt": "2026-12-18T12:08:57Z",
+      "firstSeenAt": "2026-12-21T11:01:01.548967Z",
+      "checkedAt": "2026-12-21T11:01:01.548967Z",
+      "verifiedAt": "2026-12-21T11:01:01.548967Z",
+      "evidenceType": "unknown",
+      "topics": [
+        "biology",
+        "health"
+      ],
+      "entities": [
+        "Silphium",
+        "Ferula drudeana",
+        "Libya",
+        "Turkey",
+        "Romans"
+      ],
+      "milestoneStatus": "unknown"
     },
     {
       "id": "science-fcf43b3809db94de",
@@ -886,8 +1017,8 @@
       "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
       "summary": "Astronomers identified 66 asteroids that rotate faster than the previously established 2.2-hour spin barrier for their size, suggesting these objects may possess greater structural integrity than the typical rubble-pile composition assumed for most asteroids.",
       "finding": "Astronomers identified 66 asteroids that rotate faster than the previously established 2.2-hour spin barrier for their size, suggesting these objects may possess greater structural integrity than the typical rubble-pile composition assumed for most asteroids.",
-      "significance": "Understanding the internal structure of asteroids is critical for planetary defense, as the effectiveness of kinetic impactors for deflection depends on whether an object is a loose aggregate or a rigid, monolithic body.",
-      "caveat": "Preprint / working paper; peer review is not established. The findings are based on preliminary observations from the Vera C. Rubin Observatory, and the internal composition of these specific asteroids remains inferred rather than directly measured.",
+      "significance": "Understanding the internal structure of asteroids is critical for planetary defense, as the effectiveness of kinetic impactors for asteroid deflection depends on whether the target is a loose aggregate or a rigid, monolithic body.",
+      "caveat": "Preprint / working paper; peer review is not established. The researchers have not yet determined the specific composition or origin of these superfast rotators, and the findings are currently reported in a preprint, meaning they have not undergone formal peer review.",
       "url": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216",
       "primarySourceUrl": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216",
       "source": {
@@ -897,8 +1028,8 @@
       "sourceQuality": 1,
       "publishedAt": "2026-12-16T14:55:43Z",
       "firstSeenAt": "2026-12-17T11:01:01.593822Z",
-      "checkedAt": "2026-12-17T11:01:01.593822Z",
-      "verifiedAt": "2026-12-17T11:01:01.593822Z",
+      "checkedAt": "2026-12-21T11:01:01.548967Z",
+      "verifiedAt": "2026-12-21T11:01:01.548967Z",
       "evidenceType": "preprint",
       "topics": [
         "astronomy",
@@ -909,7 +1040,8 @@
         "Vera C. Rubin Observatory",
         "Dmitrii Vavilov",
         "Sarah Greenstreet",
-        "Siegfried Eggl"
+        "Siegfried Eggl",
+        "DART"
       ],
       "milestoneStatus": "unknown",
       "paperUrl": "https://arxiv.org/abs/2610.07584",
@@ -2243,10 +2375,10 @@
     {
       "id": "science-c635a615f115b533",
       "title": "Federal cuts severely disrupted Great Lakes research and monitoring",
-      "summary": "Federal staffing cuts and administrative restrictions implemented in 2025 have weakened binational Great Lakes scientific research and monitoring networks, resulting in delayed or prevented fieldwork, equipment purchases, and data collection.",
-      "finding": "Federal staffing cuts and administrative restrictions implemented in 2025 have weakened binational Great Lakes scientific research and monitoring networks, resulting in delayed or prevented fieldwork, equipment purchases, and data collection.",
-      "significance": "These disruptions threaten the region's scientific infrastructure, potentially jeopardizing long-term restoration efforts and the ability of public health officials to monitor threats like harmful algal blooms.",
-      "caveat": "The report is a preliminary accounting based on available evidence and first-person accounts, and the authors note that it is a preliminary assessment of the impacts.",
+      "summary": "Federal staffing cuts and administrative restrictions implemented in 2025 resulted in the loss of approximately 1,800 positions supporting Great Lakes research, leading to delayed fieldwork, reduced data collection, and weakened binational scientific infrastructure.",
+      "finding": "Federal staffing cuts and administrative restrictions implemented in 2025 resulted in the loss of approximately 1,800 positions supporting Great Lakes research, leading to delayed fieldwork, reduced data collection, and weakened binational scientific infrastructure.",
+      "significance": "The reduction in scientific capacity and monitoring capabilities, such as fewer active algal bloom monitoring buoys, threatens the ability of public health officials and water plant operators to detect environmental risks and make informed decisions for regional safety.",
+      "caveat": "The report is a preliminary accounting based on available evidence, media scans, budget data, and interviews, rather than a comprehensive long-term longitudinal study.",
       "url": "https://news.umich.edu/federal-cuts-severely-disrupted-great-lakes-research-and-monitoring",
       "primarySourceUrl": "https://news.umich.edu/federal-cuts-severely-disrupted-great-lakes-research-and-monitoring",
       "source": {
@@ -2256,12 +2388,12 @@
       "sourceQuality": 2,
       "publishedAt": "2026-12-09T16:00:00Z",
       "firstSeenAt": "2026-12-12T11:00:59.956045Z",
-      "checkedAt": "2026-12-19T11:01:01.450712Z",
-      "verifiedAt": "2026-12-19T11:01:01.450712Z",
+      "checkedAt": "2026-12-21T11:01:01.548967Z",
+      "verifiedAt": "2026-12-21T11:01:01.548967Z",
       "evidenceType": "agency-announcement",
       "topics": [
         "environment",
-        "science"
+        "social-science"
       ],
       "entities": [
         "University of Michigan Water Center",
@@ -2277,10 +2409,10 @@
     {
       "id": "science-3c3b2ab5fd399a69",
       "title": "‘We’re seeing a lot of things we’ve never seen before’: JWST’s sweeping survey of substellar worlds",
-      "summary": "A survey of substellar objects in the Orion Nebula Cluster using the James Webb Space Telescope identified potential exomoon candidates, observed flares on planetary-mass objects, and detected light variability consistent with atmospheric storms or circumsubstellar material.",
-      "finding": "A survey of substellar objects in the Orion Nebula Cluster using the James Webb Space Telescope identified potential exomoon candidates, observed flares on planetary-mass objects, and detected light variability consistent with atmospheric storms or circumsubstellar material.",
-      "significance": "These observations provide new insights into the formation and evolution of young planets and substellar bodies, suggesting that planetary-mass objects may exhibit complex behaviors like flaring and hosting moons early in their development.",
-      "caveat": "The exomoon candidates are currently unconfirmed, and the study notes that determining the specific cause of light variability—whether from clouds, storms, or surrounding material—remains challenging.",
+      "summary": "A survey of the Orion Nebula Cluster using the James Webb Space Telescope identified three exomoon candidates, observed flares on planetary-mass objects, and detected light variability in substellar worlds, potentially caused by atmospheric storms or circumsubstellar material.",
+      "finding": "A survey of the Orion Nebula Cluster using the James Webb Space Telescope identified three exomoon candidates, observed flares on planetary-mass objects, and detected light variability in substellar worlds, potentially caused by atmospheric storms or circumsubstellar material.",
+      "significance": "These observations provide new insights into the formation and evolution of young planets and substellar objects, offering a broader understanding of planetary environments and magnetic field strengths in early developmental stages.",
+      "caveat": "The exomoon findings are currently candidates and require further confirmation. The study relies on interpreting light curve data, which can have multiple potential causes such as clouds, storms, or temperature inhomogeneities.",
       "url": "https://news.umich.edu/were-seeing-a-lot-of-things-weve-never-seen-before-jwsts-sweeping-survey-of-substellar-worlds-2",
       "primarySourceUrl": "https://news.umich.edu/were-seeing-a-lot-of-things-weve-never-seen-before-jwsts-sweeping-survey-of-substellar-worlds-2",
       "source": {
@@ -2290,8 +2422,8 @@
       "sourceQuality": 2,
       "publishedAt": "2026-12-09T15:00:00Z",
       "firstSeenAt": "2026-12-12T11:00:59.956045Z",
-      "checkedAt": "2026-12-19T11:01:01.450712Z",
-      "verifiedAt": "2026-12-19T11:01:01.450712Z",
+      "checkedAt": "2026-12-21T11:01:01.548967Z",
+      "verifiedAt": "2026-12-21T11:01:01.548967Z",
       "evidenceType": "peer-reviewed-research",
       "topics": [
         "astronomy"
@@ -2300,7 +2432,8 @@
         "James Webb Space Telescope",
         "Orion Nebula Cluster",
         "University of Michigan",
-        "NASA"
+        "NASA",
+        "The Astrophysical Journal Letters"
       ],
       "milestoneStatus": "completed",
       "paperUrl": "https://dx.doi.org/10.3847/2041-8213/aec003",
@@ -2405,10 +2538,10 @@
     {
       "id": "science-126104f915699de0",
       "title": "NASA’s Mars Rovers Close Out Year of Records, New Science",
-      "summary": "The Curiosity rover discovered rock formations containing crystal-like flakes, suggesting that the transition to a drier climate on Mars involved wet conditions, which may have extended the period of habitability in Gale Crater.",
-      "finding": "The Curiosity rover discovered rock formations containing crystal-like flakes, suggesting that the transition to a drier climate on Mars involved wet conditions, which may have extended the period of habitability in Gale Crater.",
-      "significance": "These findings provide evidence that Mars remained habitable for longer than previously understood, as the presence of these crystalline structures indicates the persistence of water during the planet's transition to an arid environment.",
-      "caveat": "The source does not specify material limitations; independent verification is not established.",
+      "summary": "NASA's Curiosity rover identified rock formations containing crystal-like flakes, suggesting that the transition to a drier climate on Mars involved a wet period, which may have extended the duration of habitability in Gale Crater.",
+      "finding": "NASA's Curiosity rover identified rock formations containing crystal-like flakes, suggesting that the transition to a drier climate on Mars involved a wet period, which may have extended the duration of habitability in Gale Crater.",
+      "significance": "These findings provide evidence that Mars remained habitable for longer than previously understood, as the presence of these crystalline structures indicates that water persisted into the planet's drier era.",
+      "caveat": "The science team's interpretation of the flakes as crystalline minerals formed in a wet environment is a hypothesis based on visual observation and comparison to terrestrial lakebed processes; the source does not specify material limitations; independent verification is not established.",
       "url": "https://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science",
       "primarySourceUrl": "https://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science",
       "source": {
@@ -2418,16 +2551,17 @@
       "sourceQuality": 2,
       "publishedAt": "2026-12-08T16:58:13Z",
       "firstSeenAt": "2026-12-09T11:01:01.392054Z",
-      "checkedAt": "2026-12-19T11:01:01.450712Z",
-      "verifiedAt": "2026-12-19T11:01:01.450712Z",
+      "checkedAt": "2026-12-21T11:01:01.548967Z",
+      "verifiedAt": "2026-12-21T11:01:01.548967Z",
       "evidenceType": "agency-announcement",
       "topics": [
-        "astronomy"
+        "astronomy",
+        "earth-science"
       ],
       "entities": [
         "Curiosity",
-        "Gale Crater",
         "Mars",
+        "Gale Crater",
         "NASA"
       ],
       "milestoneStatus": "completed",
@@ -5691,187 +5825,57 @@
       ],
       "milestoneStatus": "unknown",
       "paperUrl": "http://dx.doi.org/10.1002/ADVS.78225"
-    },
-    {
-      "id": "science-239d5156f08bd8a9",
-      "title": "Half of NASA's aging Mars fleet knocked offline by technical issues",
-      "summary": "NASA's Perseverance rover and Odyssey orbiter have suspended science operations at Mars due to separate technical issues involving radio communications and a failing reaction wheel.",
-      "finding": "NASA's Perseverance rover and Odyssey orbiter have suspended science operations at Mars due to separate technical issues involving radio communications and a failing reaction wheel.",
-      "significance": "Odyssey's reaction wheel failure risks depleting its remaining fuel within months, while Perseverance's radio faults hinder high-rate communications and science operations on the Martian surface.",
-      "caveat": "Further testing is needed to determine whether Odyssey's reaction wheel is recoverable, and managers are evaluating potential causes before resuming use of Perseverance's UHF radios.",
-      "url": "https://arstechnica.com/space/2026/11/half-of-nasas-aging-mars-fleet-knocked-offline-by-technical-issues",
-      "primarySourceUrl": "https://arstechnica.com/space/2026/11/half-of-nasas-aging-mars-fleet-knocked-offline-by-technical-issues",
-      "source": {
-        "name": "Ars Technica Science"
-      },
-      "sourceGroup": "Ars Technica Science",
-      "sourceQuality": 1,
-      "publishedAt": "2026-11-24T22:50:11Z",
-      "firstSeenAt": "2026-11-25T11:00:07.165954Z",
-      "checkedAt": "2026-12-01T11:01:00.854812Z",
-      "verifiedAt": "2026-12-01T11:01:00.854812Z",
-      "evidenceType": "mission-milestone",
-      "topics": [
-        "astronomy",
-        "technology"
-      ],
-      "entities": [
-        "NASA",
-        "Perseverance",
-        "Odyssey",
-        "Jet Propulsion Laboratory"
-      ],
-      "milestoneStatus": "delayed",
-      "sourceUpdatedAt": "2026-11-25T13:45:51Z"
-    },
-    {
-      "id": "science-81375e384c76e0d8",
-      "title": "Teams Lock in Mission Architecture for NASA’s SR-1 Freedom",
-      "summary": "NASA finalized key mission architecture choices for the Space Reactor-1 Freedom spacecraft, adopting a shorter boom and improved shielding ahead of a targeted 2028 launch.",
-      "finding": "NASA finalized key mission architecture choices for the Space Reactor-1 Freedom spacecraft, adopting a shorter boom and improved shielding ahead of a targeted 2028 launch.",
-      "significance": "The mission aims to perform the first demonstration of nuclear electric propulsion beyond Earth orbit to enable deep space exploration and support future surface power needs.",
-      "caveat": "Several design elements remain under evaluation, such as the exact number of radiator panels, module power output levels, and the duration of reactor operations.",
-      "url": "https://www.nasa.gov/general/nasa-locks-in-sr1-freedom-mission-architecture",
-      "primarySourceUrl": "https://www.nasa.gov/general/nasa-locks-in-sr1-freedom-mission-architecture",
-      "source": {
-        "name": "NASA"
-      },
-      "sourceGroup": "NASA",
-      "sourceQuality": 2,
-      "publishedAt": "2026-11-24T21:04:32Z",
-      "firstSeenAt": "2026-11-25T11:00:07.165954Z",
-      "checkedAt": "2026-11-25T11:00:07.165954Z",
-      "verifiedAt": "2026-11-25T11:00:07.165954Z",
-      "evidenceType": "mission-milestone",
-      "topics": [
-        "technology",
-        "astronomy"
-      ],
-      "entities": [
-        "NASA",
-        "U.S. Department of Energy",
-        "Glenn Research Center",
-        "Johns Hopkins University",
-        "Advanced Cooling Technologies"
-      ],
-      "milestoneStatus": "completed",
-      "sourceUpdatedAt": "2026-11-24T21:04:33Z"
-    },
-    {
-      "id": "science-422c5f13e33aefb2",
-      "title": "A black hole the size of an atom could destroy an entire star",
-      "summary": "Simulations suggest an atom-sized primordial black hole trapped inside a rapidly rotating star could consume it from within and trigger an explosion driven by relativistic jets.",
-      "finding": "Simulations suggest an atom-sized primordial black hole trapped inside a rapidly rotating star could consume it from within and trigger an explosion driven by relativistic jets.",
-      "significance": "Observing such explosions could provide a way to detect primordial black holes and help clarify whether they constitute a significant component of dark matter.",
-      "caveat": "Other cosmic phenomena produce similar radiation flashes, meaning an unusual explosion alone does not prove a primordial black hole was involved, and these black holes remain hypothetical.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261122060332.htm",
-      "primarySourceUrl": "https://www.sciencedaily.com/releases/2026/11/261122060332.htm",
-      "source": {
-        "name": "ScienceDaily"
-      },
-      "sourceGroup": "ScienceDaily",
-      "sourceQuality": 1,
-      "publishedAt": "2026-11-24T20:58:15Z",
-      "firstSeenAt": "2026-11-25T11:00:07.165954Z",
-      "checkedAt": "2026-11-25T11:00:07.165954Z",
-      "verifiedAt": "2026-11-25T11:00:07.165954Z",
-      "evidenceType": "peer-reviewed-research",
-      "topics": [
-        "astronomy",
-        "physics"
-      ],
-      "entities": [
-        "Massachusetts Institute of Technology",
-        "Ore Gottlieb",
-        "The Astrophysical Journal",
-        "Stephen Hawking",
-        "Flatiron Institute"
-      ],
-      "milestoneStatus": "unknown",
-      "paperUrl": "http://dx.doi.org/10.3847/1538-4357/aeb7e1"
-    },
-    {
-      "id": "science-ecc1858996f77b7f",
-      "title": "How brewers can protect beers from smoke-tainted hops",
-      "summary": "Researchers found that adding smoke-tainted hops during wort boiling produces beer indistinguishable from untainted brews, whereas dry-hopping with them imparts smoky off-flavors unless kept below 50 percent.",
-      "finding": "Researchers found that adding smoke-tainted hops during wort boiling produces beer indistinguishable from untainted brews, whereas dry-hopping with them imparts smoky off-flavors unless kept below 50 percent.",
-      "significance": "This finding offers practical strategies for brewers to salvage wildfire-exposed hops, potentially reducing substantial economic losses for the Pacific Northwest hop industry.",
-      "caveat": "Further research is required to verify exact blending ratios, replicate results, test hops exposed in field conditions while metabolically active, and assess wider consumer acceptance.",
-      "url": "https://arstechnica.com/science/2026/11/how-brewers-can-protect-beers-from-smoke-tainted-hops",
-      "primarySourceUrl": "https://arstechnica.com/science/2026/11/how-brewers-can-protect-beers-from-smoke-tainted-hops",
-      "source": {
-        "name": "Ars Technica Science"
-      },
-      "sourceGroup": "Ars Technica Science",
-      "sourceQuality": 1,
-      "publishedAt": "2026-11-24T18:18:37Z",
-      "firstSeenAt": "2026-11-25T11:00:07.165954Z",
-      "checkedAt": "2026-11-30T11:01:01.157087Z",
-      "verifiedAt": "2026-11-30T11:01:01.157087Z",
-      "evidenceType": "peer-reviewed-research",
-      "topics": [
-        "technology"
-      ],
-      "entities": [
-        "Oregon State University",
-        "Journal of the American Society of Brewing Chemists",
-        "Thomas Shellhammer",
-        "Cade Jobe"
-      ],
-      "milestoneStatus": "unknown",
-      "paperUrl": "https://www.tandfonline.com/doi/full/10.1080/03610470.2026.2749166",
-      "sourceUpdatedAt": "2026-11-24T19:36:22Z"
     }
   ],
   "scienceInterests": [],
   "selection": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "selectedIds": [
+      "science-166ca7279458bbf6",
       "science-8181df88ceccdc6a",
       "science-238cb74c0cb7ba0d",
       "science-79a3295e29d2d023",
       "science-407c23e742cf834e",
-      "science-d744a6d3290bab2c",
       "science-832aa70fc0e0d8d2"
     ],
     "reasons": {
-      "science-8181df88ceccdc6a": {
+      "science-166ca7279458bbf6": {
         "score": 32,
+        "source": "New Scientist",
+        "topic": "physics",
+        "publishedAt": "2026-12-21T10:30:00Z",
+        "interestMatch": false
+      },
+      "science-8181df88ceccdc6a": {
+        "score": 31,
         "source": "NASA",
         "topic": "aeronautics",
         "publishedAt": "2026-12-19T03:21:02Z",
         "interestMatch": false
       },
       "science-238cb74c0cb7ba0d": {
-        "score": 32,
+        "score": 31,
         "source": "ESA",
         "topic": "astronomy",
         "publishedAt": "2026-12-18T13:00:00Z",
         "interestMatch": false
       },
       "science-79a3295e29d2d023": {
-        "score": 30,
+        "score": 29,
         "source": "Ars Technica Science",
         "topic": "technology",
         "publishedAt": "2026-12-18T23:23:02Z",
         "interestMatch": false
       },
       "science-407c23e742cf834e": {
-        "score": 30,
+        "score": 29,
         "source": "Science News",
         "topic": "biology",
         "publishedAt": "2026-12-18T17:15:03Z",
         "interestMatch": false
       },
-      "science-d744a6d3290bab2c": {
-        "score": 30,
-        "source": "New Scientist",
-        "topic": "health",
-        "publishedAt": "2026-12-18T13:03:04Z",
-        "interestMatch": false
-      },
       "science-832aa70fc0e0d8d2": {
-        "score": 28,
+        "score": 27,
         "source": "ScienceDaily",
         "topic": "social-science",
         "publishedAt": "2026-12-16T11:41:05Z",
