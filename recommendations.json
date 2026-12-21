@@ -1,15 +1,638 @@
 {
   "schemaVersion": "1.0.0",
   "rankingVersion": 1,
-  "generatedAt": "2026-12-21T08:27:25.534Z",
+  "generatedAt": "2026-12-21T10:04:23.476Z",
   "days": [
     {
       "date": "2026-12-21",
-      "events": []
+      "events": [
+        {
+          "id": "occ-dd8669a0d37b7af75169b145",
+          "title": "Blind Pig Comedy",
+          "summary": "Enjoy a night of stand-up comedy at The Blind Pig. This event features local and regional comedians performing their best material for an intimate audience. It's a great opportunity to catch emerging talent in a classic Ann Arbor venue.",
+          "url": "https://blindpigmusic.com/tm-event/blind-pig-comedy-11/",
+          "start": "2026-12-21T20:00:00-05:00",
+          "venue": "The Blind Pig",
+          "city": "Ann Arbor",
+          "price": "$2.50",
+          "category": "Comedy",
+          "imageUrl": "https://i.ticketweb.com/i/00/13/14/38/74_Original.jpg?v=3",
+          "imageAlt": "event-img",
+          "status": "confirmed",
+          "occurrenceId": "occ-dd8669a0d37b7af75169b145",
+          "seriesId": "series-252ff57bceebd5c5aea82e36",
+          "priceMin": 2.5,
+          "priceMax": 2.5,
+          "priceCurrency": "USD",
+          "canonicalUrl": "https://blindpigmusic.com/tm-event/blind-pig-comedy-11/",
+          "venueId": "the blind pig|ann arbor",
+          "timePrecision": "time",
+          "aliases": [
+            "src-ce906e857322413467429f61"
+          ],
+          "legacyOccurrenceKeys": [
+            "src-ce906e857322413467429f61|2026-12-21T00:00:00-05:00"
+          ],
+          "legacySeriesKeys": [
+            "blind pig comedy|blind pig",
+            "blind pig comedy|the blind pig",
+            "series-0f65c39425ee1ae4d5f62f74",
+            "series-252ff57bceebd5c5aea82e36",
+            "series-f7e8d215547749cd0677b747"
+          ],
+          "sources": [
+            {
+              "sourceRecordId": "src-ce906e857322413467429f61",
+              "sourceId": "the-blind-pig",
+              "canonicalUrl": "https://blindpigmusic.com/tm-event/blind-pig-comedy-11/",
+              "observedAt": "2026-12-03T03:57:08-05:00",
+              "sourceAuthority": "organizer",
+              "status": "scheduled"
+            }
+          ],
+          "identity": {
+            "ruleVersion": "occurrence-v1",
+            "reasons": [
+              "native-occurrence"
+            ],
+            "fields": {
+              "status": "src-ce906e857322413467429f61",
+              "title": "src-ce906e857322413467429f61",
+              "start": "src-ce906e857322413467429f61",
+              "venue": "src-ce906e857322413467429f61",
+              "registration": "src-ce906e857322413467429f61",
+              "url": "src-ce906e857322413467429f61",
+              "imageUrl": "src-ce906e857322413467429f61"
+            },
+            "conflicts": {}
+          },
+          "score": 73,
+          "scoring": {
+            "signals": {
+              "funny": 0.98,
+              "distinctive": 0.2,
+              "eclectic": 0.08,
+              "technical_science": 0.03,
+              "artsy": 0.91,
+              "progressive": 0.22,
+              "outdoors": 0.02,
+              "theatre": 0.08,
+              "live_music": 0.03,
+              "live_comedy": 0.94,
+              "farmer_market": 0.02,
+              "sporting": 0.02,
+              "recurring": 0.43,
+              "craft_fair_shopping": 0.02,
+              "religious": 0.02,
+              "large_venue": 0.03,
+              "substance_recovery": 0.02,
+              "popular_music_cover_band": 0.03,
+              "market_or_shop": 0.03,
+              "punk_metal_or_rock": 0.03,
+              "dance": 0.02,
+              "sales_related": 0.54,
+              "children_activity": 0.02,
+              "running": 0.02,
+              "exercise": 0.02,
+              "employment_related": 0.02
+            },
+            "score": 73,
+            "rulesVersion": 2
+          },
+          "localityTier": "regional",
+          "experienceId": "experience:[\"ann arbor\",\"blind pig\",\"blind pig comedy\"]",
+          "registration": "Buy Tickets",
+          "bookingUrl": "https://www.ticketweb.com/event/blind-pig-comedy-blind-pig-tickets/14437204",
+          "statusEvidence": "Organizer detail reviewed",
+          "lastCheckedAt": "2026-12-21T04:31:02.293929-05:00",
+          "editorial": {
+            "state": "verified",
+            "reviewedAt": "2026-12-21T04:31:02.293929-05:00",
+            "expiresAt": "2026-12-22T04:31:02.293929-05:00",
+            "sourceUrl": "https://blindpigmusic.com/tm-event/blind-pig-comedy-11/",
+            "sourceHash": "9613676098534cfbf11a343c3983dca12890f54d9aced3a1ad18352511450af0",
+            "inputFacts": {
+              "id": "occ-dd8669a0d37b7af75169b145",
+              "url": "https://blindpigmusic.com/tm-event/blind-pig-comedy-11/",
+              "start": "2026-12-21T00:00:00-05:00",
+              "end": null,
+              "venue": "The Blind Pig",
+              "city": "Ann Arbor",
+              "price": "$2.50",
+              "status": "scheduled"
+            },
+            "evidence": {
+              "date": "Dec 21",
+              "time": "8:00pm",
+              "venue": "The Blind Pig",
+              "admission": "$2.50",
+              "description": "Blind Pig Comedy",
+              "registration": "Buy Tickets"
+            }
+          },
+          "reviewExpiresAt": "2026-12-22T04:31:02.293929-05:00",
+          "recommendation": {
+            "occurrenceId": "occ-dd8669a0d37b7af75169b145",
+            "score": 89,
+            "components": {
+              "taste": 73,
+              "practicality": 12,
+              "novelty": 0,
+              "quality": 4
+            },
+            "reasons": [
+              "funny +12",
+              "live comedy +11",
+              "Available on selected day +12",
+              "Confirmed/recent source information +4"
+            ],
+            "unknowns": [
+              "Distance unknown"
+            ]
+          }
+        },
+        {
+          "id": "occ-dd31e94aa305ddedf18c8024",
+          "title": "Teen Volunteer Shelf Reading Training",
+          "summary": "Teens can train to become library volunteers by learning shelf reading techniques. This helps ensure books and materials are correctly placed on library shelves, contributing to the organization and accessibility of resources for patrons.",
+          "url": "https://plymouth.librarycalendar.com/event/teen-volunteer-shelf-reading-training-40557",
+          "start": "2026-12-21T19:00:00-05:00",
+          "venue": "Plymouth District Library",
+          "city": "Plymouth",
+          "price": "Free",
+          "category": "Other, Volunteers",
+          "imageUrl": "https://plymouth.librarycalendar.com/sites/default/files/2023-07/Shelf.JPG",
+          "imageAlt": "Teen Volunteer Shelf Reading Training",
+          "status": "confirmed",
+          "occurrenceId": "occ-dd31e94aa305ddedf18c8024",
+          "seriesId": "series-bed5bf39eeec44d505fe589e",
+          "sourceUpdatedAt": "2026-11-02T15:24:10-05:00",
+          "priceCurrency": "USD",
+          "availability": "InStock",
+          "lastCheckedAt": "2026-12-21T04:31:02.293929-05:00",
+          "canonicalUrl": "https://plymouth.librarycalendar.com/event/teen-volunteer-shelf-reading-training-40557",
+          "venueId": "plymouth district library|plymouth",
+          "timePrecision": "time",
+          "aliases": [
+            "src-7c06a8d411404d58c233e567",
+            "teen-volunteer-shelf-reading-training-event-2026-12-21"
+          ],
+          "legacyOccurrenceKeys": [
+            "src-7c06a8d411404d58c233e567|2026-12-21T19:00:00-05:00",
+            "teen-volunteer-shelf-reading-training-event-2026-12-21|2026-12-21T19:00:00-05:00"
+          ],
+          "legacySeriesKeys": [
+            "series-2a1b67da9f536dd6fc86c549",
+            "series-bed5bf39eeec44d505fe589e"
+          ],
+          "sources": [
+            {
+              "sourceRecordId": "src-7c06a8d411404d58c233e567",
+              "sourceId": "plymouth-district-library-events-calendar",
+              "canonicalUrl": "https://plymouth.librarycalendar.com/event/teen-volunteer-shelf-reading-training-40557",
+              "observedAt": "2026-11-07T01:38:58-05:00",
+              "sourceUpdatedAt": "2026-11-02T15:24:10-05:00",
+              "sourceAuthority": "organizer",
+              "status": "scheduled"
+            }
+          ],
+          "identity": {
+            "ruleVersion": "occurrence-v1",
+            "reasons": [
+              "native-occurrence"
+            ],
+            "fields": {
+              "title": "src-7c06a8d411404d58c233e567",
+              "start": "src-7c06a8d411404d58c233e567",
+              "end": "src-7c06a8d411404d58c233e567",
+              "venue": "src-7c06a8d411404d58c233e567",
+              "url": "src-7c06a8d411404d58c233e567",
+              "registration": "src-7c06a8d411404d58c233e567",
+              "imageUrl": "src-7c06a8d411404d58c233e567",
+              "status": "src-7c06a8d411404d58c233e567"
+            },
+            "conflicts": {}
+          },
+          "priceMin": 0,
+          "priceMax": 0,
+          "score": 49,
+          "scoring": {
+            "signals": {
+              "funny": 0.04,
+              "distinctive": 0.11,
+              "eclectic": 0.1,
+              "technical_science": 0.06,
+              "artsy": 0.04,
+              "progressive": 0.1,
+              "outdoors": 0.02,
+              "theatre": 0.02,
+              "live_music": 0.01,
+              "live_comedy": 0.01,
+              "farmer_market": 0.02,
+              "sporting": 0.01,
+              "recurring": 0.38,
+              "craft_fair_shopping": 0.02,
+              "religious": 0.02,
+              "large_venue": 0.02,
+              "substance_recovery": 0.01,
+              "popular_music_cover_band": 0.01,
+              "market_or_shop": 0.02,
+              "punk_metal_or_rock": 0.01,
+              "dance": 0.02,
+              "sales_related": 0.03,
+              "children_activity": 0.07,
+              "running": 0.02,
+              "exercise": 0.02,
+              "employment_related": 0.09
+            },
+            "score": 49,
+            "rulesVersion": 2
+          },
+          "localityTier": "nearby",
+          "experienceId": "experience:[\"plymouth\",\"plymouth district library\",\"teen volunteer shelf reading training\"]",
+          "end": "2026-12-21T20:00:00-05:00",
+          "registration": "Registration is required for this event. Registration will close on December 21, 2026 @ 7:00pm.",
+          "bookingUrl": "https://plymouth.librarycalendar.com/event/teen-volunteer-shelf-reading-training-40557",
+          "statusEvidence": "Organizer detail reviewed",
+          "editorial": {
+            "state": "verified",
+            "reviewedAt": "2026-12-21T04:31:02.293929-05:00",
+            "expiresAt": "2026-12-22T04:31:02.293929-05:00",
+            "sourceUrl": "https://plymouth.librarycalendar.com/event/teen-volunteer-shelf-reading-training-40557",
+            "sourceHash": "adab8f88310f8e0a8c60f16f26d8f953741d03f5a859245f954c7d0f876556a1",
+            "inputFacts": {
+              "id": "occ-dd31e94aa305ddedf18c8024",
+              "url": "https://plymouth.librarycalendar.com/event/teen-volunteer-shelf-reading-training-40557",
+              "start": "2026-12-21T19:00:00-05:00",
+              "end": "2026-12-21T20:00:00-05:00",
+              "venue": "Plymouth District Library",
+              "city": "Plymouth",
+              "price": "Free",
+              "status": "scheduled"
+            },
+            "evidence": {
+              "date": "December 21, 2026",
+              "time": "7:00pm",
+              "venue": "Plymouth District Library",
+              "admission": "{\"@type\": \"Offer\", \"availability\": \"https://schema.org/InStock\", \"price\": 0, \"priceCurrency\": \"USD\", \"url\": \"https://plymouth.librarycalendar.com/event/teen-volunteer-shelf-reading-training-40557\", \"validFrom\": \"1969-12-31T19:00:00-05:00\", \"validThrough\": \"2026-12-21T19:00:00-05:00\"}",
+              "description": "Volunteers can complete this training to help the library by making sure our books and other materials are where they're supposed to be!",
+              "registration": "Registration will close on December 21, 2026 @ 7:00pm.",
+              "end": "8:00pm"
+            }
+          },
+          "reviewExpiresAt": "2026-12-22T04:31:02.293929-05:00",
+          "recommendation": {
+            "occurrenceId": "occ-dd31e94aa305ddedf18c8024",
+            "score": 68,
+            "components": {
+              "taste": 49,
+              "practicality": 15,
+              "novelty": 0,
+              "quality": 4
+            },
+            "reasons": [
+              "distinctive +3",
+              "Available on selected day +12",
+              "Nearby locality +3",
+              "Confirmed/recent source information +4"
+            ],
+            "unknowns": [
+              "Distance unknown"
+            ]
+          }
+        }
+      ]
     },
     {
       "date": "2026-12-22",
-      "events": []
+      "events": [
+        {
+          "id": "occ-ed4dc902e6e6688b03196f7c",
+          "title": "Did an Asteroid Really Kill the Dinosaurs?",
+          "summary": "Explore the scientific evidence behind the dinosaur extinction theory in this film screening. Investigate the impact of a massive asteroid and its consequences for life on Earth, examining cosmic collisions and planetary craters.",
+          "url": "https://events.umich.edu/event/105124",
+          "start": "2026-12-22T12:00:00-05:00",
+          "venue": "Museum of Natural History - Planetarium & Dome Theater",
+          "city": "Ann Arbor",
+          "price": "$9",
+          "category": "Film Screening",
+          "imageUrl": "https://events.umich.edu/media/attachments/2026/09/event_105124_original-1.jpg",
+          "imageAlt": "Did an Asteroid Really Kill the Dinosaurs?",
+          "status": "confirmed",
+          "occurrenceId": "occ-ed4dc902e6e6688b03196f7c",
+          "seriesId": "series-7b4132f0780c74fdfc3ab110",
+          "sourceUpdatedAt": "2026-11-23T09:43:12-05:00",
+          "priceMin": 9,
+          "priceMax": 9,
+          "priceCurrency": "USD",
+          "lastCheckedAt": "2026-12-21T04:31:02.293929-05:00",
+          "canonicalUrl": "https://events.umich.edu/event/105124",
+          "venueId": "museum of natural history|ann arbor",
+          "timePrecision": "time",
+          "aliases": [
+            "did-an-asteroid-really-kill-the-dinosaur-event-2026-12-22",
+            "src-78d176c57e0f767b8102a0a6",
+            "src-e85bd6fc6efd1144750107b8"
+          ],
+          "legacyOccurrenceKeys": [
+            "did-an-asteroid-really-kill-the-dinosaur-event-2026-12-22|2026-12-22T12:00:00-05:00",
+            "src-78d176c57e0f767b8102a0a6|2026-12-22T12:00:00-05:00",
+            "src-e85bd6fc6efd1144750107b8|2026-12-22T12:00:00-05:00"
+          ],
+          "legacySeriesKeys": [
+            "series-0747da5caa441f6f44df0cfa",
+            "series-1b4e0a05c201fa703d696989",
+            "series-1ca1dc8102e53c602cf11646",
+            "series-24c35b77fa9312157ae71ede",
+            "series-27faced6449eb9ffe8d640e6",
+            "series-302e0acd9cabf41ac8d1a2f2",
+            "series-3473881144897d7029a54fbb",
+            "series-4c1350f630f5e12a82be3d76",
+            "series-4f4ff3e58ab2db44e6728199",
+            "series-6d555bc8430d549664e94bd4",
+            "series-75dbed4296389a59a05abb07",
+            "series-78e47aec24a8db76e75e01da",
+            "series-7b4132f0780c74fdfc3ab110",
+            "series-7b6c5416100a2106ab9e6dfa",
+            "series-7dc1cb0d122e24d92c850c5b",
+            "series-b2b5484a5c3602e8487150e8",
+            "series-cc862a2812e82d9e2701f5b2",
+            "series-d39b57df05a16a206e0ae669",
+            "series-df5d70b4b0b7e6fac4652307",
+            "series-e85f28f858526c1e6cf860da",
+            "series-fa0cc460bb2834740b53dfc4"
+          ],
+          "sources": [
+            {
+              "sourceRecordId": "src-78d176c57e0f767b8102a0a6",
+              "sourceId": "happening-at-michigan",
+              "canonicalUrl": "https://events.umich.edu/event/105124",
+              "observedAt": "2026-11-26T03:17:06-05:00",
+              "sourceUpdatedAt": "2026-11-23T09:43:12-05:00",
+              "sourceAuthority": "organizer",
+              "status": "scheduled"
+            },
+            {
+              "sourceRecordId": "src-e85bd6fc6efd1144750107b8",
+              "sourceId": "happening-at-michigan",
+              "canonicalUrl": "https://events.umich.edu/event/105124",
+              "observedAt": "2026-10-12T15:41:42-04:00",
+              "sourceUpdatedAt": "2026-09-14T10:57:07-04:00",
+              "sourceAuthority": "organizer",
+              "status": "scheduled"
+            }
+          ],
+          "identity": {
+            "ruleVersion": "occurrence-v1",
+            "reasons": [
+              "native-occurrence",
+              "new-occurrence"
+            ],
+            "fields": {
+              "title": "src-78d176c57e0f767b8102a0a6",
+              "start": "src-78d176c57e0f767b8102a0a6",
+              "end": "src-78d176c57e0f767b8102a0a6",
+              "venue": "src-78d176c57e0f767b8102a0a6",
+              "url": "src-78d176c57e0f767b8102a0a6",
+              "imageUrl": "src-78d176c57e0f767b8102a0a6",
+              "status": "src-78d176c57e0f767b8102a0a6"
+            },
+            "conflicts": {}
+          },
+          "score": 61,
+          "scoring": {
+            "signals": {
+              "funny": 0.1,
+              "distinctive": 0.23,
+              "eclectic": 0.12,
+              "technical_science": 0.98,
+              "artsy": 0.21,
+              "progressive": 0.11,
+              "outdoors": 0.05,
+              "theatre": 0.03,
+              "live_music": 0.02,
+              "live_comedy": 0.02,
+              "farmer_market": 0.02,
+              "sporting": 0.02,
+              "recurring": 0.16,
+              "craft_fair_shopping": 0.02,
+              "religious": 0.02,
+              "large_venue": 0.05,
+              "substance_recovery": 0.01,
+              "popular_music_cover_band": 0.02,
+              "market_or_shop": 0.03,
+              "punk_metal_or_rock": 0.02,
+              "dance": 0.02,
+              "sales_related": 0.26,
+              "children_activity": 0.12,
+              "running": 0.01,
+              "exercise": 0.02,
+              "employment_related": 0.02
+            },
+            "score": 61,
+            "rulesVersion": 2
+          },
+          "localityTier": "regional",
+          "experienceId": "experience:[\"ann arbor\",\"museum of natural history\",\"did an asteroid really kill the dinosaurs\"]",
+          "registration": "Tickets are $9 and available in the museum store on the day of the show.",
+          "bookingUrl": "",
+          "statusEvidence": "Organizer detail reviewed",
+          "editorial": {
+            "state": "verified",
+            "reviewedAt": "2026-12-21T04:31:02.293929-05:00",
+            "expiresAt": "2026-12-22T04:31:02.293929-05:00",
+            "sourceUrl": "https://events.umich.edu/event/105124",
+            "sourceHash": "195a4bcf3c20680c4bc96760745eca68ded0aff56675f12d5d4772512dcf4de7",
+            "inputFacts": {
+              "id": "occ-ed4dc902e6e6688b03196f7c",
+              "url": "https://events.umich.edu/event/105124",
+              "start": "2026-12-22T12:00:00-05:00",
+              "end": "2026-12-22T12:45:00-05:00",
+              "venue": "Museum of Natural History",
+              "city": "Ann Arbor",
+              "price": "Tickets are $9 and available in the museum store on the day of the show.",
+              "status": "scheduled"
+            },
+            "evidence": {
+              "date": "Tue, Dec 22 2026",
+              "time": "12:00pm",
+              "venue": "Museum of Natural History \n                                    - Planetarium & Dome Theater",
+              "admission": "Tickets are $9 and available in the museum store on the day of the show.",
+              "description": "Did a space rock six miles wide slam into the Earth 66 million years ago and wipe out 75 percent of all living species at that time, including the dinosaurs?",
+              "registration": "Tickets are $9 and available in the museum store on the day of the show.",
+              "end": "12:45pm"
+            }
+          },
+          "reviewExpiresAt": "2026-12-22T04:31:02.293929-05:00",
+          "recommendation": {
+            "occurrenceId": "occ-ed4dc902e6e6688b03196f7c",
+            "score": 77,
+            "components": {
+              "taste": 61,
+              "practicality": 12,
+              "novelty": 0,
+              "quality": 4
+            },
+            "reasons": [
+              "technical science +14",
+              "distinctive +6",
+              "Available on selected day +12",
+              "Confirmed/recent source information +4"
+            ],
+            "unknowns": [
+              "Distance unknown"
+            ]
+          }
+        },
+        {
+          "id": "occ-123e3c8f9b74fd264c073c67",
+          "title": "Silent Book Club",
+          "summary": "Join a Silent Book Club for an hour of quiet reading followed by optional discussion. All readers are welcome to this global community event, fostering a relaxed atmosphere for book lovers to connect over their shared passion.",
+          "url": "https://plymouth.librarycalendar.com/event/silent-book-club-32696",
+          "start": "2026-12-22T19:00:00-05:00",
+          "venue": "Plymouth District Library",
+          "city": "Plymouth",
+          "category": "Discussion",
+          "imageUrl": "https://plymouth.librarycalendar.com/sites/default/files/2024-12/SBC%20Logo_1.jpg",
+          "imageAlt": "Silent Book Club",
+          "status": "confirmed",
+          "occurrenceId": "occ-123e3c8f9b74fd264c073c67",
+          "seriesId": "series-193baa8522fb341667738ce0",
+          "sourceUpdatedAt": "2026-11-02T14:11:06-05:00",
+          "lastCheckedAt": "2026-12-21T04:31:02.293929-05:00",
+          "canonicalUrl": "https://plymouth.librarycalendar.com/event/silent-book-club-32696",
+          "venueId": "plymouth district library|plymouth",
+          "timePrecision": "time",
+          "aliases": [
+            "silent-book-club-event-2026-12-22",
+            "src-94e787f0045a667ecef0631f"
+          ],
+          "legacyOccurrenceKeys": [
+            "silent-book-club-event-2026-12-22|2026-12-22T19:00:00-05:00",
+            "src-94e787f0045a667ecef0631f|2026-12-22T19:00:00-05:00"
+          ],
+          "legacySeriesKeys": [
+            "series-193baa8522fb341667738ce0",
+            "series-33f94fd9e25d5667be02d735",
+            "series-a0d5c61ce5aff46e19b04538"
+          ],
+          "sources": [
+            {
+              "sourceRecordId": "src-94e787f0045a667ecef0631f",
+              "sourceId": "plymouth-district-library-events-calendar",
+              "canonicalUrl": "https://plymouth.librarycalendar.com/event/silent-book-club-32696",
+              "observedAt": "2026-11-07T01:38:58-05:00",
+              "sourceUpdatedAt": "2026-11-02T14:11:06-05:00",
+              "sourceAuthority": "organizer",
+              "status": "scheduled"
+            }
+          ],
+          "identity": {
+            "ruleVersion": "occurrence-v1",
+            "reasons": [
+              "new-occurrence"
+            ],
+            "fields": {
+              "title": "src-94e787f0045a667ecef0631f",
+              "start": "src-94e787f0045a667ecef0631f",
+              "end": "src-94e787f0045a667ecef0631f",
+              "venue": "src-94e787f0045a667ecef0631f",
+              "url": "src-94e787f0045a667ecef0631f",
+              "imageUrl": "src-94e787f0045a667ecef0631f",
+              "status": "src-94e787f0045a667ecef0631f"
+            },
+            "conflicts": {}
+          },
+          "score": 58,
+          "scoring": {
+            "signals": {
+              "funny": 0.11,
+              "distinctive": 0.2,
+              "eclectic": 0.13,
+              "technical_science": 0.03,
+              "artsy": 0.31,
+              "progressive": 0.21,
+              "outdoors": 0.02,
+              "theatre": 0.02,
+              "live_music": 0.02,
+              "live_comedy": 0.02,
+              "farmer_market": 0.02,
+              "sporting": 0.01,
+              "recurring": 0.74,
+              "craft_fair_shopping": 0.02,
+              "religious": 0.02,
+              "large_venue": 0.02,
+              "substance_recovery": 0.01,
+              "popular_music_cover_band": 0.02,
+              "market_or_shop": 0.02,
+              "punk_metal_or_rock": 0.02,
+              "dance": 0.01,
+              "sales_related": 0.04,
+              "children_activity": 0.05,
+              "running": 0.01,
+              "exercise": 0.02,
+              "employment_related": 0.01
+            },
+            "score": 58,
+            "rulesVersion": 2
+          },
+          "localityTier": "nearby",
+          "experienceId": "experience:[\"plymouth\",\"plymouth district library\",\"silent book club\"]",
+          "price": "Free",
+          "end": "2026-12-22T20:30:00-05:00",
+          "bookingUrl": "",
+          "statusEvidence": "Organizer detail reviewed",
+          "priceMin": 0,
+          "priceMax": 0,
+          "priceCurrency": "USD",
+          "editorial": {
+            "state": "verified",
+            "reviewedAt": "2026-12-21T04:31:02.293929-05:00",
+            "expiresAt": "2026-12-22T04:31:02.293929-05:00",
+            "sourceUrl": "https://plymouth.librarycalendar.com/event/silent-book-club-32696",
+            "sourceHash": "dd64164c5ae2e4477228ff6e3640d3fa83d47ea4817657bc9cdf70287f88aa86",
+            "inputFacts": {
+              "id": "occ-123e3c8f9b74fd264c073c67",
+              "url": "https://plymouth.librarycalendar.com/event/silent-book-club-32696",
+              "start": "2026-12-22T19:00:00-05:00",
+              "end": "2026-12-22T20:30:00-05:00",
+              "venue": "Plymouth District Library",
+              "city": "Plymouth",
+              "price": null,
+              "status": "scheduled"
+            },
+            "evidence": {
+              "date": "Dec 22 2026",
+              "time": "7:00pm",
+              "venue": "Plymouth District Library",
+              "admission": "Free",
+              "description": "Silent Book Club is a gathering of readers.",
+              "end": "8:30pm"
+            }
+          },
+          "reviewExpiresAt": "2026-12-22T04:31:02.293929-05:00",
+          "recommendation": {
+            "occurrenceId": "occ-123e3c8f9b74fd264c073c67",
+            "score": 77,
+            "components": {
+              "taste": 58,
+              "practicality": 15,
+              "novelty": 0,
+              "quality": 4
+            },
+            "reasons": [
+              "distinctive +5",
+              "artsy +3",
+              "Available on selected day +12",
+              "Nearby locality +3",
+              "Confirmed/recent source information +4"
+            ],
+            "unknowns": [
+              "Distance unknown"
+            ]
+          }
+        }
+      ]
     }
   ]
 }
