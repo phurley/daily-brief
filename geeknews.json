@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-24T11:00:04.033249Z",
-  "editionDate": "2026-12-24",
+  "generatedAt": "2026-12-25T11:10:54.142619Z",
+  "editionDate": "2026-12-25",
   "starshipEstimatedLaunch": {
     "status": "targeted",
     "estimateLabel": "No earlier than September 18, 2026",
@@ -21,12 +21,175 @@
   },
   "stories": [
     {
+      "id": "science-c88849d0e935bfcc",
+      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+      "summary": "The jumping spider species Bagheera kiplingi exhibits a unique dietary niche shift, capable of consuming plant material instead of insects, though it may revert to an insect-based diet if plant sources are unavailable.",
+      "finding": "The jumping spider species Bagheera kiplingi exhibits a unique dietary niche shift, capable of consuming plant material instead of insects, though it may revert to an insect-based diet if plant sources are unavailable.",
+      "significance": "This behavior is rare in nature, as it represents a significant dietary divergence between closely related species, similar to the difference between herbivorous pandas and carnivorous polar bears.",
+      "caveat": "The hypothesis that this dietary shift is driven by a bacterial shift in the spider's gut remains unproven and is currently under investigation.",
+      "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs",
+      "primarySourceUrl": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs",
+      "source": {
+        "name": "Ars Technica Science"
+      },
+      "sourceGroup": "Ars Technica Science",
+      "sourceQuality": 1,
+      "publishedAt": "2026-12-24T18:44:38Z",
+      "firstSeenAt": "2026-12-25T11:10:54.142619Z",
+      "checkedAt": "2026-12-25T11:10:54.142619Z",
+      "verifiedAt": "2026-12-25T11:10:54.142619Z",
+      "evidenceType": "unknown",
+      "topics": [
+        "biology"
+      ],
+      "entities": [
+        "Bagheera kiplingi",
+        "Mark Eastburn",
+        "National Geographic"
+      ],
+      "milestoneStatus": "unknown",
+      "sourceUpdatedAt": "2026-12-24T18:44:38Z"
+    },
+    {
+      "id": "science-b40878557d6c99fe",
+      "title": "Pancreatic cancer research leapt forward in 2026",
+      "summary": "Researchers have developed a drug, daraxonrasib, that inhibits the KRAS protein and nearly doubled survival time in patients with advanced pancreatic cancer. Additionally, two experimental vaccine approaches are being tested to train the immune system to target KRAS-mutated cells.",
+      "finding": "Researchers have developed a drug, daraxonrasib, that inhibits the KRAS protein and nearly doubled survival time in patients with advanced pancreatic cancer. Additionally, two experimental vaccine approaches are being tested to train the immune system to target KRAS-mutated cells.",
+      "significance": "Pancreatic cancer is a highly lethal disease with few treatment options. These developments represent a shift in addressing a protein previously considered undruggable and offer potential new strategies for preventing or treating the disease.",
+      "caveat": "The vaccine research is in early stages, and it is not yet determined if these vaccines can effectively prevent cancer. Furthermore, daraxonrasib can cause severe rashes, and clinical trials are ongoing to optimize its use.",
+      "url": "https://www.sciencenews.org/article/pancreatic-cancer-research-vaccine-daraxonrasib",
+      "primarySourceUrl": "https://www.sciencenews.org/article/pancreatic-cancer-research-vaccine-daraxonrasib",
+      "source": {
+        "name": "Science News"
+      },
+      "sourceGroup": "Science News",
+      "sourceQuality": 1,
+      "publishedAt": "2026-12-24T16:00:00Z",
+      "firstSeenAt": "2026-12-25T11:10:54.142619Z",
+      "checkedAt": "2026-12-25T11:10:54.142619Z",
+      "verifiedAt": "2026-12-25T11:10:54.142619Z",
+      "evidenceType": "peer-reviewed-research",
+      "topics": [
+        "health"
+      ],
+      "entities": [
+        "daraxonrasib",
+        "KRAS",
+        "Neeha Zaidi",
+        "Elizabeth Jaffee",
+        "Vinod Balachandran"
+      ],
+      "milestoneStatus": "unknown",
+      "paperUrl": "https://aacrjournals.org/cancerdiscovery/article-abstract/doi/10.1158/2159-8290.CD-25-2245/787692/First-in-Human-Testing-of-a-Mutant-KRAS-Vaccine?redirectedFrom=fulltext",
+      "sourceUpdatedAt": "2026-12-24T16:00:00Z"
+    },
+    {
+      "id": "science-dd38114b6061c27e",
+      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+      "summary": "Researchers used the OSIRIS-APEX spacecraft to observe Earth as a distant crescent, detecting infrared signatures of sunlight glinting off oceans. These observations indicate that Earth is brighter at high phase angles than standard Lambertian models predict and that infrared brightness increases as the crescent narrows, consistent with ocean glint.",
+      "finding": "Researchers used the OSIRIS-APEX spacecraft to observe Earth as a distant crescent, detecting infrared signatures of sunlight glinting off oceans. These observations indicate that Earth is brighter at high phase angles than standard Lambertian models predict and that infrared brightness increases as the crescent narrows, consistent with ocean glint.",
+      "significance": "Identifying ocean glint in planetary spectra provides a method to detect liquid surface water on distant exoplanets, a key requirement for habitability, which cannot be determined by atmospheric water vapor detection alone.",
+      "caveat": "The study is limited by observations reaching only 115-degree phase angles, whereas glint is expected to be stronger at higher angles. Additionally, the data represent a single season, and current models show discrepancies in the shape of water absorption bands.",
+      "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets",
+      "primarySourceUrl": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets",
+      "source": {
+        "name": "Ars Technica Science"
+      },
+      "sourceGroup": "Ars Technica Science",
+      "sourceQuality": 1,
+      "publishedAt": "2026-12-24T15:00:23Z",
+      "firstSeenAt": "2026-12-25T11:10:54.142619Z",
+      "checkedAt": "2026-12-25T11:10:54.142619Z",
+      "verifiedAt": "2026-12-25T11:10:54.142619Z",
+      "evidenceType": "peer-reviewed-research",
+      "topics": [
+        "astronomy"
+      ],
+      "entities": [
+        "OSIRIS-APEX",
+        "NASA",
+        "Amy Simon",
+        "Goddard Space Flight Center",
+        "Nature"
+      ],
+      "milestoneStatus": "completed",
+      "paperUrl": "https://doi.org/10.1038/s41586-026-11395-6",
+      "sourceUpdatedAt": "2026-12-23T18:52:37Z"
+    },
+    {
+      "id": "science-41679117d1f211ab",
+      "title": "We finally know which neurons trigger the release of breast milk",
+      "summary": "Researchers identified a specific type of neuron in the mammary glands of mice, known as trkB neurons, that express the protein piezo-2 and appear to trigger milk release by sensing mechanical pressure from suckling.",
+      "finding": "Researchers identified a specific type of neuron in the mammary glands of mice, known as trkB neurons, that express the protein piezo-2 and appear to trigger milk release by sensing mechanical pressure from suckling.",
+      "significance": "This discovery provides a potential biological mechanism for lactation, which could eventually lead to new treatments or support for individuals who experience difficulty with breastfeeding.",
+      "caveat": "The findings are based on mouse models, and while researchers hypothesize that similar neurons exist in humans due to structural similarities in mammary glands, this has not yet been confirmed. Additionally, the study suggests other neurons may also contribute to milk release.",
+      "url": "https://www.newscientist.com/article/2606104-we-finally-know-which-neurons-trigger-the-release-of-breast-milk",
+      "primarySourceUrl": "https://www.newscientist.com/article/2606104-we-finally-know-which-neurons-trigger-the-release-of-breast-milk",
+      "source": {
+        "name": "New Scientist"
+      },
+      "sourceGroup": "New Scientist",
+      "sourceQuality": 1,
+      "publishedAt": "2026-12-24T13:00:00Z",
+      "firstSeenAt": "2026-12-25T11:10:54.142619Z",
+      "checkedAt": "2026-12-25T11:10:54.142619Z",
+      "verifiedAt": "2026-12-25T11:10:54.142619Z",
+      "evidenceType": "preprint",
+      "topics": [
+        "neuroscience",
+        "reproduction",
+        "health"
+      ],
+      "entities": [
+        "Briana Nixon",
+        "Columbia University",
+        "trkB neurons",
+        "piezo-2"
+      ],
+      "milestoneStatus": "unknown",
+      "paperUrl": "https://doi.org/10.64898/2026.12.07.771913",
+      "sourceUpdatedAt": "2026-12-24T14:48:42Z"
+    },
+    {
+      "id": "science-caa09bacf175078e",
+      "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+      "summary": "A five-minute conversation with an AI chatbot successfully convinced 29% of study participants to abandon a previously held false belief, with the AI demonstrating higher persuasiveness when participants believed they were interacting with a human expert.",
+      "finding": "A five-minute conversation with an AI chatbot successfully convinced 29% of study participants to abandon a previously held false belief, with the AI demonstrating higher persuasiveness when participants believed they were interacting with a human expert.",
+      "significance": "This research suggests that AI-driven conversations could potentially serve as a tool for addressing political misinformation and reducing the societal impact of false beliefs, provided the perceived credibility of the source is managed.",
+      "caveat": "The study relied on participants' perceptions of the chatbot's identity to influence outcomes, and the researchers noted that the overall effectiveness of AI in correcting misinformation may be limited by the low credibility users often attribute to AI.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+      "primarySourceUrl": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+      "source": {
+        "name": "ScienceDaily"
+      },
+      "sourceGroup": "ScienceDaily",
+      "sourceQuality": 1,
+      "publishedAt": "2026-12-24T11:11:57Z",
+      "firstSeenAt": "2026-12-25T11:10:54.142619Z",
+      "checkedAt": "2026-12-25T11:10:54.142619Z",
+      "verifiedAt": "2026-12-25T11:10:54.142619Z",
+      "evidenceType": "peer-reviewed-research",
+      "topics": [
+        "social-science",
+        "technology"
+      ],
+      "entities": [
+        "Natasha Goel",
+        "ChatGPT",
+        "GPT-4o",
+        "OpenAI",
+        "PNAS Nexus"
+      ],
+      "milestoneStatus": "unknown",
+      "paperUrl": "http://dx.doi.org/10.1093/pnasnexus/pgag399"
+    },
+    {
       "id": "science-964fec8065f90933",
       "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
       "summary": "Astronomers observed the exoplanet DS Tucanae A b losing its atmosphere to its host star, DS Tuc A, through a process of magnetic siphoning where escaping hydrogen gas is captured by the star's magnetic field lines and funneled inward.",
       "finding": "Astronomers observed the exoplanet DS Tucanae A b losing its atmosphere to its host star, DS Tuc A, through a process of magnetic siphoning where escaping hydrogen gas is captured by the star's magnetic field lines and funneled inward.",
       "significance": "This observation provides a rare example of magnetic star-planet interaction, illustrating the extreme environmental pressures young planets face and the role stellar magnetic fields play in the early evolution of planetary systems.",
-      "caveat": "The researchers note that the evaporation rate is an estimate and may decrease as the star ages and becomes less active, and the planet's atmosphere composition changes over time.",
+      "caveat": "The estimated rate of atmospheric loss is a projection, and the actual evaporation rate is expected to decrease as the star ages and becomes less active.",
       "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere",
       "primarySourceUrl": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere",
       "source": {
@@ -36,11 +199,12 @@
       "sourceQuality": 2,
       "publishedAt": "2026-12-24T10:00:00Z",
       "firstSeenAt": "2026-12-24T11:00:04.033249Z",
-      "checkedAt": "2026-12-24T11:00:04.033249Z",
-      "verifiedAt": "2026-12-24T11:00:04.033249Z",
+      "checkedAt": "2026-12-25T11:10:54.142619Z",
+      "verifiedAt": "2026-12-25T11:10:54.142619Z",
       "evidenceType": "peer-reviewed-research",
       "topics": [
-        "astronomy"
+        "astronomy",
+        "physics"
       ],
       "entities": [
         "Hubble Space Telescope",
@@ -50,15 +214,15 @@
       ],
       "milestoneStatus": "unknown",
       "paperUrl": "https://www.nature.com/articles/s41550-026-03038-7",
-      "sourceUpdatedAt": "2026-12-24T10:00:00Z"
+      "sourceUpdatedAt": "2026-12-24T13:22:38Z"
     },
     {
       "id": "science-3867ae8535dc1bcd",
       "title": "We’ll soon find out if banning social media boosts children’s mental health",
-      "summary": "A randomized controlled trial is currently assessing whether restricting social media usage to two hours per day and implementing a 9pm to 7am curfew for children aged 12 to 15 improves their mental health and wellbeing over a six-week period.",
-      "finding": "A randomized controlled trial is currently assessing whether restricting social media usage to two hours per day and implementing a 9pm to 7am curfew for children aged 12 to 15 improves their mental health and wellbeing over a six-week period.",
-      "significance": "The study aims to provide causal evidence regarding the impact of social media on youth mental health, potentially informing global policy decisions and guidance on social media restrictions for minors.",
-      "caveat": "The study is ongoing and results are not yet available; furthermore, the researchers note that restricting social media is a significant change that could potentially have unintended negative effects.",
+      "summary": "A randomized controlled trial is currently assessing whether limiting social media use to two hours per day and implementing a nighttime curfew for children aged 12 to 15 improves their mental health, specifically regarding anxiety and wellbeing.",
+      "finding": "A randomized controlled trial is currently assessing whether limiting social media use to two hours per day and implementing a nighttime curfew for children aged 12 to 15 improves their mental health, specifically regarding anxiety and wellbeing.",
+      "significance": "The study aims to provide causal evidence on the impact of social media on adolescent mental health, which could inform future policy decisions and guidance regarding social media restrictions for minors.",
+      "caveat": "The study is ongoing and results are not yet available. Previous research on this topic has largely relied on correlational evidence, which does not establish cause and effect.",
       "url": "https://www.newscientist.com/article/2602885-well-soon-find-out-if-banning-social-media-boosts-childrens-mental-health",
       "primarySourceUrl": "https://www.newscientist.com/article/2602885-well-soon-find-out-if-banning-social-media-boosts-childrens-mental-health",
       "source": {
@@ -68,8 +232,8 @@
       "sourceQuality": 1,
       "publishedAt": "2026-12-24T08:00:00Z",
       "firstSeenAt": "2026-12-24T11:00:04.033249Z",
-      "checkedAt": "2026-12-24T11:00:04.033249Z",
-      "verifiedAt": "2026-12-24T11:00:04.033249Z",
+      "checkedAt": "2026-12-25T11:10:54.142619Z",
+      "verifiedAt": "2026-12-25T11:10:54.142619Z",
       "evidenceType": "unknown",
       "topics": [
         "health",
@@ -83,6 +247,39 @@
         "Wellcome Trust"
       ],
       "milestoneStatus": "unknown"
+    },
+    {
+      "id": "science-089d575270cd66dc",
+      "title": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
+      "summary": "In mice, age-related changes in gut bacteria trigger inflammation that disrupts vagus nerve signaling to the hippocampus, causing memory decline. Activating the vagus nerve or altering the microbiome reversed these cognitive deficits in older mice.",
+      "finding": "In mice, age-related changes in gut bacteria trigger inflammation that disrupts vagus nerve signaling to the hippocampus, causing memory decline. Activating the vagus nerve or altering the microbiome reversed these cognitive deficits in older mice.",
+      "significance": "This study identifies a potential peripheral mechanism for cognitive aging, suggesting that modulating gut-brain communication could offer a therapeutic strategy to address memory loss in humans.",
+      "caveat": "The findings are based on mouse models; whether this specific gut-brain pathway and the potential for reversal via vagus nerve stimulation apply to human cognitive aging remains to be established.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
+      "primarySourceUrl": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
+      "source": {
+        "name": "ScienceDaily"
+      },
+      "sourceGroup": "ScienceDaily",
+      "sourceQuality": 1,
+      "publishedAt": "2026-12-24T05:33:48Z",
+      "firstSeenAt": "2026-12-25T11:10:54.142619Z",
+      "checkedAt": "2026-12-25T11:10:54.142619Z",
+      "verifiedAt": "2026-12-25T11:10:54.142619Z",
+      "evidenceType": "peer-reviewed-research",
+      "topics": [
+        "biology",
+        "health"
+      ],
+      "entities": [
+        "Stanford Medicine",
+        "Arc Institute",
+        "vagus nerve",
+        "Parabacteroides goldsteinii",
+        "hippocampus"
+      ],
+      "milestoneStatus": "unknown",
+      "paperUrl": "http://dx.doi.org/10.1038/s41586-026-10191-6"
     },
     {
       "id": "science-89d922f849af3cb6",
@@ -120,10 +317,10 @@
     {
       "id": "science-8cc42c49b7f773a0",
       "title": "Hundreds of papers include randomly generated data",
-      "summary": "Researchers identified hundreds of scientific papers containing data that appears to be randomly generated using simple seeds, rather than derived from real-world experiments.",
-      "finding": "Researchers identified hundreds of scientific papers containing data that appears to be randomly generated using simple seeds, rather than derived from real-world experiments.",
-      "significance": "This audit highlights potential issues with data integrity in scientific literature, as some papers present these generated numbers as genuine experimental results, necessitating corrections to the scientific record.",
-      "caveat": "The researchers note that approximately two-thirds of the identified cases are innocent, such as simulations or random jitter added for visualization, and the automated detection methods may produce false positives.",
+      "summary": "Researchers identified hundreds of scientific papers containing data that appears to be randomly generated using simple seeds, such as '42', rather than derived from real-world experiments.",
+      "finding": "Researchers identified hundreds of scientific papers containing data that appears to be randomly generated using simple seeds, such as '42', rather than derived from real-world experiments.",
+      "significance": "This audit highlights potential issues with data integrity in scientific literature, suggesting that some published findings may rely on fabricated or placeholder data, though many instances are innocent errors.",
+      "caveat": "The researchers acknowledge that approximately two-thirds of the identified cases are innocent, such as simulations or random jitter added for visualization, and the automated detection methods may produce false positives.",
       "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data",
       "primarySourceUrl": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data",
       "source": {
@@ -133,8 +330,8 @@
       "sourceQuality": 1,
       "publishedAt": "2026-12-23T17:50:51Z",
       "firstSeenAt": "2026-12-24T11:00:04.033249Z",
-      "checkedAt": "2026-12-24T11:00:04.033249Z",
-      "verifiedAt": "2026-12-24T11:00:04.033249Z",
+      "checkedAt": "2026-12-25T11:10:54.142619Z",
+      "verifiedAt": "2026-12-25T11:10:54.142619Z",
       "evidenceType": "unknown",
       "topics": [
         "technology",
@@ -143,12 +340,111 @@
       "entities": [
         "Dan Elton",
         "Derik Kauffman",
-        "The Metascience Observatory",
         "Blacklight",
+        "The Metascience Observatory",
         "David Baker"
       ],
       "milestoneStatus": "unknown",
       "sourceUpdatedAt": "2026-12-23T18:01:17Z"
+    },
+    {
+      "id": "science-c7592ccca70db9e4",
+      "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+      "summary": "The Curiosity Mars rover has become the longest-operating mission on the Martian surface, surpassing the operational duration of the Opportunity rover by reaching 5,112 Martian days.",
+      "finding": "The Curiosity Mars rover has become the longest-operating mission on the Martian surface, surpassing the operational duration of the Opportunity rover by reaching 5,112 Martian days.",
+      "significance": "This milestone marks a record for sustained robotic exploration on another planet, demonstrating the durability of the rover's systems and the effectiveness of operational strategies used to manage hardware wear over more than a decade.",
+      "caveat": "The source does not specify material limitations; independent verification is not established.",
+      "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission",
+      "primarySourceUrl": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission",
+      "source": {
+        "name": "NASA JPL"
+      },
+      "sourceGroup": "NASA",
+      "sourceQuality": 2,
+      "publishedAt": "2026-12-23T16:02:41Z",
+      "firstSeenAt": "2026-12-25T11:10:54.142619Z",
+      "checkedAt": "2026-12-25T11:10:54.142619Z",
+      "verifiedAt": "2026-12-25T11:10:54.142619Z",
+      "evidenceType": "mission-milestone",
+      "topics": [
+        "astronomy",
+        "technology"
+      ],
+      "entities": [
+        "Curiosity",
+        "Opportunity",
+        "NASA",
+        "Jet Propulsion Laboratory",
+        "Gale Crater"
+      ],
+      "milestoneStatus": "completed",
+      "sourceUpdatedAt": "2026-12-23T16:12:40Z"
+    },
+    {
+      "id": "science-9f4f5976c97a984d",
+      "title": "We loved meeting these 6 species this year",
+      "summary": "Researchers have formally described six new species in 2026, including a tiger cat (Leopardus tilcayo), a large sac fungus (Dianjunus rex), a small octopus (Microeledone galapagensis), a pipefish (Solenostomus snuffleupagus), an African monkey (Colobus congoensis), and four plant bug species (Swiftiephylus).",
+      "finding": "Researchers have formally described six new species in 2026, including a tiger cat (Leopardus tilcayo), a large sac fungus (Dianjunus rex), a small octopus (Microeledone galapagensis), a pipefish (Solenostomus snuffleupagus), an African monkey (Colobus congoensis), and four plant bug species (Swiftiephylus).",
+      "significance": "These discoveries highlight the ongoing diversity of life on Earth and the fact that many species remain unknown to science, even in well-studied regions.",
+      "caveat": "The edibility of the fungus Dianjunus rex is currently unknown, and the monkey Colobus congoensis faces potential threats from hunting and habitat loss.",
+      "url": "https://www.sciencenews.org/article/new-species-discovered-2026-best-2026",
+      "primarySourceUrl": "https://www.sciencenews.org/article/new-species-discovered-2026-best-2026",
+      "source": {
+        "name": "Science News"
+      },
+      "sourceGroup": "Science News",
+      "sourceQuality": 1,
+      "publishedAt": "2026-12-23T16:00:00Z",
+      "firstSeenAt": "2026-12-25T11:10:54.142619Z",
+      "checkedAt": "2026-12-25T11:10:54.142619Z",
+      "verifiedAt": "2026-12-25T11:10:54.142619Z",
+      "evidenceType": "unknown",
+      "topics": [
+        "biology"
+      ],
+      "entities": [
+        "Leopardus tilcayo",
+        "Dianjunus rex",
+        "Microeledone galapagensis",
+        "Solenostomus snuffleupagus",
+        "Colobus congoensis"
+      ],
+      "milestoneStatus": "unknown",
+      "sourceUpdatedAt": "2026-12-23T16:00:00Z"
+    },
+    {
+      "id": "science-67613b4f323ee18f",
+      "title": "Some genes have memories – and we are learning how to manipulate them",
+      "summary": "Researchers have demonstrated that using CRISPR-based epigenome editors to modify H3K27me3 chemical tags on the WRKY memory gene in Arabidopsis plants can alter the gene's transcriptional memory and increase the seedlings' resistance to Pseudomonas bacteria.",
+      "finding": "Researchers have demonstrated that using CRISPR-based epigenome editors to modify H3K27me3 chemical tags on the WRKY memory gene in Arabidopsis plants can alter the gene's transcriptional memory and increase the seedlings' resistance to Pseudomonas bacteria.",
+      "significance": "Manipulating memory genes could potentially enhance crop resilience to environmental stressors like heatwaves or infections, and may offer insights into developing therapies for human conditions involving trained immunity.",
+      "caveat": "The research is limited to plant models and preliminary laboratory experiments; the applicability of these findings to complex human biological systems remains speculative and requires further investigation.",
+      "url": "https://www.newscientist.com/article/2606011-some-genes-have-memories-and-were-learning-how-to-manipulate-them",
+      "primarySourceUrl": "https://www.newscientist.com/article/2606011-some-genes-have-memories-and-were-learning-how-to-manipulate-them",
+      "source": {
+        "name": "New Scientist"
+      },
+      "sourceGroup": "New Scientist",
+      "sourceQuality": 1,
+      "publishedAt": "2026-12-23T14:00:00Z",
+      "firstSeenAt": "2026-12-25T11:10:54.142619Z",
+      "checkedAt": "2026-12-25T11:10:54.142619Z",
+      "verifiedAt": "2026-12-25T11:10:54.142619Z",
+      "evidenceType": "unknown",
+      "topics": [
+        "genetics",
+        "biology",
+        "technology"
+      ],
+      "entities": [
+        "Arabidopsis",
+        "WRKY",
+        "Pseudomonas",
+        "CRISPR",
+        "Jake Harris"
+      ],
+      "milestoneStatus": "unknown",
+      "sourceUpdatedAt": "2026-12-23T17:41:38Z"
     },
     {
       "id": "science-1be875c56352d579",
@@ -166,7 +462,7 @@
       "sourceQuality": 2,
       "publishedAt": "2026-12-23T13:56:16Z",
       "firstSeenAt": "2026-12-24T11:00:04.033249Z",
-      "checkedAt": "2026-12-24T11:00:04.033249Z",
+      "checkedAt": "2026-12-25T11:10:54.142619Z",
       "verifiedAt": "2026-12-24T11:00:04.033249Z",
       "evidenceType": "agency-announcement",
       "topics": [
@@ -249,9 +545,9 @@
     {
       "id": "science-b43c4263ed4f2f83",
       "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
-      "summary": "The Artemis II mission successfully completed a crewed test of the Orion spacecraft's life support, navigation, and communication systems in deep space, traveling farther from Earth than any humans in history.",
-      "finding": "The Artemis II mission successfully completed a crewed test of the Orion spacecraft's life support, navigation, and communication systems in deep space, traveling farther from Earth than any humans in history.",
-      "significance": "This mission verified the readiness of the Orion spacecraft to transport astronauts to the Moon and return them safely, serving as a critical milestone for future lunar exploration and the Artemis program.",
+      "summary": "The Artemis II mission successfully completed a crewed test flight around the Moon, verifying the Orion spacecraft's life support, navigation, and communication systems for future lunar missions.",
+      "finding": "The Artemis II mission successfully completed a crewed test flight around the Moon, verifying the Orion spacecraft's life support, navigation, and communication systems for future lunar missions.",
+      "significance": "This mission represents a critical milestone in human spaceflight, marking the first time astronauts have traveled around the Moon in over 50 years and establishing the readiness of the Orion spacecraft for future lunar landings.",
       "caveat": "The source does not specify material limitations; independent verification is not established.",
       "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars",
       "primarySourceUrl": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars",
@@ -262,8 +558,8 @@
       "sourceQuality": 2,
       "publishedAt": "2026-12-22T20:29:55Z",
       "firstSeenAt": "2026-12-24T11:00:04.033249Z",
-      "checkedAt": "2026-12-24T11:00:04.033249Z",
-      "verifiedAt": "2026-12-24T11:00:04.033249Z",
+      "checkedAt": "2026-12-25T11:10:54.142619Z",
+      "verifiedAt": "2026-12-25T11:10:54.142619Z",
       "evidenceType": "mission-milestone",
       "topics": [
         "astronomy",
@@ -308,6 +604,41 @@
         "Eumetsat"
       ],
       "milestoneStatus": "planned"
+    },
+    {
+      "id": "science-84b950fbed838eb2",
+      "title": "This fish’s cells can be turned into tiny lasers",
+      "summary": "Researchers demonstrated that skin cells from neon tetra fish, when treated with fluorescent dye and stimulated by pulsed laser light, can function as biological microlasers by amplifying light through their natural crystal structures.",
+      "finding": "Researchers demonstrated that skin cells from neon tetra fish, when treated with fluorescent dye and stimulated by pulsed laser light, can function as biological microlasers by amplifying light through their natural crystal structures.",
+      "significance": "This finding suggests that biological structures could potentially replace synthetic materials in optical computing and medical sensing applications, while also providing insight into natural light-manipulation mechanisms.",
+      "caveat": "The study was conducted on tissues from euthanized fish in a laboratory setting, and the researchers used external fluorescent dye to facilitate the lasing effect.",
+      "url": "https://www.sciencenews.org/article/neon-tetra-fish-cells-lasers-light",
+      "primarySourceUrl": "https://www.sciencenews.org/article/neon-tetra-fish-cells-lasers-light",
+      "source": {
+        "name": "Science News"
+      },
+      "sourceGroup": "Science News",
+      "sourceQuality": 1,
+      "publishedAt": "2026-12-22T16:00:00Z",
+      "firstSeenAt": "2026-12-25T11:10:54.142619Z",
+      "checkedAt": "2026-12-25T11:10:54.142619Z",
+      "verifiedAt": "2026-12-25T11:10:54.142619Z",
+      "evidenceType": "peer-reviewed-research",
+      "topics": [
+        "physics",
+        "biology",
+        "technology"
+      ],
+      "entities": [
+        "neon tetra",
+        "Paracheirodon innesi",
+        "Nathan Dawson",
+        "Hengzhou Liu",
+        "Applied Physics Letters Photonics"
+      ],
+      "milestoneStatus": "unknown",
+      "paperUrl": "https://doi.org/10.1063/5.0345833",
+      "sourceUpdatedAt": "2026-12-22T16:00:00Z"
     },
     {
       "id": "science-2e89f005e6ec84e3",
@@ -660,9 +991,9 @@
     {
       "id": "science-1d9b9842e6a17293",
       "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
-      "summary": "Researchers have refuted the exponential time hypothesis (ETH), which previously posited that solving the 3SAT computational problem required exponential time. New algorithms developed with AI assistance demonstrate that 3SAT can be solved in subexponential time.",
-      "finding": "Researchers have refuted the exponential time hypothesis (ETH), which previously posited that solving the 3SAT computational problem required exponential time. New algorithms developed with AI assistance demonstrate that 3SAT can be solved in subexponential time.",
-      "significance": "The refutation of ETH undermines a foundational assumption used to classify the difficulty of numerous computational problems across science and economics. This discovery forces a reevaluation of existing hardness proofs and impacts the security assumptions relied upon by cryptographers.",
+      "summary": "OpenAI and Anthropic have independently refuted the exponential time hypothesis (ETH), which previously posited that solving the 3SAT computational problem required exponential time. The new algorithms demonstrate that 3SAT can be solved in subexponential time.",
+      "finding": "OpenAI and Anthropic have independently refuted the exponential time hypothesis (ETH), which previously posited that solving the 3SAT computational problem required exponential time. The new algorithms demonstrate that 3SAT can be solved in subexponential time.",
+      "significance": "The ETH served as a foundational pillar for understanding the difficulty of numerous computational problems. Its refutation invalidates many established results that relied on the assumption of 3SAT's hardness, forcing a reevaluation of computational complexity and cryptographic security.",
       "caveat": "The source does not specify material limitations; independent verification is not established.",
       "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221",
       "primarySourceUrl": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221",
@@ -673,8 +1004,8 @@
       "sourceQuality": 1,
       "publishedAt": "2026-12-21T16:25:56Z",
       "firstSeenAt": "2026-12-23T11:01:01.693388Z",
-      "checkedAt": "2026-12-23T11:01:01.693388Z",
-      "verifiedAt": "2026-12-23T11:01:01.693388Z",
+      "checkedAt": "2026-12-25T11:10:54.142619Z",
+      "verifiedAt": "2026-12-25T11:10:54.142619Z",
       "evidenceType": "agency-announcement",
       "topics": [
         "computer science",
@@ -683,9 +1014,9 @@
       "entities": [
         "OpenAI",
         "Anthropic",
-        "Ryan Williams",
-        "Russell Impagliazzo",
-        "Virginia Vassilevska Williams"
+        "3SAT",
+        "exponential time hypothesis",
+        "Ryan Williams"
       ],
       "milestoneStatus": "unknown",
       "sourceUpdatedAt": "2026-12-21T17:06:56Z"
@@ -3174,10 +3505,10 @@
     {
       "id": "science-c635a615f115b533",
       "title": "Federal cuts severely disrupted Great Lakes research and monitoring",
-      "summary": "Federal staffing cuts and administrative restrictions implemented in 2025 have disrupted Great Lakes scientific research and monitoring, resulting in the loss of approximately 1,800 positions and creating gaps in data collection, such as reduced monitoring of harmful algal blooms.",
-      "finding": "Federal staffing cuts and administrative restrictions implemented in 2025 have disrupted Great Lakes scientific research and monitoring, resulting in the loss of approximately 1,800 positions and creating gaps in data collection, such as reduced monitoring of harmful algal blooms.",
-      "significance": "These disruptions weaken the binational scientific infrastructure necessary for informed decision-making regarding drinking water safety, ecosystem health, and regional economic stability.",
-      "caveat": "The report is a preliminary accounting based on available evidence and first-person accounts, and the authors note that it is the first comprehensive analysis of these specific impacts.",
+      "summary": "Federal staffing cuts and administrative restrictions implemented in 2025 resulted in the loss of approximately 1,800 positions supporting Great Lakes research, leading to delayed or canceled fieldwork, equipment deployment, and data collection.",
+      "finding": "Federal staffing cuts and administrative restrictions implemented in 2025 resulted in the loss of approximately 1,800 positions supporting Great Lakes research, leading to delayed or canceled fieldwork, equipment deployment, and data collection.",
+      "significance": "These reductions have weakened binational scientific infrastructure, disrupted the career pipeline for scientists, and created data gaps that may hinder the ability of public health officials and water plant operators to monitor threats like harmful algal blooms.",
+      "caveat": "The report is a preliminary accounting based on available evidence, media scans, budget data, and interviews, rather than a final comprehensive assessment.",
       "url": "https://news.umich.edu/federal-cuts-severely-disrupted-great-lakes-research-and-monitoring",
       "primarySourceUrl": "https://news.umich.edu/federal-cuts-severely-disrupted-great-lakes-research-and-monitoring",
       "source": {
@@ -3187,18 +3518,19 @@
       "sourceQuality": 2,
       "publishedAt": "2026-12-09T16:00:00Z",
       "firstSeenAt": "2026-12-12T11:00:59.956045Z",
-      "checkedAt": "2026-12-23T11:01:01.693388Z",
-      "verifiedAt": "2026-12-23T11:01:01.693388Z",
+      "checkedAt": "2026-12-25T11:10:54.142619Z",
+      "verifiedAt": "2026-12-25T11:10:54.142619Z",
       "evidenceType": "agency-announcement",
       "topics": [
         "environment",
-        "science-technology"
+        "social-science"
       ],
       "entities": [
         "University of Michigan Water Center",
         "International Association for Great Lakes Research",
         "NOAA Great Lakes Environmental Research Lab",
-        "LimnoTech"
+        "LimnoTech",
+        "Fred and Barbara Erb Family Foundation"
       ],
       "milestoneStatus": "unknown",
       "paperUrl": "https://graham.umich.edu/project/great-lakes-science-capacity-declines",
@@ -3208,10 +3540,10 @@
     {
       "id": "science-3c3b2ab5fd399a69",
       "title": "‘We’re seeing a lot of things we’ve never seen before’: JWST’s sweeping survey of substellar worlds",
-      "summary": "A survey of the Orion Nebula Cluster using the James Webb Space Telescope identified three exomoon candidates, observed flares on planetary-mass objects, and detected light variability consistent with storms or atmospheric hot spots on young substellar worlds.",
-      "finding": "A survey of the Orion Nebula Cluster using the James Webb Space Telescope identified three exomoon candidates, observed flares on planetary-mass objects, and detected light variability consistent with storms or atmospheric hot spots on young substellar worlds.",
-      "significance": "These observations provide new insights into the formation and evolution of young planets and substellar objects, revealing unexpected behaviors like flaring in low-mass bodies and offering a larger sample size for studying planetary-mass objects.",
-      "caveat": "The exomoon candidates are currently unconfirmed, and the study notes that determining the specific cause of light fluctuations—whether from clouds, storms, temperature inhomogeneities, or circumsubstellar material—was challenging.",
+      "summary": "A survey of the Orion Nebula Cluster using the James Webb Space Telescope identified three candidate exomoons, observed flares on planetary-mass objects, and detected light variability in substellar worlds, potentially indicating storms or atmospheric hot spots.",
+      "finding": "A survey of the Orion Nebula Cluster using the James Webb Space Telescope identified three candidate exomoons, observed flares on planetary-mass objects, and detected light variability in substellar worlds, potentially indicating storms or atmospheric hot spots.",
+      "significance": "These observations provide new insights into the formation and evolution of young planets and substellar objects, suggesting that planetary-mass bodies may exhibit complex behaviors like flaring and hosting moons early in their development.",
+      "caveat": "The exomoon findings are currently candidates and require further confirmation. The study notes that determining the specific cause of light variability was challenging, and the research relies on interpreting light curves from young, distant objects.",
       "url": "https://news.umich.edu/were-seeing-a-lot-of-things-weve-never-seen-before-jwsts-sweeping-survey-of-substellar-worlds-2",
       "primarySourceUrl": "https://news.umich.edu/were-seeing-a-lot-of-things-weve-never-seen-before-jwsts-sweeping-survey-of-substellar-worlds-2",
       "source": {
@@ -3221,8 +3553,8 @@
       "sourceQuality": 2,
       "publishedAt": "2026-12-09T15:00:00Z",
       "firstSeenAt": "2026-12-12T11:00:59.956045Z",
-      "checkedAt": "2026-12-23T11:01:01.693388Z",
-      "verifiedAt": "2026-12-23T11:01:01.693388Z",
+      "checkedAt": "2026-12-25T11:10:54.142619Z",
+      "verifiedAt": "2026-12-25T11:10:54.142619Z",
       "evidenceType": "peer-reviewed-research",
       "topics": [
         "astronomy"
@@ -5496,385 +5828,60 @@
       "milestoneStatus": "unknown",
       "paperUrl": "https://www.mdpi.com/2409-9287/11/5/161",
       "sourceUpdatedAt": "2026-12-07T20:09:54Z"
-    },
-    {
-      "id": "science-ac7a023bab21e3e7",
-      "title": "Podcast: Can CRISPR change the future of food?",
-      "summary": "Researcher Yiping Qi developed a CRISPR-combo system aimed at transforming perennial crops.",
-      "finding": "Researcher Yiping Qi developed a CRISPR-combo system aimed at transforming perennial crops.",
-      "significance": "The technology could impact agricultural genomics and the future development of food crops.",
-      "caveat": "The source does not specify material limitations; independent verification is not established.",
-      "url": "https://www.nsf.gov/news/podcast-can-crispr-change-future-food",
-      "primarySourceUrl": "https://www.nsf.gov/news/podcast-can-crispr-change-future-food",
-      "source": {
-        "name": "NSF"
-      },
-      "sourceGroup": "NSF",
-      "sourceQuality": 2,
-      "publishedAt": "2026-11-30T14:12:32Z",
-      "firstSeenAt": "2026-12-01T11:01:00.854812Z",
-      "checkedAt": "2026-12-03T11:01:01.954046Z",
-      "verifiedAt": "2026-12-01T11:01:00.854812Z",
-      "evidenceType": "agency-announcement",
-      "topics": [
-        "biology",
-        "technology"
-      ],
-      "entities": [
-        "National Science Foundation",
-        "Yiping Qi",
-        "CRISPR"
-      ],
-      "milestoneStatus": "unknown",
-      "sourceUpdatedAt": "2026-11-30T14:12:32Z"
-    },
-    {
-      "id": "science-231cadebbf3f4f90",
-      "title": "Semaglutide could help manage obesity in young children",
-      "summary": "In a Phase III clinical trial of children ages 6 to 11 with obesity, weekly semaglutide injections led to an average BMI decrease of 9.4 percent after two years, compared to an 8.4 percent increase with placebo.",
-      "finding": "In a Phase III clinical trial of children ages 6 to 11 with obesity, weekly semaglutide injections led to an average BMI decrease of 9.4 percent after two years, compared to an 8.4 percent increase with placebo.",
-      "significance": "A third of the treated children no longer met the obesity threshold, indicating semaglutide could provide a viable medical intervention alongside lifestyle changes for younger children.",
-      "caveat": "Participants commonly experienced gastrointestinal issues, half grew at least 3.3 centimeters less than the placebo group, and longer-term studies are needed to evaluate adult health impacts.",
-      "url": "https://www.sciencenews.org/article/semaglutide-obesity-young-children-bmi",
-      "primarySourceUrl": "https://www.sciencenews.org/article/semaglutide-obesity-young-children-bmi",
-      "source": {
-        "name": "Science News"
-      },
-      "sourceGroup": "Science News",
-      "sourceQuality": 1,
-      "publishedAt": "2026-11-30T14:00:00Z",
-      "firstSeenAt": "2026-12-01T11:01:00.854812Z",
-      "checkedAt": "2026-12-01T11:01:00.854812Z",
-      "verifiedAt": "2026-12-01T11:01:00.854812Z",
-      "evidenceType": "peer-reviewed-research",
-      "topics": [
-        "health",
-        "biology"
-      ],
-      "entities": [
-        "semaglutide",
-        "New England Journal of Medicine",
-        "Food and Drug Administration",
-        "Yale School of Medicine",
-        "NYU Langone Health"
-      ],
-      "milestoneStatus": "unknown",
-      "paperUrl": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa2604058?__cf_chl_tk=ZEDvB0I9hgVyS3Jm6XOVEkGcG94NUzPTOke0UnUBbg8-1794857340-1.0.1.1-At4K7PnWqjfVgJPhslXfJDEED98J1pJvtb5NPOyfyn0",
-      "sourceUpdatedAt": "2026-11-30T23:14:08Z"
-    },
-    {
-      "id": "science-936f91c1d11bfb50",
-      "title": "This bullet-stopping metal foam could make cars dramatically safer",
-      "summary": "Computer simulations suggest that composite metal foam (CMF) could significantly enhance automotive safety by reducing crash severity and head injuries in high-speed frontal collisions. CMF front rails, when matched in weight and length to conventional designs, reduced peak deceleration by up to 84% and overall crash severity by up to 94% in simulated 55 mph impacts.",
-      "finding": "Computer simulations suggest that composite metal foam (CMF) could significantly enhance automotive safety by reducing crash severity and head injuries in high-speed frontal collisions. CMF front rails, when matched in weight and length to conventional designs, reduced peak deceleration by up to 84% and overall crash severity by up to 94% in simulated 55 mph impacts.",
-      "significance": "This material could revolutionize automotive safety by absorbing impact energy more effectively without adding weight, potentially making cars dramatically safer for occupants. Additionally, CMF's resistance to heat and fire, combined with its energy absorption, could protect electric vehicle batteries from damage and fire during crashes.",
-      "caveat": "The source does not specify material limitations; independent verification is not established.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm",
-      "primarySourceUrl": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm",
-      "source": {
-        "name": "ScienceDaily"
-      },
-      "sourceGroup": "ScienceDaily",
-      "sourceQuality": 1,
-      "publishedAt": "2026-11-30T12:45:40Z",
-      "firstSeenAt": "2026-12-01T11:01:00.854812Z",
-      "checkedAt": "2026-12-01T11:01:00.854812Z",
-      "verifiedAt": "2026-12-01T11:01:00.854812Z",
-      "evidenceType": "peer-reviewed-research",
-      "topics": [
-        "technology",
-        "physics",
-        "materials-science"
-      ],
-      "entities": [
-        "composite metal foam",
-        "CMF",
-        "North Carolina State University",
-        "Afsaneh Rabiei",
-        "Journal of Composites Science"
-      ],
-      "milestoneStatus": "unknown",
-      "paperUrl": "http://dx.doi.org/10.3390/jcs10090474"
-    },
-    {
-      "id": "science-b7127b46993c3bb3",
-      "title": "600 years of collective happiness research points to one surprisingly simple secret",
-      "summary": "In a synthesis of well-being science, researchers identified personal relationships as one of the most reliable predictors and powerful sources of happiness.",
-      "finding": "In a synthesis of well-being science, researchers identified personal relationships as one of the most reliable predictors and powerful sources of happiness.",
-      "significance": "The findings highlight that lasting well-being is an ongoing process that can be actively cultivated through personal relationships, meaningful activities, and daily habits rather than purely external circumstances.",
-      "caveat": "Estimated contributions of life factors to happiness are theoretical rather than fixed proportions, and some pioneers note that the expanding research field has become fractured.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
-      "primarySourceUrl": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
-      "source": {
-        "name": "ScienceDaily"
-      },
-      "sourceGroup": "ScienceDaily",
-      "sourceQuality": 1,
-      "publishedAt": "2026-11-30T12:25:06Z",
-      "firstSeenAt": "2026-12-01T11:01:00.854812Z",
-      "checkedAt": "2026-12-01T11:01:00.854812Z",
-      "verifiedAt": "2026-12-01T11:01:00.854812Z",
-      "evidenceType": "peer-reviewed-research",
-      "topics": [
-        "social-science"
-      ],
-      "entities": [
-        "Lara Aknin",
-        "Simon Fraser University",
-        "Journal of Happiness Studies",
-        "Harvard University",
-        "National Institute of Statistics and Economic Studies"
-      ],
-      "milestoneStatus": "unknown",
-      "paperUrl": "http://dx.doi.org/10.1007/s10902-026-01092-6"
-    },
-    {
-      "id": "science-c9102bce3d8c2e6d",
-      "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
-      "summary": "Northrop Grumman's Cygnus XL cargo spacecraft launched carrying approximately 11,000 pounds of science experiments, technology demonstrations, and supplies to the International Space Station.",
-      "finding": "Northrop Grumman's Cygnus XL cargo spacecraft launched carrying approximately 11,000 pounds of science experiments, technology demonstrations, and supplies to the International Space Station.",
-      "significance": "The mission delivers experiments to research cancer and osteoarthritis treatments, muscle loss, radiation sensing, and food production for future exploration missions.",
-      "caveat": "The source does not specify material limitations; independent verification is not established.",
-      "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25",
-      "primarySourceUrl": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25",
-      "source": {
-        "name": "NASA"
-      },
-      "sourceGroup": "NASA",
-      "sourceQuality": 2,
-      "publishedAt": "2026-11-29T20:17:39Z",
-      "firstSeenAt": "2026-11-30T11:01:01.157087Z",
-      "checkedAt": "2026-11-30T11:01:01.157087Z",
-      "verifiedAt": "2026-11-30T11:01:01.157087Z",
-      "evidenceType": "mission-milestone",
-      "topics": [
-        "technology"
-      ],
-      "entities": [
-        "NASA",
-        "Northrop Grumman",
-        "Cygnus XL",
-        "International Space Station",
-        "Falcon 9"
-      ],
-      "milestoneStatus": "completed"
-    },
-    {
-      "id": "science-0d8ae52d968ee722",
-      "title": "Early humans collected strange stones 500,000 years ago. Scientists may know why",
-      "summary": "Researchers hypothesize that early humans gathered non-functional objects such as colorful stones and fossils as personal keepsakes up to 500,000 years ago, which may have helped drive the evolution of autobiographical memory.",
-      "finding": "Researchers hypothesize that early humans gathered non-functional objects such as colorful stones and fossils as personal keepsakes up to 500,000 years ago, which may have helped drive the evolution of autobiographical memory.",
-      "significance": "This behavior suggests that collecting keepsakes functioned as external memory aids, shaping social trust, cooperation, and the cognitive development of personal identity.",
-      "caveat": "The proposed link between collected items and memory evolution remains a hypothesis, as archaeological finds cannot prove that every collected object was intentionally kept as a souvenir.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
-      "primarySourceUrl": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
-      "source": {
-        "name": "ScienceDaily"
-      },
-      "sourceGroup": "ScienceDaily",
-      "sourceQuality": 1,
-      "publishedAt": "2026-11-29T13:37:04Z",
-      "firstSeenAt": "2026-11-30T11:01:01.157087Z",
-      "checkedAt": "2026-11-30T11:01:01.157087Z",
-      "verifiedAt": "2026-11-30T11:01:01.157087Z",
-      "evidenceType": "peer-reviewed-research",
-      "topics": [
-        "biology",
-        "social-science"
-      ],
-      "entities": [
-        "Tel Aviv University",
-        "Yoav Ram",
-        "Ran Barkai",
-        "Oxford University",
-        "Qesem Cave"
-      ],
-      "milestoneStatus": "unknown",
-      "paperUrl": "http://dx.doi.org/10.1002/evan.70051"
-    },
-    {
-      "id": "science-ffa32598ef05b967",
-      "title": "Ice at Mars’ north pole is far cleaner than scientists thought",
-      "summary": "Exposed older ice at Mars' north pole is cleaner than previously thought, containing about 3% dust by mass rather than earlier estimates of up to 25%.",
-      "finding": "Exposed older ice at Mars' north pole is cleaner than previously thought, containing about 3% dust by mass rather than earlier estimates of up to 25%.",
-      "significance": "Cleaner ice alters understanding of Martian polar thermal properties and provides better records of the planet's past climate and extreme ice ages.",
-      "caveat": "The source does not specify material limitations; independent verification is not established.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm",
-      "primarySourceUrl": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm",
-      "source": {
-        "name": "ScienceDaily"
-      },
-      "sourceGroup": "ScienceDaily",
-      "sourceQuality": 1,
-      "publishedAt": "2026-11-29T12:55:28Z",
-      "firstSeenAt": "2026-11-30T11:01:01.157087Z",
-      "checkedAt": "2026-11-30T11:01:01.157087Z",
-      "verifiedAt": "2026-11-30T11:01:01.157087Z",
-      "evidenceType": "peer-reviewed-research",
-      "topics": [
-        "astronomy"
-      ],
-      "entities": [
-        "University of Washington",
-        "Aditya Khuller",
-        "Pari Mohan",
-        "Steve Warren",
-        "Mars"
-      ],
-      "milestoneStatus": "unknown",
-      "paperUrl": "http://dx.doi.org/10.1038/s44453-026-00054-9"
-    },
-    {
-      "id": "science-a377fa52c9ffff6f",
-      "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
-      "summary": "Barnard 68 is a nearby dark molecular cloud roughly 500 light-years away and half a light-year across that is likely to collapse and form a new star system.",
-      "finding": "Barnard 68 is a nearby dark molecular cloud roughly 500 light-years away and half a light-year across that is likely to collapse and form a new star system.",
-      "significance": "Molecular clouds create some of the coldest and most isolated environments in the universe, serving as primary locations for star formation.",
-      "caveat": "Scientists do not know precisely how molecular clouds like Barnard 68 initially form.",
-      "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud",
-      "primarySourceUrl": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud",
-      "source": {
-        "name": "NASA"
-      },
-      "sourceGroup": "NASA",
-      "sourceQuality": 2,
-      "publishedAt": "2026-11-29T05:05:00Z",
-      "firstSeenAt": "2026-11-29T11:01:01.667989Z",
-      "checkedAt": "2026-12-01T11:01:00.854812Z",
-      "verifiedAt": "2026-12-01T11:01:00.854812Z",
-      "evidenceType": "explanatory-background",
-      "topics": [
-        "astronomy"
-      ],
-      "entities": [
-        "Barnard 68",
-        "Ophiuchus",
-        "ESO",
-        "NASA",
-        "GSFC"
-      ],
-      "milestoneStatus": "unknown",
-      "sourceUpdatedAt": "2026-11-29T05:05:00Z"
-    },
-    {
-      "id": "science-76d0d9c8bb96f365",
-      "title": "Brain scans reveal that autistic brains are far more diverse than expected",
-      "summary": "Brain imaging during movie viewing shows adults with autism have similar average brain responses to non-autistic adults, but show much higher variability between individuals.",
-      "finding": "Brain imaging during movie viewing shows adults with autism have similar average brain responses to non-autistic adults, but show much higher variability between individuals.",
-      "significance": "Findings indicate understanding autism requires focusing on individual brain differences and subgroups rather than broad group averages, which may help tailor support.",
-      "caveat": "The source does not specify material limitations; independent verification is not established.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261127203622.htm",
-      "primarySourceUrl": "https://www.sciencedaily.com/releases/2026/11/261127203622.htm",
-      "source": {
-        "name": "ScienceDaily"
-      },
-      "sourceGroup": "ScienceDaily",
-      "sourceQuality": 1,
-      "publishedAt": "2026-11-28T23:51:04Z",
-      "firstSeenAt": "2026-11-29T11:01:01.667989Z",
-      "checkedAt": "2026-11-29T11:01:01.667989Z",
-      "verifiedAt": "2026-11-29T11:01:01.667989Z",
-      "evidenceType": "peer-reviewed-research",
-      "topics": [
-        "biology",
-        "health"
-      ],
-      "entities": [
-        "Dorit Kliemann",
-        "James Traer",
-        "University of Iowa",
-        "Indiana University",
-        "Caltech"
-      ],
-      "milestoneStatus": "unknown",
-      "paperUrl": "http://dx.doi.org/10.1523/JNEUROSCI.0055-26.2026"
-    },
-    {
-      "id": "science-606ac8fb55254a3b",
-      "title": "NASA’s NG-25 Mission to Launch Pioneering Space Crops Research",
-      "summary": "NASA is launching new experiments to the International Space Station, including the Ohalo III crop growth chamber prototype and a fluid-handling system for lab-grown brain tissue models.",
-      "finding": "NASA is launching new experiments to the International Space Station, including the Ohalo III crop growth chamber prototype and a fluid-handling system for lab-grown brain tissue models.",
-      "significance": "The experiments aim to inform sustainable food production systems for deep-space habitats and improve understanding of neurological health risks during spaceflight.",
-      "caveat": "The source does not specify material limitations; independent verification is not established.",
-      "url": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research",
-      "primarySourceUrl": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research",
-      "source": {
-        "name": "NASA"
-      },
-      "sourceGroup": "NASA",
-      "sourceQuality": 2,
-      "publishedAt": "2026-11-27T14:22:00Z",
-      "firstSeenAt": "2026-11-28T11:01:00.669630Z",
-      "checkedAt": "2026-11-29T11:01:01.667989Z",
-      "verifiedAt": "2026-11-29T11:01:01.667989Z",
-      "evidenceType": "agency-announcement",
-      "topics": [
-        "biology",
-        "technology",
-        "health"
-      ],
-      "entities": [
-        "NASA",
-        "International Space Station",
-        "Northrop Grumman",
-        "Ohalo III"
-      ],
-      "milestoneStatus": "unknown",
-      "sourceUpdatedAt": "2026-11-28T03:05:44Z"
     }
   ],
   "scienceInterests": [],
   "selection": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "selectedIds": [
       "science-964fec8065f90933",
-      "science-3867ae8535dc1bcd",
-      "science-062b6d16104167e9",
-      "science-8cc42c49b7f773a0",
-      "science-e6a272dddb6384b1",
-      "science-47804791dd5fa5ed"
+      "science-c88849d0e935bfcc",
+      "science-b40878557d6c99fe",
+      "science-41679117d1f211ab",
+      "science-caa09bacf175078e",
+      "science-062b6d16104167e9"
     ],
     "reasons": {
       "science-964fec8065f90933": {
-        "score": 34,
+        "score": 33,
         "source": "NASA",
         "topic": "astronomy",
         "publishedAt": "2026-12-24T10:00:00Z",
         "interestMatch": false
       },
-      "science-3867ae8535dc1bcd": {
-        "score": 32,
-        "source": "New Scientist",
+      "science-c88849d0e935bfcc": {
+        "score": 31,
+        "source": "Ars Technica Science",
+        "topic": "biology",
+        "publishedAt": "2026-12-24T18:44:38Z",
+        "interestMatch": false
+      },
+      "science-b40878557d6c99fe": {
+        "score": 31,
+        "source": "Science News",
         "topic": "health",
-        "publishedAt": "2026-12-24T08:00:00Z",
+        "publishedAt": "2026-12-24T16:00:00Z",
+        "interestMatch": false
+      },
+      "science-41679117d1f211ab": {
+        "score": 31,
+        "source": "New Scientist",
+        "topic": "neuroscience",
+        "publishedAt": "2026-12-24T13:00:00Z",
+        "interestMatch": false
+      },
+      "science-caa09bacf175078e": {
+        "score": 31,
+        "source": "ScienceDaily",
+        "topic": "social-science",
+        "publishedAt": "2026-12-24T11:11:57Z",
         "interestMatch": false
       },
       "science-062b6d16104167e9": {
-        "score": 32,
+        "score": 31,
         "source": "ESA",
         "topic": "earth-science",
         "publishedAt": "2026-12-22T20:00:00Z",
-        "interestMatch": false
-      },
-      "science-8cc42c49b7f773a0": {
-        "score": 31,
-        "source": "Ars Technica Science",
-        "topic": "technology",
-        "publishedAt": "2026-12-23T17:50:51Z",
-        "interestMatch": false
-      },
-      "science-e6a272dddb6384b1": {
-        "score": 30,
-        "source": "Science News",
-        "topic": "psychology",
-        "publishedAt": "2026-12-22T14:00:00Z",
-        "interestMatch": false
-      },
-      "science-47804791dd5fa5ed": {
-        "score": 30,
-        "source": "ScienceDaily",
-        "topic": "biology",
-        "publishedAt": "2026-12-22T11:51:55Z",
         "interestMatch": false
       }
     }
