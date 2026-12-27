@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-26T11:01:01.761223Z",
-  "editionDate": "2026-12-26",
+  "generatedAt": "2026-12-27T11:01:01.059325Z",
+  "editionDate": "2026-12-27",
   "starshipEstimatedLaunch": {
     "status": "targeted",
     "estimateLabel": "No earlier than September 18, 2026",
@@ -21,12 +21,139 @@
   },
   "stories": [
     {
+      "id": "science-ac53e5deb0ed2bcc",
+      "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+      "summary": "The Geminid meteor shower originates from sand-sized particles ejected by the asteroid 3200 Phaethon during its elliptical orbit through the inner Solar System.",
+      "finding": "The Geminid meteor shower originates from sand-sized particles ejected by the asteroid 3200 Phaethon during its elliptical orbit through the inner Solar System.",
+      "significance": "Understanding the origin of meteor showers helps astronomers characterize the composition and orbital history of near-Earth asteroids.",
+      "caveat": "The source does not specify material limitations; independent verification is not established.",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall",
+      "primarySourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall",
+      "source": {
+        "name": "NASA"
+      },
+      "sourceGroup": "NASA",
+      "sourceQuality": 2,
+      "publishedAt": "2026-12-27T05:05:00Z",
+      "firstSeenAt": "2026-12-27T11:01:01.059325Z",
+      "checkedAt": "2026-12-27T11:01:01.059325Z",
+      "verifiedAt": "2026-12-27T11:01:01.059325Z",
+      "evidenceType": "explanatory-background",
+      "topics": [
+        "astronomy"
+      ],
+      "entities": [
+        "Geminid Meteor Shower",
+        "3200 Phaethon",
+        "Solar System",
+        "Gemini"
+      ],
+      "milestoneStatus": "unknown",
+      "sourceUpdatedAt": "2026-12-27T05:05:00Z"
+    },
+    {
+      "id": "science-e5804e63ca0202c8",
+      "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
+      "summary": "A mathematician has released a claimed proof of the generalized Riemann hypothesis generated with the assistance of an AI model, presented as over 17 million lines of code in the Lean formalization software.",
+      "finding": "A mathematician has released a claimed proof of the generalized Riemann hypothesis generated with the assistance of an AI model, presented as over 17 million lines of code in the Lean formalization software.",
+      "significance": "The generalized Riemann hypothesis is a foundational problem in number theory; this AI-assisted approach represents a potential shift in how complex mathematical proofs are developed, verified, and communicated to the scientific community.",
+      "caveat": "The proof is not yet fully understood by humans, and experts note that a Lean formalization alone is not sufficient to definitively confirm the validity of a mathematical proof.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+      "primarySourceUrl": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+      "source": {
+        "name": "ScienceDaily"
+      },
+      "sourceGroup": "ScienceDaily",
+      "sourceQuality": 1,
+      "publishedAt": "2026-12-26T17:47:54Z",
+      "firstSeenAt": "2026-12-27T11:01:01.059325Z",
+      "checkedAt": "2026-12-27T11:01:01.059325Z",
+      "verifiedAt": "2026-12-27T11:01:01.059325Z",
+      "evidenceType": "unknown",
+      "topics": [
+        "mathematics",
+        "technology"
+      ],
+      "entities": [
+        "Levent Alpöge",
+        "Riemann hypothesis",
+        "Anthropic",
+        "Lean"
+      ],
+      "milestoneStatus": "unknown"
+    },
+    {
+      "id": "science-7daf4610eadb4a14",
+      "title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
+      "summary": "Researchers developed a machine learning model that analyzes gut bacteria subspecies in stool samples to detect colorectal cancer with 90% accuracy.",
+      "finding": "Researchers developed a machine learning model that analyzes gut bacteria subspecies in stool samples to detect colorectal cancer with 90% accuracy.",
+      "significance": "This non-invasive method could provide a more accessible and affordable alternative to colonoscopies for early colorectal cancer screening, potentially increasing patient compliance.",
+      "caveat": "The study has not yet determined which specific cancer stages or lesion types the method can reliably identify, and clinical trials are currently being organized to establish these parameters.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "primarySourceUrl": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "source": {
+        "name": "ScienceDaily"
+      },
+      "sourceGroup": "ScienceDaily",
+      "sourceQuality": 1,
+      "publishedAt": "2026-12-26T13:54:53Z",
+      "firstSeenAt": "2026-12-27T11:01:01.059325Z",
+      "checkedAt": "2026-12-27T11:01:01.059325Z",
+      "verifiedAt": "2026-12-27T11:01:01.059325Z",
+      "evidenceType": "peer-reviewed-research",
+      "topics": [
+        "health",
+        "biology",
+        "technology"
+      ],
+      "entities": [
+        "University of Geneva",
+        "Cell Host & Microbe",
+        "Geneva University Hospitals"
+      ],
+      "milestoneStatus": "unknown",
+      "paperUrl": "http://dx.doi.org/10.1016/j.chom.2025.07.015"
+    },
+    {
+      "id": "science-4cffc2734bb0e553",
+      "title": "Scientists discover a surprising reason why your heart can’t heal itself",
+      "summary": "Researchers found that the mechanical activity required for heart muscle contraction actively suppresses the ability of cardiomyocytes to divide and regenerate, representing a fundamental biological trade-off between continuous heart function and tissue repair.",
+      "finding": "Researchers found that the mechanical activity required for heart muscle contraction actively suppresses the ability of cardiomyocytes to divide and regenerate, representing a fundamental biological trade-off between continuous heart function and tissue repair.",
+      "significance": "This discovery identifies a previously unknown mechanism linking muscle contraction, energy metabolism, and cell division, offering potential new therapeutic targets for treating heart failure and damage from heart attacks.",
+      "caveat": "The findings are based on experimental models including human stem cell-derived heart cells and animal models; the researchers note that the discovery is not yet ready for clinical translation into patient treatments.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214215231.htm",
+      "primarySourceUrl": "https://www.sciencedaily.com/releases/2026/12/261214215231.htm",
+      "source": {
+        "name": "ScienceDaily"
+      },
+      "sourceGroup": "ScienceDaily",
+      "sourceQuality": 1,
+      "publishedAt": "2026-12-26T12:50:01Z",
+      "firstSeenAt": "2026-12-27T11:01:01.059325Z",
+      "checkedAt": "2026-12-27T11:01:01.059325Z",
+      "verifiedAt": "2026-12-27T11:01:01.059325Z",
+      "evidenceType": "peer-reviewed-research",
+      "topics": [
+        "health",
+        "biology"
+      ],
+      "entities": [
+        "Centro Nacional de Investigaciones Cardiovasculares Carlos III",
+        "Nature Cardiovascular Research",
+        "Florian Weinberger",
+        "Rajiven Srikantharajah",
+        "Nancy Shehata"
+      ],
+      "milestoneStatus": "unknown",
+      "paperUrl": "http://dx.doi.org/10.1038/s44161-026-00912-5"
+    },
+    {
       "id": "science-c88849d0e935bfcc",
       "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
-      "summary": "The jumping spider species Bagheera kiplingi exhibits a unique dietary niche shift, capable of consuming plant material instead of insects, though it may revert to an insect-based diet if plant sources are unavailable.",
-      "finding": "The jumping spider species Bagheera kiplingi exhibits a unique dietary niche shift, capable of consuming plant material instead of insects, though it may revert to an insect-based diet if plant sources are unavailable.",
+      "summary": "The jumping spider species Bagheera kiplingi exhibits a niche shift in dietary preference, capable of processing plant material instead of insects, though it may revert to an insect-based diet if plant sources are unavailable.",
+      "finding": "The jumping spider species Bagheera kiplingi exhibits a niche shift in dietary preference, capable of processing plant material instead of insects, though it may revert to an insect-based diet if plant sources are unavailable.",
       "significance": "This behavior is rare in nature, as it represents a significant dietary divergence between closely related species, similar to the difference between herbivorous pandas and carnivorous polar bears.",
-      "caveat": "The hypothesis that this dietary shift is driven by a bacterial shift in the spider's gut remains unproven and is currently under investigation.",
+      "caveat": "The hypothesis that this dietary shift is driven by a bacterial shift remains unproven, and researchers are still working toward a definitive conclusion.",
       "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs",
       "primarySourceUrl": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs",
       "source": {
@@ -36,8 +163,8 @@
       "sourceQuality": 1,
       "publishedAt": "2026-12-24T18:44:38Z",
       "firstSeenAt": "2026-12-25T11:10:54.142619Z",
-      "checkedAt": "2026-12-25T11:10:54.142619Z",
-      "verifiedAt": "2026-12-25T11:10:54.142619Z",
+      "checkedAt": "2026-12-27T11:01:01.059325Z",
+      "verifiedAt": "2026-12-27T11:01:01.059325Z",
       "evidenceType": "unknown",
       "topics": [
         "biology"
@@ -84,10 +211,10 @@
     {
       "id": "science-b40878557d6c99fe",
       "title": "Pancreatic cancer research leapt forward in 2026",
-      "summary": "Researchers have developed a drug, daraxonrasib, that inhibits the KRAS protein and nearly doubled survival time in patients with advanced pancreatic cancer. Additionally, two experimental vaccine approaches are being tested to train the immune system to target KRAS-mutated cells.",
-      "finding": "Researchers have developed a drug, daraxonrasib, that inhibits the KRAS protein and nearly doubled survival time in patients with advanced pancreatic cancer. Additionally, two experimental vaccine approaches are being tested to train the immune system to target KRAS-mutated cells.",
-      "significance": "Pancreatic cancer is a highly lethal disease with few treatment options. These developments represent a shift in addressing a protein previously considered undruggable and offer potential new strategies for preventing or treating the disease.",
-      "caveat": "The vaccine research is in early stages, and it is not yet determined if these vaccines can effectively prevent cancer. Furthermore, daraxonrasib can cause severe rashes, and clinical trials are ongoing to optimize its use.",
+      "summary": "A new drug, daraxonrasib, has been approved for advanced pancreatic cancer after demonstrating it could nearly double patient survival time. Additionally, early-stage research into both off-the-shelf and personalized mRNA vaccines shows potential for stimulating immune responses against tumor proteins.",
+      "finding": "A new drug, daraxonrasib, has been approved for advanced pancreatic cancer after demonstrating it could nearly double patient survival time. Additionally, early-stage research into both off-the-shelf and personalized mRNA vaccines shows potential for stimulating immune responses against tumor proteins.",
+      "significance": "These developments offer new treatment avenues for pancreatic cancer, a disease historically characterized by high mortality rates and limited therapeutic options, by targeting previously considered undruggable proteins like KRAS.",
+      "caveat": "The vaccine research is in early stages, and it is not yet determined if these vaccines can effectively prevent cancer. Furthermore, the drug daraxonrasib is associated with severe rash as a side effect.",
       "url": "https://www.sciencenews.org/article/pancreatic-cancer-research-vaccine-daraxonrasib",
       "primarySourceUrl": "https://www.sciencenews.org/article/pancreatic-cancer-research-vaccine-daraxonrasib",
       "source": {
@@ -97,8 +224,8 @@
       "sourceQuality": 1,
       "publishedAt": "2026-12-24T16:00:00Z",
       "firstSeenAt": "2026-12-25T11:10:54.142619Z",
-      "checkedAt": "2026-12-25T11:10:54.142619Z",
-      "verifiedAt": "2026-12-25T11:10:54.142619Z",
+      "checkedAt": "2026-12-27T11:01:01.059325Z",
+      "verifiedAt": "2026-12-27T11:01:01.059325Z",
       "evidenceType": "peer-reviewed-research",
       "topics": [
         "health"
@@ -117,10 +244,10 @@
     {
       "id": "science-dd38114b6061c27e",
       "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-      "summary": "Researchers used the OSIRIS-APEX spacecraft to observe Earth as a distant crescent, detecting infrared signatures of sunlight glinting off oceans. These observations indicate that Earth is brighter at high phase angles than standard Lambertian models predict and that infrared brightness increases as the crescent narrows, consistent with ocean glint.",
-      "finding": "Researchers used the OSIRIS-APEX spacecraft to observe Earth as a distant crescent, detecting infrared signatures of sunlight glinting off oceans. These observations indicate that Earth is brighter at high phase angles than standard Lambertian models predict and that infrared brightness increases as the crescent narrows, consistent with ocean glint.",
-      "significance": "Identifying ocean glint in planetary spectra provides a method to detect liquid surface water on distant exoplanets, a key requirement for habitability, which cannot be determined by atmospheric water vapor detection alone.",
-      "caveat": "The study is limited by observations reaching only 115-degree phase angles, whereas glint is expected to be stronger at higher angles. Additionally, the data represent a single season, and current models show discrepancies in the shape of water absorption bands.",
+      "summary": "Researchers used the OSIRIS-APEX spacecraft to observe Earth as a distant crescent, identifying infrared spectral signatures consistent with sunlight glinting off oceans. These observations indicate that Earth appears brighter at high phase angles than standard Lambertian models predict.",
+      "finding": "Researchers used the OSIRIS-APEX spacecraft to observe Earth as a distant crescent, identifying infrared spectral signatures consistent with sunlight glinting off oceans. These observations indicate that Earth appears brighter at high phase angles than standard Lambertian models predict.",
+      "significance": "Detecting ocean glint is a critical method for identifying liquid water on exoplanets, which is considered a prerequisite for life. Refining these models helps astronomers interpret data from future missions like the Habitable Worlds Observatory.",
+      "caveat": "The study was limited to phase angles up to 115 degrees, missing the higher angles where glint is strongest, and the data represent only a single season near the northern autumn equinox, failing to account for seasonal variations in surface features.",
       "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets",
       "primarySourceUrl": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets",
       "source": {
@@ -130,17 +257,18 @@
       "sourceQuality": 1,
       "publishedAt": "2026-12-24T15:00:23Z",
       "firstSeenAt": "2026-12-25T11:10:54.142619Z",
-      "checkedAt": "2026-12-25T11:10:54.142619Z",
-      "verifiedAt": "2026-12-25T11:10:54.142619Z",
+      "checkedAt": "2026-12-27T11:01:01.059325Z",
+      "verifiedAt": "2026-12-27T11:01:01.059325Z",
       "evidenceType": "peer-reviewed-research",
       "topics": [
-        "astronomy"
+        "astronomy",
+        "technology"
       ],
       "entities": [
         "OSIRIS-APEX",
-        "NASA",
         "Amy Simon",
-        "Goddard Space Flight Center",
+        "NASA",
+        "Habitable Worlds Observatory",
         "Nature"
       ],
       "milestoneStatus": "completed",
@@ -150,10 +278,10 @@
     {
       "id": "science-41679117d1f211ab",
       "title": "We finally know which neurons trigger the release of breast milk",
-      "summary": "Researchers identified a specific type of neuron in the mammary glands of mice, known as trkB neurons, that express the protein piezo-2 and appear to trigger milk release by sensing mechanical pressure from suckling.",
-      "finding": "Researchers identified a specific type of neuron in the mammary glands of mice, known as trkB neurons, that express the protein piezo-2 and appear to trigger milk release by sensing mechanical pressure from suckling.",
-      "significance": "This discovery provides a potential biological mechanism for lactation, which could eventually lead to new treatments or support for individuals who experience difficulty with breastfeeding.",
-      "caveat": "The findings are based on mouse models, and while researchers hypothesize that similar neurons exist in humans due to structural similarities in mammary glands, this has not yet been confirmed. Additionally, the study suggests other neurons may also contribute to milk release.",
+      "summary": "Researchers identified a specific population of trkB neurons in the mammary glands of mice that express the piezo-2 protein and appear to detect suckling pressure to trigger the release of breast milk.",
+      "finding": "Researchers identified a specific population of trkB neurons in the mammary glands of mice that express the piezo-2 protein and appear to detect suckling pressure to trigger the release of breast milk.",
+      "significance": "This discovery provides a potential biological mechanism for lactation, which could eventually inform new treatments or support for individuals who experience difficulty breastfeeding.",
+      "caveat": "The findings are based on mouse models, and while the researchers hypothesize that similar neurons exist in humans, this has not yet been confirmed. Additionally, the mice lacking these neurons still produced some milk, suggesting other mechanisms may also contribute to the process.",
       "url": "https://www.newscientist.com/article/2606104-we-finally-know-which-neurons-trigger-the-release-of-breast-milk",
       "primarySourceUrl": "https://www.newscientist.com/article/2606104-we-finally-know-which-neurons-trigger-the-release-of-breast-milk",
       "source": {
@@ -163,19 +291,20 @@
       "sourceQuality": 1,
       "publishedAt": "2026-12-24T13:00:00Z",
       "firstSeenAt": "2026-12-25T11:10:54.142619Z",
-      "checkedAt": "2026-12-25T11:10:54.142619Z",
-      "verifiedAt": "2026-12-25T11:10:54.142619Z",
+      "checkedAt": "2026-12-27T11:01:01.059325Z",
+      "verifiedAt": "2026-12-27T11:01:01.059325Z",
       "evidenceType": "preprint",
       "topics": [
-        "neuroscience",
-        "reproduction",
-        "health"
+        "biology",
+        "health",
+        "neuroscience"
       ],
       "entities": [
         "Briana Nixon",
         "Columbia University",
-        "trkB neurons",
-        "piezo-2"
+        "University of Colorado Anschutz",
+        "Jenifer Monks",
+        "Ishmail Abdus-Saboor"
       ],
       "milestoneStatus": "unknown",
       "paperUrl": "https://doi.org/10.64898/2026.12.07.771913",
@@ -253,7 +382,7 @@
       "summary": "Astronomers observed the exoplanet DS Tucanae A b losing its atmosphere to its host star, DS Tuc A, through a process of magnetic siphoning where escaping hydrogen gas is captured by the star's magnetic field lines and funneled inward.",
       "finding": "Astronomers observed the exoplanet DS Tucanae A b losing its atmosphere to its host star, DS Tuc A, through a process of magnetic siphoning where escaping hydrogen gas is captured by the star's magnetic field lines and funneled inward.",
       "significance": "This observation provides a rare example of magnetic star-planet interaction, illustrating the extreme environmental pressures young planets face and the role stellar magnetic fields play in the early evolution of planetary systems.",
-      "caveat": "The estimated rate of atmospheric loss is a projection, and the actual evaporation rate is expected to decrease as the star ages and becomes less active.",
+      "caveat": "The researchers estimate the planet's mass loss rate based on models, and they note that this rate is likely to decrease as the star ages and becomes less active.",
       "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere",
       "primarySourceUrl": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere",
       "source": {
@@ -263,12 +392,11 @@
       "sourceQuality": 2,
       "publishedAt": "2026-12-24T10:00:00Z",
       "firstSeenAt": "2026-12-24T11:00:04.033249Z",
-      "checkedAt": "2026-12-25T11:10:54.142619Z",
-      "verifiedAt": "2026-12-25T11:10:54.142619Z",
+      "checkedAt": "2026-12-27T11:01:01.059325Z",
+      "verifiedAt": "2026-12-27T11:01:01.059325Z",
       "evidenceType": "peer-reviewed-research",
       "topics": [
-        "astronomy",
-        "physics"
+        "astronomy"
       ],
       "entities": [
         "Hubble Space Telescope",
@@ -348,10 +476,10 @@
     {
       "id": "science-89d922f849af3cb6",
       "title": "One of the most intricate planetary missions ever stung by its own complexity",
-      "summary": "The BepiColombo spacecraft failed to jettison its conical sunshield after entering orbit around Mercury, which may obstruct certain scientific instruments and increase propellant consumption for the mission.",
-      "finding": "The BepiColombo spacecraft failed to jettison its conical sunshield after entering orbit around Mercury, which may obstruct certain scientific instruments and increase propellant consumption for the mission.",
-      "significance": "The sunshield failure could potentially limit the scientific data collected by the Solar Intensity X-ray and particle Spectrometer and interfere with magnetometer measurements, while also requiring additional fuel to maintain the intended orbit.",
-      "caveat": "The full impact on the mission's scientific operations remains under investigation by engineers, and the extent of the interference with instruments is not yet fully quantified.",
+      "summary": "The BepiColombo spacecraft failed to jettison its protective sunshield after entering orbit around Mercury, which may obstruct certain scientific instruments and increase propellant consumption for the mission.",
+      "finding": "The BepiColombo spacecraft failed to jettison its protective sunshield after entering orbit around Mercury, which may obstruct certain scientific instruments and increase propellant consumption for the mission.",
+      "significance": "The sunshield's retention could interfere with the Solar Intensity X-ray and particle Spectrometer (SIXS) and the magnetometer, while the additional mass requires more fuel to maintain the intended science orbit.",
+      "caveat": "The full impact on the mission's scientific objectives remains under investigation by engineers, and the extent of the interference with specific instruments is not yet fully quantified.",
       "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury",
       "primarySourceUrl": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury",
       "source": {
@@ -361,8 +489,8 @@
       "sourceQuality": 1,
       "publishedAt": "2026-12-23T19:00:10Z",
       "firstSeenAt": "2026-12-24T11:00:04.033249Z",
-      "checkedAt": "2026-12-24T11:00:04.033249Z",
-      "verifiedAt": "2026-12-24T11:00:04.033249Z",
+      "checkedAt": "2026-12-27T11:01:01.059325Z",
+      "verifiedAt": "2026-12-27T11:01:01.059325Z",
       "evidenceType": "agency-announcement",
       "topics": [
         "astronomy",
@@ -370,10 +498,9 @@
       ],
       "entities": [
         "BepiColombo",
-        "Mercury",
         "European Space Agency",
-        "Mercury Planetary Orbiter",
-        "Solar Intensity X-ray and particle Spectrometer"
+        "Mercury",
+        "Mercury Planetary Orbiter"
       ],
       "milestoneStatus": "completed",
       "sourceUpdatedAt": "2026-12-23T19:10:22Z"
@@ -381,10 +508,10 @@
     {
       "id": "science-8cc42c49b7f773a0",
       "title": "Hundreds of papers include randomly generated data",
-      "summary": "Researchers identified hundreds of scientific papers containing data that appears to be randomly generated using simple seeds, such as '42', rather than derived from real-world experiments.",
-      "finding": "Researchers identified hundreds of scientific papers containing data that appears to be randomly generated using simple seeds, such as '42', rather than derived from real-world experiments.",
-      "significance": "This audit highlights potential issues with data integrity in scientific literature, suggesting that some published findings may rely on fabricated or placeholder data, though many instances are innocent errors.",
-      "caveat": "The researchers acknowledge that approximately two-thirds of the identified cases are innocent, such as simulations or random jitter added for visualization, and the automated detection methods may produce false positives.",
+      "summary": "Researchers identified hundreds of scientific papers containing data that appears to be randomly generated using simple seeds, rather than derived from real-world experiments as claimed.",
+      "finding": "Researchers identified hundreds of scientific papers containing data that appears to be randomly generated using simple seeds, rather than derived from real-world experiments as claimed.",
+      "significance": "This audit highlights potential issues with data integrity in scientific literature, suggesting that some published findings may rely on fabricated or erroneously included data, necessitating improved verification processes.",
+      "caveat": "The researchers note that approximately two-thirds of the identified cases are innocent, such as simulations or random jitter added for visualization, and the automated detection methods may produce false positives.",
       "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data",
       "primarySourceUrl": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data",
       "source": {
@@ -394,8 +521,8 @@
       "sourceQuality": 1,
       "publishedAt": "2026-12-23T17:50:51Z",
       "firstSeenAt": "2026-12-24T11:00:04.033249Z",
-      "checkedAt": "2026-12-25T11:10:54.142619Z",
-      "verifiedAt": "2026-12-25T11:10:54.142619Z",
+      "checkedAt": "2026-12-27T11:01:01.059325Z",
+      "verifiedAt": "2026-12-27T11:01:01.059325Z",
       "evidenceType": "unknown",
       "topics": [
         "technology",
@@ -558,7 +685,7 @@
       "sourceQuality": 2,
       "publishedAt": "2026-12-23T13:56:16Z",
       "firstSeenAt": "2026-12-24T11:00:04.033249Z",
-      "checkedAt": "2026-12-25T11:10:54.142619Z",
+      "checkedAt": "2026-12-27T11:01:01.059325Z",
       "verifiedAt": "2026-12-24T11:00:04.033249Z",
       "evidenceType": "agency-announcement",
       "topics": [
@@ -739,8 +866,8 @@
       "title": "This fish’s cells can be turned into tiny lasers",
       "summary": "Researchers demonstrated that skin cells from neon tetra fish, when treated with fluorescent dye and stimulated by pulsed laser light, can function as biological microlasers by amplifying light through their natural crystal structures.",
       "finding": "Researchers demonstrated that skin cells from neon tetra fish, when treated with fluorescent dye and stimulated by pulsed laser light, can function as biological microlasers by amplifying light through their natural crystal structures.",
-      "significance": "This finding suggests that biological structures could potentially replace synthetic materials in optical computing and medical sensing applications, while also providing insight into natural light-manipulation mechanisms.",
-      "caveat": "The study was conducted on tissues from euthanized fish in a laboratory setting, and the researchers used external fluorescent dye to facilitate the lasing effect.",
+      "significance": "This finding suggests that biological structures could potentially replace synthetic materials in medical sensing and optical computing, while also highlighting how natural evolutionary adaptations parallel complex human-engineered technologies.",
+      "caveat": "The study was conducted on tissues from euthanized fish in a laboratory setting, and the researchers relied on a physics model to interpret the light emission patterns as laser-like behavior.",
       "url": "https://www.sciencenews.org/article/neon-tetra-fish-cells-lasers-light",
       "primarySourceUrl": "https://www.sciencenews.org/article/neon-tetra-fish-cells-lasers-light",
       "source": {
@@ -750,8 +877,8 @@
       "sourceQuality": 1,
       "publishedAt": "2026-12-22T16:00:00Z",
       "firstSeenAt": "2026-12-25T11:10:54.142619Z",
-      "checkedAt": "2026-12-25T11:10:54.142619Z",
-      "verifiedAt": "2026-12-25T11:10:54.142619Z",
+      "checkedAt": "2026-12-27T11:01:01.059325Z",
+      "verifiedAt": "2026-12-27T11:01:01.059325Z",
       "evidenceType": "peer-reviewed-research",
       "topics": [
         "physics",
@@ -3636,10 +3763,10 @@
     {
       "id": "science-c635a615f115b533",
       "title": "Federal cuts severely disrupted Great Lakes research and monitoring",
-      "summary": "Federal staffing cuts and administrative restrictions implemented in 2025 resulted in the loss of approximately 1,800 positions supporting Great Lakes research, leading to delayed or canceled fieldwork, equipment deployment, and data collection.",
-      "finding": "Federal staffing cuts and administrative restrictions implemented in 2025 resulted in the loss of approximately 1,800 positions supporting Great Lakes research, leading to delayed or canceled fieldwork, equipment deployment, and data collection.",
-      "significance": "These reductions have weakened binational scientific infrastructure, disrupted the career pipeline for scientists, and created data gaps that may hinder the ability of public health officials and water plant operators to monitor threats like harmful algal blooms.",
-      "caveat": "The report is a preliminary accounting based on available evidence, media scans, budget data, and interviews, rather than a final comprehensive assessment.",
+      "summary": "Federal staffing cuts and administrative restrictions implemented in 2025 resulted in the loss of approximately 1,800 positions supporting Great Lakes research, leading to delayed fieldwork, reduced data collection, and weakened binational scientific infrastructure.",
+      "finding": "Federal staffing cuts and administrative restrictions implemented in 2025 resulted in the loss of approximately 1,800 positions supporting Great Lakes research, leading to delayed fieldwork, reduced data collection, and weakened binational scientific infrastructure.",
+      "significance": "These disruptions threaten long-term monitoring efforts essential for public health, ecosystem protection, and informed decision-making regarding the Great Lakes region.",
+      "caveat": "The report is a preliminary accounting based on available evidence, interviews, and data reviews, rather than a final comprehensive assessment.",
       "url": "https://news.umich.edu/federal-cuts-severely-disrupted-great-lakes-research-and-monitoring",
       "primarySourceUrl": "https://news.umich.edu/federal-cuts-severely-disrupted-great-lakes-research-and-monitoring",
       "source": {
@@ -3649,11 +3776,11 @@
       "sourceQuality": 2,
       "publishedAt": "2026-12-09T16:00:00Z",
       "firstSeenAt": "2026-12-12T11:00:59.956045Z",
-      "checkedAt": "2026-12-25T11:10:54.142619Z",
-      "verifiedAt": "2026-12-25T11:10:54.142619Z",
+      "checkedAt": "2026-12-27T11:01:01.059325Z",
+      "verifiedAt": "2026-12-27T11:01:01.059325Z",
       "evidenceType": "agency-announcement",
       "topics": [
-        "environment",
+        "earth-science",
         "social-science"
       ],
       "entities": [
@@ -3671,10 +3798,10 @@
     {
       "id": "science-3c3b2ab5fd399a69",
       "title": "‘We’re seeing a lot of things we’ve never seen before’: JWST’s sweeping survey of substellar worlds",
-      "summary": "A survey of the Orion Nebula Cluster using the James Webb Space Telescope identified three candidate exomoons, observed flares on planetary-mass objects, and detected light variability in substellar worlds, potentially indicating storms or atmospheric hot spots.",
-      "finding": "A survey of the Orion Nebula Cluster using the James Webb Space Telescope identified three candidate exomoons, observed flares on planetary-mass objects, and detected light variability in substellar worlds, potentially indicating storms or atmospheric hot spots.",
-      "significance": "These observations provide new insights into the formation and evolution of young planets and substellar objects, suggesting that planetary-mass bodies may exhibit complex behaviors like flaring and hosting moons early in their development.",
-      "caveat": "The exomoon findings are currently candidates and require further confirmation. The study notes that determining the specific cause of light variability was challenging, and the research relies on interpreting light curves from young, distant objects.",
+      "summary": "A survey of the Orion Nebula Cluster using the James Webb Space Telescope identified potential exomoon candidates, observed flares on planetary-mass objects, and detected light variability consistent with storms or atmospheric features on young substellar worlds.",
+      "finding": "A survey of the Orion Nebula Cluster using the James Webb Space Telescope identified potential exomoon candidates, observed flares on planetary-mass objects, and detected light variability consistent with storms or atmospheric features on young substellar worlds.",
+      "significance": "These observations provide new insights into the formation and evolution of young planets and substellar objects, suggesting that planetary-mass bodies can exhibit complex behaviors like flaring and hosting moons, which were previously poorly understood.",
+      "caveat": "The exomoon candidates are currently unconfirmed, and the study notes that determining the specific cause of light variability on these objects was challenging, requiring new analytical tools.",
       "url": "https://news.umich.edu/were-seeing-a-lot-of-things-weve-never-seen-before-jwsts-sweeping-survey-of-substellar-worlds-2",
       "primarySourceUrl": "https://news.umich.edu/were-seeing-a-lot-of-things-weve-never-seen-before-jwsts-sweeping-survey-of-substellar-worlds-2",
       "source": {
@@ -3684,8 +3811,8 @@
       "sourceQuality": 2,
       "publishedAt": "2026-12-09T15:00:00Z",
       "firstSeenAt": "2026-12-12T11:00:59.956045Z",
-      "checkedAt": "2026-12-25T11:10:54.142619Z",
-      "verifiedAt": "2026-12-25T11:10:54.142619Z",
+      "checkedAt": "2026-12-27T11:01:01.059325Z",
+      "verifiedAt": "2026-12-27T11:01:01.059325Z",
       "evidenceType": "peer-reviewed-research",
       "topics": [
         "astronomy"
@@ -5701,189 +5828,60 @@
       ],
       "milestoneStatus": "unknown",
       "paperUrl": "http://dx.doi.org/10.1016/j.celrep.2023.112155"
-    },
-    {
-      "id": "science-97ad048332d7c330",
-      "title": "We could keep CO2 locked up by pumping fizzy water underground",
-      "summary": "A pilot trial demonstrated the injection and underground storage of 990 kilograms of carbon dioxide fully dissolved in subsurface water without apparent leakage.",
-      "finding": "A pilot trial demonstrated the injection and underground storage of 990 kilograms of carbon dioxide fully dissolved in subsurface water without apparent leakage.",
-      "significance": "Dissolving CO2 in pumped subsurface water could enable localized, onshore carbon storage in permeable rock without requiring deep offshore drilling or caprocks.",
-      "caveat": "Wells must be drilled below potable water sources to avoid acidification, raising potential costs, and tracking dissolved CO2 remains difficult.",
-      "url": "https://www.newscientist.com/article/2601110-we-could-keep-co2-locked-up-by-pumping-fizzy-water-underground",
-      "primarySourceUrl": "https://www.newscientist.com/article/2601110-we-could-keep-co2-locked-up-by-pumping-fizzy-water-underground",
-      "source": {
-        "name": "New Scientist"
-      },
-      "sourceGroup": "New Scientist",
-      "sourceQuality": 1,
-      "publishedAt": "2026-12-01T11:00:00Z",
-      "firstSeenAt": "2026-12-01T11:01:00.854812Z",
-      "checkedAt": "2026-12-01T11:01:00.854812Z",
-      "verifiedAt": "2026-12-01T11:01:00.854812Z",
-      "evidenceType": "unknown",
-      "topics": [
-        "technology",
-        "earth-science"
-      ],
-      "entities": [
-        "Backwater",
-        "Norway",
-        "SINTEF",
-        "Rory Leslie",
-        "University of Edinburgh"
-      ],
-      "milestoneStatus": "unknown"
-    },
-    {
-      "id": "science-48e1192a2517be33",
-      "title": "November was the first-ever month to breach 2°C warming benchmark",
-      "summary": "Data from Copernicus shows that the global average surface air temperature from November 1 to 29 reached 2.05°C above pre-industrial levels, marking the first month to exceed the 2°C threshold.",
-      "finding": "Data from Copernicus shows that the global average surface air temperature from November 1 to 29 reached 2.05°C above pre-industrial levels, marking the first month to exceed the 2°C threshold.",
-      "significance": "The milestone, driven by greenhouse gas emissions and an intense El Niño, highlights unprecedented global heat anomalies and raises concerns about accelerating climate change and ecosystem stress.",
-      "caveat": "Briefly exceeding the 2°C warming mark does not breach the Paris Agreement target, which is calculated using a long-term average.",
-      "url": "https://www.newscientist.com/article/2601517-november-was-the-first-ever-month-to-breach-2c-warming-benchmark",
-      "primarySourceUrl": "https://www.newscientist.com/article/2601517-november-was-the-first-ever-month-to-breach-2c-warming-benchmark",
-      "source": {
-        "name": "New Scientist"
-      },
-      "sourceGroup": "New Scientist",
-      "sourceQuality": 1,
-      "publishedAt": "2026-12-01T06:00:00Z",
-      "firstSeenAt": "2026-12-01T11:01:00.854812Z",
-      "checkedAt": "2026-12-01T11:01:00.854812Z",
-      "verifiedAt": "2026-12-01T11:01:00.854812Z",
-      "evidenceType": "agency-announcement",
-      "topics": [
-        "earth-science"
-      ],
-      "entities": [
-        "Copernicus",
-        "New Scientist",
-        "University of Melbourne",
-        "Berkeley Earth"
-      ],
-      "milestoneStatus": "unknown",
-      "sourceUpdatedAt": "2026-12-01T10:32:43Z"
-    },
-    {
-      "id": "science-bbf9c5ad957f51bb",
-      "title": "APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact",
-      "summary": "Images from the Hera mission reveal that asteroid Dimorphos has a new flattened region roughly the size of a stadium following the DART impact.",
-      "finding": "Images from the Hera mission reveal that asteroid Dimorphos has a new flattened region roughly the size of a stadium following the DART impact.",
-      "significance": "Studying the impacted structure of Dimorphos helps scientists optimize the design of future planetary defense impactors to deflect hazardous asteroids.",
-      "caveat": "The source does not specify material limitations; independent verification is not established.",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact",
-      "primarySourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact",
-      "source": {
-        "name": "NASA"
-      },
-      "sourceGroup": "NASA",
-      "sourceQuality": 2,
-      "publishedAt": "2026-12-01T05:05:00Z",
-      "firstSeenAt": "2026-12-01T11:01:00.854812Z",
-      "checkedAt": "2026-12-01T11:01:00.854812Z",
-      "verifiedAt": "2026-12-01T11:01:00.854812Z",
-      "evidenceType": "explanatory-background",
-      "topics": [
-        "astronomy",
-        "technology"
-      ],
-      "entities": [
-        "NASA",
-        "DART",
-        "Didymos",
-        "Dimorphos",
-        "ESA"
-      ],
-      "milestoneStatus": "unknown",
-      "sourceUpdatedAt": "2026-12-01T05:05:00Z"
-    },
-    {
-      "id": "science-a0855b21ff0711c9",
-      "title": "AI threat to cryptography revealed as massively impractical",
-      "summary": "An unreleased AI model developed a new theoretical attack algorithm against lattice-based post-quantum cryptography that demonstrates an asymptotic advantage as key sizes grow.",
-      "finding": "An unreleased AI model developed a new theoretical attack algorithm against lattice-based post-quantum cryptography that demonstrates an asymptotic advantage as key sizes grow.",
-      "significance": "The work highlights AI's capability to identify vulnerabilities in mathematical assumptions underpinning cryptographic systems, though it currently does not compromise post-quantum standards.",
-      "caveat": "The algorithm is severely impractical, requiring computational resources so enormous that running it on a quantum computer would take far longer than the age of the universe.",
-      "url": "https://www.newscientist.com/article/2601605-ai-threat-to-cryptography-revealed-as-massively-impractical",
-      "primarySourceUrl": "https://www.newscientist.com/article/2601605-ai-threat-to-cryptography-revealed-as-massively-impractical",
-      "source": {
-        "name": "New Scientist"
-      },
-      "sourceGroup": "New Scientist",
-      "sourceQuality": 1,
-      "publishedAt": "2026-11-30T23:55:57Z",
-      "firstSeenAt": "2026-12-01T11:01:00.854812Z",
-      "checkedAt": "2026-12-01T11:01:00.854812Z",
-      "verifiedAt": "2026-12-01T11:01:00.854812Z",
-      "evidenceType": "unknown",
-      "topics": [
-        "technology",
-        "physics"
-      ],
-      "entities": [
-        "Anthropic",
-        "Claude",
-        "Cryptography Incident Review Group",
-        "CIRG",
-        "NIST"
-      ],
-      "milestoneStatus": "unknown",
-      "sourceUpdatedAt": "2026-12-01T09:45:03Z"
     }
   ],
   "scienceInterests": [],
   "selection": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "selectedIds": [
+      "science-e5804e63ca0202c8",
       "science-964fec8065f90933",
       "science-c88849d0e935bfcc",
-      "science-4efd073787a10b56",
       "science-b40878557d6c99fe",
-      "science-41679117d1f211ab",
-      "science-1d9b9842e6a17293"
+      "science-062b6d16104167e9",
+      "science-67613b4f323ee18f"
     ],
     "reasons": {
+      "science-e5804e63ca0202c8": {
+        "score": 31,
+        "source": "ScienceDaily",
+        "topic": "mathematics",
+        "publishedAt": "2026-12-26T17:47:54Z",
+        "interestMatch": false
+      },
       "science-964fec8065f90933": {
-        "score": 32,
+        "score": 31,
         "source": "NASA",
         "topic": "astronomy",
         "publishedAt": "2026-12-24T10:00:00Z",
         "interestMatch": false
       },
       "science-c88849d0e935bfcc": {
-        "score": 30,
+        "score": 29,
         "source": "Ars Technica Science",
         "topic": "biology",
         "publishedAt": "2026-12-24T18:44:38Z",
         "interestMatch": false
       },
-      "science-4efd073787a10b56": {
-        "score": 30,
-        "source": "ScienceDaily",
-        "topic": "earth-science",
-        "publishedAt": "2026-12-24T17:40:53Z",
-        "interestMatch": false
-      },
       "science-b40878557d6c99fe": {
-        "score": 30,
+        "score": 29,
         "source": "Science News",
         "topic": "health",
         "publishedAt": "2026-12-24T16:00:00Z",
         "interestMatch": false
       },
-      "science-41679117d1f211ab": {
-        "score": 30,
-        "source": "New Scientist",
-        "topic": "neuroscience",
-        "publishedAt": "2026-12-24T13:00:00Z",
+      "science-062b6d16104167e9": {
+        "score": 29,
+        "source": "ESA",
+        "topic": "earth-science",
+        "publishedAt": "2026-12-22T20:00:00Z",
         "interestMatch": false
       },
-      "science-1d9b9842e6a17293": {
-        "score": 27,
-        "source": "Quanta Magazine",
-        "topic": "computer science",
-        "publishedAt": "2026-12-21T16:25:56Z",
+      "science-67613b4f323ee18f": {
+        "score": 28,
+        "source": "New Scientist",
+        "topic": "genetics",
+        "publishedAt": "2026-12-23T14:00:00Z",
         "interestMatch": false
       }
     }
