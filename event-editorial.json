@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-28T03:50:51.574468-05:00",
+  "generatedAt": "2026-12-29T03:13:45.073371-05:00",
   "events": [
     {
       "id": "occ-97d840f5aac6e84ada144a8d",
@@ -22,7 +22,7 @@
       "priceMax": 11.84,
       "priceCurrency": "USD",
       "availability": "InStock",
-      "lastCheckedAt": "2026-12-28T03:50:51.574468-05:00",
+      "lastCheckedAt": "2026-12-29T03:13:45.073371-05:00",
       "canonicalUrl": "https://www.crowdwork.com/e/comedy-l-the-thursday-show-w-the-planet-ant-farm-team?date=2027-01-07T20%3A00%3A00.000-05%3A00",
       "venueId": "black box 2357 caniff hamtramck mi 48212 entrance in the rear|hamtramck",
       "timePrecision": "time",
@@ -104,8 +104,8 @@
       "bookingUrl": "https://www.crowdwork.com/e/comedy-l-the-thursday-show-w-the-planet-ant-farm-team?date=2027-01-07T20:00:00",
       "editorial": {
         "state": "verified",
-        "reviewedAt": "2026-12-28T03:50:51.574468-05:00",
-        "expiresAt": "2026-12-29T03:50:51.574468-05:00",
+        "reviewedAt": "2026-12-29T03:13:45.073371-05:00",
+        "expiresAt": "2026-12-30T03:13:45.073371-05:00",
         "sourceUrl": "https://www.crowdwork.com/e/comedy-l-the-thursday-show-w-the-planet-ant-farm-team?date=2027-01-07T20%3A00%3A00.000-05%3A00",
         "sourceHash": "8197a91d923976afa8b8472d34e5462fcf8ae703a68e2118eb15f8c2575bc1ed",
         "inputFacts": {
@@ -127,7 +127,134 @@
           "registration": "Online sales end 1 (one) hour before the start of a performance. If online sales are closed, there may still be tickets available for purchase at the box office."
         }
       },
-      "reviewExpiresAt": "2026-12-29T03:50:51.574468-05:00"
+      "reviewExpiresAt": "2026-12-30T03:13:45.073371-05:00"
+    },
+    {
+      "id": "occ-a6f09b8e150b1989cb3e75c0",
+      "title": "Super Secret Sauce | An Open Improv Jam",
+      "summary": "Join an open improv jam featuring short-form and long-form comedy. Anyone can sign up to play, with prizes awarded. This event offers a fun and interactive comedy experience for participants and audience members alike.",
+      "url": "https://www.crowdwork.com/e/super-secret-sauce-an-open-improv-jam?date=2026-12-30T19%3A30%3A00.000-05%3A00",
+      "start": "2026-12-30T19:30:00-05:00",
+      "venue": "Go Comedy Improv Theater",
+      "city": "Ferndale",
+      "price": "$6.54",
+      "category": "Comedy",
+      "imageUrl": "https://cdn.fourthwalltickets.com/uploads/event/imgs/20677/super_secret_sauce_post.jpg",
+      "imageAlt": "Super Secret Sauce | An Open Improv Jam",
+      "status": "confirmed",
+      "occurrenceId": "occ-a6f09b8e150b1989cb3e75c0",
+      "seriesId": "series-f3debac801ff44910573b52d",
+      "sourceUpdatedAt": "2026-12-28T01:45:46.709000+00:00",
+      "priceMin": 6.54,
+      "priceMax": 6.54,
+      "priceCurrency": "USD",
+      "availability": "InStock",
+      "lastCheckedAt": "2026-12-29T03:13:45.073371-05:00",
+      "canonicalUrl": "https://www.crowdwork.com/e/super-secret-sauce-an-open-improv-jam?date=2026-12-30T19%3A30%3A00.000-05%3A00",
+      "venueId": "go comedy improv theater|ferndale",
+      "timePrecision": "time",
+      "statusEvidence": "Organizer detail reviewed",
+      "aliases": [
+        "src-4acdb628e870dee8b1067fa0",
+        "super-secret-sauce-an-open-improv-jam-event-2026-12-30"
+      ],
+      "legacyOccurrenceKeys": [
+        "src-4acdb628e870dee8b1067fa0|2026-12-30T19:30:00-05:00",
+        "super-secret-sauce-an-open-improv-jam-event-2026-12-30|2026-12-30T19:30:00-05:00"
+      ],
+      "legacySeriesKeys": [
+        "series-f3debac801ff44910573b52d"
+      ],
+      "sources": [
+        {
+          "sourceRecordId": "src-4acdb628e870dee8b1067fa0",
+          "sourceId": "go-comedy-improv-theater",
+          "canonicalUrl": "https://www.crowdwork.com/e/super-secret-sauce-an-open-improv-jam?date=2026-12-30T19%3A30%3A00.000-05%3A00",
+          "observedAt": "2026-12-28T03:34:26-05:00",
+          "sourceUpdatedAt": "2026-12-28T01:45:46.709000+00:00",
+          "sourceAuthority": "organizer",
+          "status": "scheduled",
+          "statusEvidence": "https://schema.org/EventScheduled"
+        }
+      ],
+      "identity": {
+        "ruleVersion": "occurrence-v1",
+        "reasons": [
+          "new-occurrence"
+        ],
+        "fields": {
+          "title": "src-4acdb628e870dee8b1067fa0",
+          "start": "src-4acdb628e870dee8b1067fa0",
+          "venue": "src-4acdb628e870dee8b1067fa0",
+          "url": "src-4acdb628e870dee8b1067fa0",
+          "status": "src-4acdb628e870dee8b1067fa0",
+          "imageUrl": "src-4acdb628e870dee8b1067fa0"
+        },
+        "conflicts": {}
+      },
+      "score": 91,
+      "scoring": {
+        "signals": {
+          "funny": 0.99,
+          "distinctive": 0.4,
+          "eclectic": 0.14,
+          "technical_science": 0.02,
+          "artsy": 0.97,
+          "progressive": 0.27,
+          "outdoors": 0.02,
+          "theatre": 0.37,
+          "live_music": 0.03,
+          "live_comedy": 0.98,
+          "farmer_market": 0.02,
+          "sporting": 0.02,
+          "recurring": 0.23,
+          "craft_fair_shopping": 0.02,
+          "religious": 0.02,
+          "large_venue": 0.03,
+          "substance_recovery": 0.01,
+          "popular_music_cover_band": 0.02,
+          "market_or_shop": 0.03,
+          "punk_metal_or_rock": 0.02,
+          "dance": 0.02,
+          "sales_related": 0.25,
+          "children_activity": 0.03,
+          "running": 0.01,
+          "exercise": 0.02,
+          "employment_related": 0.02
+        },
+        "score": 91,
+        "rulesVersion": 2
+      },
+      "localityTier": "unknown",
+      "experienceId": "experience:[\"ferndale\",\"go comedy improv theater\",\"super secret sauce an open improv jam\"]",
+      "registration": "Enter your name and email and we'll send you a link to confirm your spot.",
+      "bookingUrl": "https://www.crowdwork.com/e/super-secret-sauce-an-open-improv-jam?date=2026-12-30T19%3A30%3A00.000-05%3A00",
+      "editorial": {
+        "state": "verified",
+        "reviewedAt": "2026-12-29T03:13:45.073371-05:00",
+        "expiresAt": "2026-12-30T03:13:45.073371-05:00",
+        "sourceUrl": "https://www.crowdwork.com/e/super-secret-sauce-an-open-improv-jam?date=2026-12-30T19%3A30%3A00.000-05%3A00",
+        "sourceHash": "b45d21ef3b1479ea7c1024441b2b36da1e7dcf5090e2f0a870f190e8dedb9938",
+        "inputFacts": {
+          "id": "occ-a6f09b8e150b1989cb3e75c0",
+          "url": "https://www.crowdwork.com/e/super-secret-sauce-an-open-improv-jam?date=2026-12-30T19%3A30%3A00.000-05%3A00",
+          "start": "2026-12-30T19:30:00-05:00",
+          "end": null,
+          "venue": "Go Comedy Improv Theater",
+          "city": "Ferndale",
+          "price": "$6.54",
+          "status": "scheduled"
+        },
+        "evidence": {
+          "date": "Dec 30, 2026",
+          "time": "7:30 PM",
+          "venue": "Go Comedy Improv Theater",
+          "admission": "{\"@type\": \"Offer\", \"url\": \"https://www.crowdwork.com/e/super-secret-sauce-an-open-improv-jam?date=2026-12-30T19:30:00\", \"price\": 6.54, \"priceCurrency\": \"USD\", \"availability\": \"https://schema.org/InStock\"}",
+          "description": "Our super secret holiday improv jam! An hour of short form followed by an hour of long form -- anyone can sign up and play! Plus, prizes!",
+          "registration": "Enter your name and email and we'll send you a link to confirm your spot."
+        }
+      },
+      "reviewExpiresAt": "2026-12-30T03:13:45.073371-05:00"
     },
     {
       "id": "occ-ecb1bffa425e83392f694af9",
@@ -149,7 +276,7 @@
       "priceMax": 11.74,
       "priceCurrency": "USD",
       "availability": "InStock",
-      "lastCheckedAt": "2026-12-28T03:50:51.574468-05:00",
+      "lastCheckedAt": "2026-12-29T03:13:45.073371-05:00",
       "canonicalUrl": "https://www.crowdwork.com/e/snow-day-a-26-hour-improv-marathon?date=2027-01-16T20%3A30%3A00.000-05%3A00",
       "venueId": "go comedy improv theater|ferndale",
       "timePrecision": "time",
@@ -232,8 +359,8 @@
       "bookingUrl": "https://www.crowdwork.com/e/snow-day-a-26-hour-improv-marathon?date=2027-01-16T20:30:00",
       "editorial": {
         "state": "verified",
-        "reviewedAt": "2026-12-28T03:50:51.574468-05:00",
-        "expiresAt": "2026-12-29T03:50:51.574468-05:00",
+        "reviewedAt": "2026-12-29T03:13:45.073371-05:00",
+        "expiresAt": "2026-12-30T03:13:45.073371-05:00",
         "sourceUrl": "https://www.crowdwork.com/e/snow-day-a-26-hour-improv-marathon?date=2027-01-16T20%3A30%3A00.000-05%3A00",
         "sourceHash": "a3dabb9d84222e6bb4fec548d5ab5580dc0c9692f8988bd7ed3ae9f151b84b9b",
         "inputFacts": {
@@ -256,134 +383,7 @@
           "end": "12:00 AM"
         }
       },
-      "reviewExpiresAt": "2026-12-29T03:50:51.574468-05:00"
-    },
-    {
-      "id": "occ-a6f09b8e150b1989cb3e75c0",
-      "title": "Super Secret Sauce | An Open Improv Jam",
-      "summary": "Join an open improv jam featuring short-form and long-form comedy. Anyone can sign up to play, with prizes awarded. This event offers a fun and interactive comedy experience for participants and audience members alike.",
-      "url": "https://www.crowdwork.com/e/super-secret-sauce-an-open-improv-jam?date=2026-12-30T19%3A30%3A00.000-05%3A00",
-      "start": "2026-12-30T19:30:00-05:00",
-      "venue": "Go Comedy Improv Theater",
-      "city": "Ferndale",
-      "price": "$6.54",
-      "category": "Comedy",
-      "imageUrl": "https://cdn.fourthwalltickets.com/uploads/event/imgs/20677/super_secret_sauce_post.jpg",
-      "imageAlt": "Super Secret Sauce | An Open Improv Jam",
-      "status": "confirmed",
-      "occurrenceId": "occ-a6f09b8e150b1989cb3e75c0",
-      "seriesId": "series-f3debac801ff44910573b52d",
-      "sourceUpdatedAt": "2026-12-28T01:45:46.709000+00:00",
-      "priceMin": 6.54,
-      "priceMax": 6.54,
-      "priceCurrency": "USD",
-      "availability": "InStock",
-      "lastCheckedAt": "2026-12-28T03:50:51.574468-05:00",
-      "canonicalUrl": "https://www.crowdwork.com/e/super-secret-sauce-an-open-improv-jam?date=2026-12-30T19%3A30%3A00.000-05%3A00",
-      "venueId": "go comedy improv theater|ferndale",
-      "timePrecision": "time",
-      "statusEvidence": "Organizer detail reviewed",
-      "aliases": [
-        "src-4acdb628e870dee8b1067fa0",
-        "super-secret-sauce-an-open-improv-jam-event-2026-12-30"
-      ],
-      "legacyOccurrenceKeys": [
-        "src-4acdb628e870dee8b1067fa0|2026-12-30T19:30:00-05:00",
-        "super-secret-sauce-an-open-improv-jam-event-2026-12-30|2026-12-30T19:30:00-05:00"
-      ],
-      "legacySeriesKeys": [
-        "series-f3debac801ff44910573b52d"
-      ],
-      "sources": [
-        {
-          "sourceRecordId": "src-4acdb628e870dee8b1067fa0",
-          "sourceId": "go-comedy-improv-theater",
-          "canonicalUrl": "https://www.crowdwork.com/e/super-secret-sauce-an-open-improv-jam?date=2026-12-30T19%3A30%3A00.000-05%3A00",
-          "observedAt": "2026-12-28T03:34:26-05:00",
-          "sourceUpdatedAt": "2026-12-28T01:45:46.709000+00:00",
-          "sourceAuthority": "organizer",
-          "status": "scheduled",
-          "statusEvidence": "https://schema.org/EventScheduled"
-        }
-      ],
-      "identity": {
-        "ruleVersion": "occurrence-v1",
-        "reasons": [
-          "new-occurrence"
-        ],
-        "fields": {
-          "title": "src-4acdb628e870dee8b1067fa0",
-          "start": "src-4acdb628e870dee8b1067fa0",
-          "venue": "src-4acdb628e870dee8b1067fa0",
-          "url": "src-4acdb628e870dee8b1067fa0",
-          "status": "src-4acdb628e870dee8b1067fa0",
-          "imageUrl": "src-4acdb628e870dee8b1067fa0"
-        },
-        "conflicts": {}
-      },
-      "score": 91,
-      "scoring": {
-        "signals": {
-          "funny": 0.99,
-          "distinctive": 0.4,
-          "eclectic": 0.14,
-          "technical_science": 0.02,
-          "artsy": 0.97,
-          "progressive": 0.27,
-          "outdoors": 0.02,
-          "theatre": 0.37,
-          "live_music": 0.03,
-          "live_comedy": 0.98,
-          "farmer_market": 0.02,
-          "sporting": 0.02,
-          "recurring": 0.23,
-          "craft_fair_shopping": 0.02,
-          "religious": 0.02,
-          "large_venue": 0.03,
-          "substance_recovery": 0.01,
-          "popular_music_cover_band": 0.02,
-          "market_or_shop": 0.03,
-          "punk_metal_or_rock": 0.02,
-          "dance": 0.02,
-          "sales_related": 0.25,
-          "children_activity": 0.03,
-          "running": 0.01,
-          "exercise": 0.02,
-          "employment_related": 0.02
-        },
-        "score": 91,
-        "rulesVersion": 2
-      },
-      "localityTier": "unknown",
-      "experienceId": "experience:[\"ferndale\",\"go comedy improv theater\",\"super secret sauce an open improv jam\"]",
-      "registration": "Enter your name and email and we'll send you a link to confirm your spot.",
-      "bookingUrl": "https://www.crowdwork.com/e/super-secret-sauce-an-open-improv-jam?date=2026-12-30T19%3A30%3A00.000-05%3A00",
-      "editorial": {
-        "state": "verified",
-        "reviewedAt": "2026-12-28T03:50:51.574468-05:00",
-        "expiresAt": "2026-12-29T03:50:51.574468-05:00",
-        "sourceUrl": "https://www.crowdwork.com/e/super-secret-sauce-an-open-improv-jam?date=2026-12-30T19%3A30%3A00.000-05%3A00",
-        "sourceHash": "b45d21ef3b1479ea7c1024441b2b36da1e7dcf5090e2f0a870f190e8dedb9938",
-        "inputFacts": {
-          "id": "occ-a6f09b8e150b1989cb3e75c0",
-          "url": "https://www.crowdwork.com/e/super-secret-sauce-an-open-improv-jam?date=2026-12-30T19%3A30%3A00.000-05%3A00",
-          "start": "2026-12-30T19:30:00-05:00",
-          "end": null,
-          "venue": "Go Comedy Improv Theater",
-          "city": "Ferndale",
-          "price": "$6.54",
-          "status": "scheduled"
-        },
-        "evidence": {
-          "date": "Dec 30, 2026",
-          "time": "7:30 PM",
-          "venue": "Go Comedy Improv Theater",
-          "admission": "{\"@type\": \"Offer\", \"url\": \"https://www.crowdwork.com/e/super-secret-sauce-an-open-improv-jam?date=2026-12-30T19:30:00\", \"price\": 6.54, \"priceCurrency\": \"USD\", \"availability\": \"https://schema.org/InStock\"}",
-          "description": "Our super secret holiday improv jam! An hour of short form followed by an hour of long form -- anyone can sign up and play! Plus, prizes!",
-          "registration": "Enter your name and email and we'll send you a link to confirm your spot."
-        }
-      },
-      "reviewExpiresAt": "2026-12-29T03:50:51.574468-05:00"
+      "reviewExpiresAt": "2026-12-30T03:13:45.073371-05:00"
     },
     {
       "id": "occ-af28fe3f21705bd677ca7d00",
@@ -402,7 +402,7 @@
       "seriesId": "series-109ca88cfc321d1fda60e8b2",
       "sourceUpdatedAt": "2026-08-01T05:15:25.987000+00:00",
       "priceCurrency": "USD",
-      "lastCheckedAt": "2026-12-28T03:50:51.574468-05:00",
+      "lastCheckedAt": "2026-12-29T03:13:45.073371-05:00",
       "canonicalUrl": "https://www.crowdwork.com/e/super-sauce?date=2027-01-07T21%3A00%3A00.000-05%3A00",
       "venueId": "go comedy improv theater|ferndale",
       "timePrecision": "time",
@@ -486,8 +486,8 @@
       "bookingUrl": "https://www.crowdwork.com/e/super-sauce?date=2027-01-07T21%3A00%3A00.000-05%3A00",
       "editorial": {
         "state": "verified",
-        "reviewedAt": "2026-12-28T03:50:51.574468-05:00",
-        "expiresAt": "2026-12-29T03:50:51.574468-05:00",
+        "reviewedAt": "2026-12-29T03:13:45.073371-05:00",
+        "expiresAt": "2026-12-30T03:13:45.073371-05:00",
         "sourceUrl": "https://www.crowdwork.com/e/super-sauce?date=2027-01-07T21%3A00%3A00.000-05%3A00",
         "sourceHash": "11665dac96d913838ee0649c40d762aa103245e5bea24b7ac83c803e14868947",
         "inputFacts": {
@@ -509,12 +509,12 @@
           "registration": "Sign up during Proving Grounds for your chance to play."
         }
       },
-      "reviewExpiresAt": "2026-12-29T03:50:51.574468-05:00"
+      "reviewExpiresAt": "2026-12-30T03:13:45.073371-05:00"
     },
     {
       "id": "occ-606a6f77569d8f8c3ffe4fa5",
       "title": "Lilith's Big Ol' Golden Show 5th Anniversary celebration",
-      "summary": "Celebrate the 5th anniversary of Lilith's Big Ol' Golden Show with a night of burlesque and vaudeville. This event features a variety of talented performers and aims to be a decadent and unforgettable evening of entertainment.",
+      "summary": "Celebrate the 5th anniversary of Lilith's Big Ol' Golden Show with a night of burlesque and vaudeville. This event features a variety of talented performers and aims to be a decadent and entertaining evening.",
       "url": "https://www.crowdwork.com/e/lilith-s-big-ol-golden-show-5th-anniversary-celebration?date=2027-01-15T20%3A00%3A00.000-05%3A00",
       "start": "2027-01-15T20:00:00-05:00",
       "venue": "Ant Hall - 2320 Caniff Hamtramck, MI 48212",
@@ -530,7 +530,7 @@
       "priceMin": 27.6,
       "priceMax": 27.6,
       "priceCurrency": "USD",
-      "lastCheckedAt": "2026-12-28T03:50:51.574468-05:00",
+      "lastCheckedAt": "2026-12-29T03:13:45.073371-05:00",
       "canonicalUrl": "https://www.crowdwork.com/e/lilith-s-big-ol-golden-show-5th-anniversary-celebration?date=2027-01-15T20%3A00%3A00.000-05%3A00",
       "venueId": "ant hall 2320 caniff hamtramck mi 48212|hamtramck",
       "timePrecision": "time",
@@ -612,8 +612,8 @@
       "bookingUrl": "https://www.crowdwork.com/e/lilith-s-big-ol-golden-show-5th-anniversary-celebration?date=2027-01-15T20%3A00%3A00.000-05%3A00",
       "editorial": {
         "state": "verified",
-        "reviewedAt": "2026-12-28T03:50:51.574468-05:00",
-        "expiresAt": "2026-12-29T03:50:51.574468-05:00",
+        "reviewedAt": "2026-12-29T03:13:45.073371-05:00",
+        "expiresAt": "2026-12-30T03:13:45.073371-05:00",
         "sourceUrl": "https://www.crowdwork.com/e/lilith-s-big-ol-golden-show-5th-anniversary-celebration?date=2027-01-15T20%3A00%3A00.000-05%3A00",
         "sourceHash": "8a71ae1669c245ee3f3e1eea01b80582a7bc0c4b4d931fe4a9d25682276abf27",
         "inputFacts": {
@@ -631,11 +631,11 @@
           "time": "8:00 PM",
           "venue": "Ant Hall - 2320 Caniff Hamtramck, MI 48212",
           "admission": "{\"@type\": \"Offer\", \"url\": \"https://www.crowdwork.com/e/lilith-s-big-ol-golden-show-5th-anniversary-celebration?date=2027-01-15T20:00:00\", \"price\": 27.6, \"priceCurrency\": \"USD\", \"availability\": \"https://schema.org/InStock\"}",
-          "description": "Lilith's Big Ol' Golden Show 5 Year Anniversary",
+          "description": "Lilith is featuring some of the brightest talent to dazzle and entertain- called \"a little burlesque, a little vaudeville, and 100% a celebration of the human body\" (Jaime Moyer) this",
           "registration": "Get Tickets"
         }
       },
-      "reviewExpiresAt": "2026-12-29T03:50:51.574468-05:00"
+      "reviewExpiresAt": "2026-12-30T03:13:45.073371-05:00"
     },
     {
       "id": "occ-e5a65f0d828cd2d5f2f6ec9f",
@@ -656,7 +656,7 @@
       "priceMin": 27.6,
       "priceMax": 27.6,
       "priceCurrency": "USD",
-      "lastCheckedAt": "2026-12-28T03:50:51.574468-05:00",
+      "lastCheckedAt": "2026-12-29T03:13:45.073371-05:00",
       "canonicalUrl": "https://www.crowdwork.com/e/theatre-l-nursery-rhymes-or-murder-crimes?date=2027-01-08T20%3A00%3A00.000-05%3A00",
       "venueId": "black box 2357 caniff hamtramck mi 48212 entrance in the rear|hamtramck",
       "timePrecision": "time",
@@ -745,8 +745,8 @@
       "bookingUrl": "https://www.crowdwork.com/e/theatre-l-nursery-rhymes-or-murder-crimes?date=2027-01-08T20%3A00%3A00.000-05%3A00",
       "editorial": {
         "state": "verified",
-        "reviewedAt": "2026-12-28T03:50:51.574468-05:00",
-        "expiresAt": "2026-12-29T03:50:51.574468-05:00",
+        "reviewedAt": "2026-12-29T03:13:45.073371-05:00",
+        "expiresAt": "2026-12-30T03:13:45.073371-05:00",
         "sourceUrl": "https://www.crowdwork.com/e/theatre-l-nursery-rhymes-or-murder-crimes?date=2027-01-08T20%3A00%3A00.000-05%3A00",
         "sourceHash": "ea33cd060a8730bc54bb98fe8c765f99339864e6c5153699e60bb38df74a41ee",
         "inputFacts": {
@@ -768,7 +768,7 @@
           "registration": "Online sales end 1 (one) hour before the start of a performance. If online sales are closed, there may still be tickets available for purchase at the box office."
         }
       },
-      "reviewExpiresAt": "2026-12-29T03:50:51.574468-05:00"
+      "reviewExpiresAt": "2026-12-30T03:13:45.073371-05:00"
     },
     {
       "id": "occ-1a621da520833e6df10a219c",
@@ -868,11 +868,11 @@
       "end": "2026-12-29T21:30:00-05:00",
       "registration": "Make a Reservation",
       "bookingUrl": "https://resy.com/cities/detroit-mi/venues/cliff-bells?date=2026-12-29&seats=2",
-      "lastCheckedAt": "2026-12-28T03:50:51.574468-05:00",
+      "lastCheckedAt": "2026-12-29T03:13:45.073371-05:00",
       "editorial": {
         "state": "verified",
-        "reviewedAt": "2026-12-28T03:50:51.574468-05:00",
-        "expiresAt": "2026-12-29T03:50:51.574468-05:00",
+        "reviewedAt": "2026-12-29T03:13:45.073371-05:00",
+        "expiresAt": "2026-12-30T03:13:45.073371-05:00",
         "sourceUrl": "https://cliffbells.com/event/joshua-watkins/",
         "sourceHash": "d85c3ec67675208b7eab401381c0a8fd7c341c60eeae1eb986db85c1efb6b3e5",
         "inputFacts": {
@@ -895,26 +895,26 @@
           "end": "9:30 pm"
         }
       },
-      "reviewExpiresAt": "2026-12-29T03:50:51.574468-05:00"
+      "reviewExpiresAt": "2026-12-30T03:13:45.073371-05:00"
     }
   ],
   "rejections": [
     {
-      "id": "occ-7dd42d62b87505b508d52563",
+      "id": "occ-7f93eaeab6cead68218926e9",
       "title": "Model Train Display by ETE",
-      "url": "https://plymouth.librarycalendar.com/event/model-train-display-ete-42031",
+      "url": "https://plymouth.librarycalendar.com/event/model-train-display-ete-42032",
       "reason": "ValueError: Free admission not evidenced",
       "inputFacts": {
-        "id": "occ-7dd42d62b87505b508d52563",
-        "url": "https://plymouth.librarycalendar.com/event/model-train-display-ete-42031",
-        "start": "2026-12-28T10:00:00-05:00",
-        "end": "2026-12-28T20:00:00-05:00",
+        "id": "occ-7f93eaeab6cead68218926e9",
+        "url": "https://plymouth.librarycalendar.com/event/model-train-display-ete-42032",
+        "start": "2026-12-29T10:00:00-05:00",
+        "end": "2026-12-29T20:00:00-05:00",
         "venue": "Plymouth District Library",
         "city": "Plymouth",
         "price": null,
         "status": "scheduled"
       },
-      "retryAt": "2026-12-28T06:50:51.574468-05:00"
+      "retryAt": "2026-12-29T06:13:45.073371-05:00"
     },
     {
       "id": "occ-962ad90b290f0f9f98f38e90",
@@ -931,58 +931,7 @@
         "price": null,
         "status": "scheduled"
       },
-      "retryAt": "2026-12-28T06:50:51.574468-05:00"
-    },
-    {
-      "id": "occ-7f93eaeab6cead68218926e9",
-      "title": "Model Train Display by ETE",
-      "url": "https://plymouth.librarycalendar.com/event/model-train-display-ete-42032",
-      "reason": "ValueError: Free admission not evidenced",
-      "inputFacts": {
-        "id": "occ-7f93eaeab6cead68218926e9",
-        "url": "https://plymouth.librarycalendar.com/event/model-train-display-ete-42032",
-        "start": "2026-12-29T10:00:00-05:00",
-        "end": "2026-12-29T20:00:00-05:00",
-        "venue": "Plymouth District Library",
-        "city": "Plymouth",
-        "price": null,
-        "status": "scheduled"
-      },
-      "retryAt": "2026-12-28T06:50:51.574468-05:00"
-    },
-    {
-      "id": "occ-8f1ecd11296685d21a747a80",
-      "title": "WCEE Exhibition. The Art of Memory, Paintings by Felix Lembersky",
-      "url": "https://events.umich.edu/event/149975",
-      "reason": "ValueError: HTTP 403: https://events.umich.edu/event/149975",
-      "inputFacts": {
-        "id": "occ-8f1ecd11296685d21a747a80",
-        "url": "https://events.umich.edu/event/149975",
-        "start": "2026-12-28T08:00:00-05:00",
-        "end": "2026-12-28T17:00:00-05:00",
-        "venue": "Weiser Hall",
-        "city": "Ann Arbor",
-        "price": null,
-        "status": "scheduled"
-      },
-      "retryAt": "2026-12-28T06:50:51.574468-05:00"
-    },
-    {
-      "id": "occ-07c7fd0c943ace656151b359",
-      "title": "20 Years of MOCAD: A Practice of Multiplicity — Part I",
-      "url": "https://mocadetroit.org/exhibition/20-years-of-mocad-a-practice-of-multiplicity-part-i/",
-      "reason": "ValueError: description quote not present in organizer evidence",
-      "inputFacts": {
-        "id": "occ-07c7fd0c943ace656151b359",
-        "url": "https://mocadetroit.org/exhibition/20-years-of-mocad-a-practice-of-multiplicity-part-i/",
-        "start": "2026-09-09T00:00:00-04:00",
-        "end": "2027-03-21T00:00:00-04:00",
-        "venue": "MOCAD",
-        "city": "Detroit",
-        "price": null,
-        "status": "scheduled"
-      },
-      "retryAt": "2026-12-28T06:50:51.574468-05:00"
+      "retryAt": "2026-12-29T06:13:45.073371-05:00"
     },
     {
       "id": "occ-ad4a6f0b48da6661b417c611",
@@ -999,41 +948,41 @@
         "price": null,
         "status": "scheduled"
       },
-      "retryAt": "2026-12-28T06:50:51.574468-05:00"
+      "retryAt": "2026-12-29T06:13:45.073371-05:00"
     },
     {
-      "id": "occ-070581cee03fcb0db07d6dec",
-      "title": "Black Birth Joy",
-      "url": "https://events.umich.edu/event/153178",
-      "reason": "ValueError: time quote not present in organizer evidence",
+      "id": "occ-07c7fd0c943ace656151b359",
+      "title": "20 Years of MOCAD: A Practice of Multiplicity — Part I",
+      "url": "https://mocadetroit.org/exhibition/20-years-of-mocad-a-practice-of-multiplicity-part-i/",
+      "reason": "ValueError: description quote not present in organizer evidence",
       "inputFacts": {
-        "id": "occ-070581cee03fcb0db07d6dec",
-        "url": "https://events.umich.edu/event/153178",
-        "start": "2026-12-28T09:00:00-05:00",
-        "end": "2026-12-28T17:00:00-05:00",
-        "venue": "Lane Hall",
-        "city": "Ann Arbor",
-        "price": "Free",
-        "status": "scheduled"
-      },
-      "retryAt": "2026-12-28T06:50:51.574468-05:00"
-    },
-    {
-      "id": "occ-26b8fb1844c5325a98506f4c",
-      "title": "Model Train Display by ETE",
-      "url": "https://plymouth.librarycalendar.com/event/model-train-display-ete-40651",
-      "reason": "ValueError: HTTP 404: https://plymouth.librarycalendar.com/event/model-train-display-ete-40651",
-      "inputFacts": {
-        "id": "occ-26b8fb1844c5325a98506f4c",
-        "url": "https://plymouth.librarycalendar.com/event/model-train-display-ete-40651",
-        "start": "2026-12-26T00:00:00-05:00",
-        "end": "2026-12-29T00:00:00-05:00",
-        "venue": "Plymouth District Library",
-        "city": "Plymouth",
+        "id": "occ-07c7fd0c943ace656151b359",
+        "url": "https://mocadetroit.org/exhibition/20-years-of-mocad-a-practice-of-multiplicity-part-i/",
+        "start": "2026-09-09T00:00:00-04:00",
+        "end": "2027-03-21T00:00:00-04:00",
+        "venue": "MOCAD",
+        "city": "Detroit",
         "price": null,
         "status": "scheduled"
       },
-      "retryAt": "2026-12-28T06:50:51.574468-05:00"
+      "retryAt": "2026-12-29T06:13:45.073371-05:00"
+    },
+    {
+      "id": "occ-6c6268296cd3d51bb5eab89b",
+      "title": "Drag Queen Trivia SCHITT'S CREEK Edition",
+      "url": "https://events.five15.net/event/drag-queen-trivia/drag-queen-trivia-schitts-creek-edition-2",
+      "reason": "ValueError: End time lacks matching evidence",
+      "inputFacts": {
+        "id": "occ-6c6268296cd3d51bb5eab89b",
+        "url": "https://events.five15.net/event/drag-queen-trivia/drag-queen-trivia-schitts-creek-edition-2",
+        "start": "2026-12-30T19:00:00-05:00",
+        "end": null,
+        "venue": "Five15",
+        "city": "Royal Oak",
+        "price": "$5",
+        "status": "scheduled"
+      },
+      "retryAt": "2026-12-29T06:13:45.073371-05:00"
     },
     {
       "id": "occ-a8d4071cc810890cac693d48",
@@ -1050,30 +999,13 @@
         "price": "Tickets are $9 and are available in the museum store on the day of the show.",
         "status": "scheduled"
       },
-      "retryAt": "2026-12-28T06:50:51.574468-05:00"
-    },
-    {
-      "id": "occ-46dc6072f81e9223287b0354",
-      "title": "Kwanzaa | Celebrating 60 Years of History, Legacy, and Culture",
-      "url": "https://www.thewright.org/events/kwanzaa-celebrating-60-years-history-legacy-and-culture",
-      "reason": "ValueError: description quote not present in organizer evidence",
-      "inputFacts": {
-        "id": "occ-46dc6072f81e9223287b0354",
-        "url": "https://www.thewright.org/events/kwanzaa-celebrating-60-years-history-legacy-and-culture",
-        "start": "2026-12-28T00:00:00-05:00",
-        "end": null,
-        "venue": "Charles H. Wright Museum of African American History",
-        "city": "Detroit",
-        "price": null,
-        "status": "scheduled"
-      },
-      "retryAt": "2026-12-28T06:50:51.574468-05:00"
+      "retryAt": "2026-12-29T06:13:45.073371-05:00"
     },
     {
       "id": "occ-1394dbcda2f12c19a9ef5d3d",
       "title": "Georgia O’Keeffe: Architecture",
       "url": "https://dia.org/events/exhibitions/georgia-okeeffe-architecture",
-      "reason": "ValueError: Occurrence outside actionable window",
+      "reason": "ValueError: time quote not present in organizer evidence",
       "inputFacts": {
         "id": "occ-1394dbcda2f12c19a9ef5d3d",
         "url": "https://dia.org/events/exhibitions/georgia-okeeffe-architecture",
@@ -1084,7 +1016,24 @@
         "price": null,
         "status": "scheduled"
       },
-      "retryAt": "2026-12-28T06:50:51.574468-05:00"
+      "retryAt": "2026-12-29T06:13:45.073371-05:00"
+    },
+    {
+      "id": "occ-ed0a2cd58d5be85a126ef86b",
+      "title": "Choir: The Theology of Preservation",
+      "url": "https://mocadetroit.org/event/choir-the-theology-of-preservation/",
+      "reason": "ValueError: description quote not present in organizer evidence",
+      "inputFacts": {
+        "id": "occ-ed0a2cd58d5be85a126ef86b",
+        "url": "https://mocadetroit.org/event/choir-the-theology-of-preservation/",
+        "start": "2026-12-30T12:00:00-05:00",
+        "end": "2026-12-30T14:00:00-05:00",
+        "venue": "Museum of Contemporary Art Detroit (MOCAD)",
+        "city": "Detroit",
+        "price": null,
+        "status": "scheduled"
+      },
+      "retryAt": "2026-12-29T06:13:45.073371-05:00"
     },
     {
       "id": "occ-c3dd31ac9965a05d09408cef",
@@ -1101,24 +1050,7 @@
         "price": "Tickets are $9 and are available in the museum store on the day of the show.",
         "status": "scheduled"
       },
-      "retryAt": "2026-12-28T06:50:51.574468-05:00"
-    },
-    {
-      "id": "occ-7774746b995f337bba84b30a",
-      "title": "ABC Playdate (ages 0-5)",
-      "url": "https://cantonpl.librarycalendar.com/event/abc-playdate-ages-0-5-7829",
-      "reason": "ValueError: Free admission not evidenced",
-      "inputFacts": {
-        "id": "occ-7774746b995f337bba84b30a",
-        "url": "https://cantonpl.librarycalendar.com/event/abc-playdate-ages-0-5-7829",
-        "start": "2026-12-28T10:00:00-05:00",
-        "end": "2026-12-28T11:00:00-05:00",
-        "venue": "Canton Public Library",
-        "city": "Canton",
-        "price": null,
-        "status": "scheduled"
-      },
-      "retryAt": "2026-12-28T06:50:51.574468-05:00"
+      "retryAt": "2026-12-29T06:13:45.073371-05:00"
     },
     {
       "id": "occ-e8f9e4784645e34676c5c428",
@@ -1135,24 +1067,24 @@
         "price": "Free for Tri-County residents; $20 for adults, $10 for youth (standard exhibition tickets)",
         "status": "scheduled"
       },
-      "retryAt": "2026-12-28T06:50:51.574468-05:00"
+      "retryAt": "2026-12-29T06:13:45.073371-05:00"
     },
     {
-      "id": "occ-e22ee75a661a5365dfa63bd9",
-      "title": "Babytime (Ages 6-24 Months)",
-      "url": "https://plymouth.librarycalendar.com/event/babytime-ages-6-24-months-30288",
-      "reason": "ValueError: Free admission not evidenced",
+      "id": "occ-fbc7db0955c455679f2d91eb",
+      "title": "Comedy Jamm Open Mic",
+      "url": "https://www.etix.com/ticket/e/1040203/cjom-ann-arbor-ann-arbor-comedy-showcase",
+      "reason": "ValueError: HTTP 202: https://www.etix.com/ticket/e/1040203/cjom-ann-arbor-ann-arbor-comedy-showcase",
       "inputFacts": {
-        "id": "occ-e22ee75a661a5365dfa63bd9",
-        "url": "https://plymouth.librarycalendar.com/event/babytime-ages-6-24-months-30288",
-        "start": "2026-12-28T10:30:00-05:00",
-        "end": "2026-12-28T11:15:00-05:00",
-        "venue": "Plymouth District Library",
-        "city": "Plymouth",
+        "id": "occ-fbc7db0955c455679f2d91eb",
+        "url": "https://www.etix.com/ticket/e/1040203/cjom-ann-arbor-ann-arbor-comedy-showcase",
+        "start": "2026-12-30T00:00:00-05:00",
+        "end": null,
+        "venue": "Ann Arbor Comedy Showcase",
+        "city": "Ann Arbor",
         "price": null,
         "status": "scheduled"
       },
-      "retryAt": "2026-12-28T06:50:51.574468-05:00"
+      "retryAt": "2026-12-29T06:13:45.073371-05:00"
     },
     {
       "id": "occ-0192c3ea967dd4d08d6e9b17",
@@ -1169,7 +1101,24 @@
         "price": null,
         "status": "scheduled"
       },
-      "retryAt": "2026-12-28T06:50:51.574468-05:00"
+      "retryAt": "2026-12-29T06:13:45.073371-05:00"
+    },
+    {
+      "id": "occ-2112b954587dcc47a2bef867",
+      "title": "Sky Tonight",
+      "url": "https://events.umich.edu/event/141325",
+      "reason": "ValueError: registration quote not present in organizer evidence",
+      "inputFacts": {
+        "id": "occ-2112b954587dcc47a2bef867",
+        "url": "https://events.umich.edu/event/141325",
+        "start": "2026-12-30T13:00:00-05:00",
+        "end": "2026-12-30T13:45:00-05:00",
+        "venue": "Museum of Natural History",
+        "city": "Ann Arbor",
+        "price": "Tickets are $9 and are available in the museum store on the day of the show.",
+        "status": "scheduled"
+      },
+      "retryAt": "2026-12-29T06:13:45.073371-05:00"
     },
     {
       "id": "occ-cb66557fcf4628a06c4db6d5",
@@ -1186,7 +1135,7 @@
         "price": null,
         "status": "scheduled"
       },
-      "retryAt": "2026-12-28T06:50:51.574468-05:00"
+      "retryAt": "2026-12-29T06:13:45.073371-05:00"
     },
     {
       "id": "occ-685f39a24c732ae5f0ae9a1c",
@@ -1203,7 +1152,7 @@
         "price": null,
         "status": "scheduled"
       },
-      "retryAt": "2026-12-28T06:50:51.574468-05:00"
+      "retryAt": "2026-12-29T06:13:45.073371-05:00"
     },
     {
       "id": "occ-32053257ea542de1001e9860",
@@ -1220,13 +1169,30 @@
         "price": null,
         "status": "scheduled"
       },
-      "retryAt": "2026-12-28T06:50:51.574468-05:00"
+      "retryAt": "2026-12-29T06:13:45.073371-05:00"
+    },
+    {
+      "id": "occ-ef02b7bc9a4eaa81d33370bb",
+      "title": "T.REX",
+      "url": "https://events.umich.edu/event/136347",
+      "reason": "ValueError: description quote not present in organizer evidence",
+      "inputFacts": {
+        "id": "occ-ef02b7bc9a4eaa81d33370bb",
+        "url": "https://events.umich.edu/event/136347",
+        "start": "2026-12-30T14:00:00-05:00",
+        "end": "2026-12-30T14:45:00-05:00",
+        "venue": "Museum of Natural History",
+        "city": "Ann Arbor",
+        "price": "Tickets are $9 and are available in the museum store on the day of the show.",
+        "status": "scheduled"
+      },
+      "retryAt": "2026-12-29T06:13:45.073371-05:00"
     },
     {
       "id": "occ-4f8058cffacd68d3706c1d3b",
       "title": "New Year’s Eve Comedy Jam",
       "url": "https://www.313presents.com/events/detail/new-years-eve-comedy-jam",
-      "reason": "ValueError: date quote not present in organizer evidence",
+      "reason": "ValueError: admission quote not present in organizer evidence",
       "inputFacts": {
         "id": "occ-4f8058cffacd68d3706c1d3b",
         "url": "https://www.313presents.com/events/detail/new-years-eve-comedy-jam",
@@ -1237,13 +1203,13 @@
         "price": null,
         "status": "scheduled"
       },
-      "retryAt": "2026-12-28T06:50:51.574468-05:00"
+      "retryAt": "2026-12-29T06:13:45.073371-05:00"
     },
     {
       "id": "occ-233fefc760d55862afafc253",
       "title": "The Power of Portraits",
       "url": "https://dia.org/events/exhibitions/power-portraits",
-      "reason": "ValueError: End time lacks matching evidence",
+      "reason": "ValueError: description quote not present in organizer evidence",
       "inputFacts": {
         "id": "occ-233fefc760d55862afafc253",
         "url": "https://dia.org/events/exhibitions/power-portraits",
@@ -1254,7 +1220,7 @@
         "price": null,
         "status": "scheduled"
       },
-      "retryAt": "2026-12-28T06:50:51.574468-05:00"
+      "retryAt": "2026-12-29T06:13:45.073371-05:00"
     },
     {
       "id": "occ-71caa508ec6ad4e971fb9758",
@@ -1271,7 +1237,7 @@
         "price": "Tickets are $9 and available in the museum store on the day of the show.",
         "status": "scheduled"
       },
-      "retryAt": "2026-12-28T06:50:51.574468-05:00"
+      "retryAt": "2026-12-29T06:13:45.073371-05:00"
     },
     {
       "id": "occ-f356be4bc6a8a152211cd8a6",
@@ -1288,13 +1254,64 @@
         "price": null,
         "status": "scheduled"
       },
-      "retryAt": "2026-12-28T06:50:51.574468-05:00"
+      "retryAt": "2026-12-29T06:13:45.073371-05:00"
+    },
+    {
+      "id": "occ-7e676f15605861954c8c55b4",
+      "title": "Canton Knit & Crochet Club",
+      "url": "https://cantonpl.librarycalendar.com/event/canton-knit-crochet-club-350",
+      "reason": "ValueError: Free admission not evidenced",
+      "inputFacts": {
+        "id": "occ-7e676f15605861954c8c55b4",
+        "url": "https://cantonpl.librarycalendar.com/event/canton-knit-crochet-club-350",
+        "start": "2026-12-30T19:00:00-05:00",
+        "end": "2026-12-30T20:30:00-05:00",
+        "venue": "Canton Public Library",
+        "city": "Canton",
+        "price": null,
+        "status": "scheduled"
+      },
+      "retryAt": "2026-12-29T06:13:45.073371-05:00"
+    },
+    {
+      "id": "occ-f1e3ddfbff2e54907691518d",
+      "title": "NYE Eve with April Varner Nonet",
+      "url": "https://bluellamaclub.com/event/nye-eve-with-april-varner/",
+      "reason": "ValueError: Structured organizer start conflicts with occurrence",
+      "inputFacts": {
+        "id": "occ-f1e3ddfbff2e54907691518d",
+        "url": "https://bluellamaclub.com/event/nye-eve-with-april-varner/",
+        "start": "2026-12-30T20:30:00-05:00",
+        "end": null,
+        "venue": "Blue LLaMA Jazz Club",
+        "city": "Ann Arbor",
+        "price": null,
+        "status": "scheduled"
+      },
+      "retryAt": "2026-12-29T06:13:45.073371-05:00"
+    },
+    {
+      "id": "occ-9fc191826ea4d45921940b07",
+      "title": "CoderSpaces - Wednesday",
+      "url": "https://events.umich.edu/event/152615",
+      "reason": "ValueError: Booking link absent from organizer page",
+      "inputFacts": {
+        "id": "occ-9fc191826ea4d45921940b07",
+        "url": "https://events.umich.edu/event/152615",
+        "start": "2026-12-30T14:00:00-05:00",
+        "end": null,
+        "venue": "Institute for Social Research",
+        "city": "Ann Arbor",
+        "price": null,
+        "status": "scheduled"
+      },
+      "retryAt": "2026-12-29T06:13:45.073371-05:00"
     },
     {
       "id": "occ-c7833cbd568c06832fc229bb",
       "title": "WCEE Exhibition. The Art of Memory, Paintings by Felix Lembersky",
       "url": "https://events.umich.edu/event/149975",
-      "reason": "LLMError: RemoteDisconnected: Remote end closed connection without response",
+      "reason": "ValueError: description quote not present in organizer evidence",
       "inputFacts": {
         "id": "occ-c7833cbd568c06832fc229bb",
         "url": "https://events.umich.edu/event/149975",
@@ -1305,24 +1322,7 @@
         "price": null,
         "status": "scheduled"
       },
-      "retryAt": "2026-12-28T06:50:51.574468-05:00"
-    },
-    {
-      "id": "occ-a7f029a6afdf408d1a8626d2",
-      "title": "Black Birth Joy",
-      "url": "https://events.umich.edu/event/153178",
-      "reason": "LLMError: RemoteDisconnected: Remote end closed connection without response",
-      "inputFacts": {
-        "id": "occ-a7f029a6afdf408d1a8626d2",
-        "url": "https://events.umich.edu/event/153178",
-        "start": "2026-12-29T09:00:00-05:00",
-        "end": "2026-12-29T17:00:00-05:00",
-        "venue": "Lane Hall",
-        "city": "Ann Arbor",
-        "price": "Free",
-        "status": "scheduled"
-      },
-      "retryAt": "2026-12-28T06:50:51.574468-05:00"
+      "retryAt": "2026-12-29T06:13:45.073371-05:00"
     }
   ]
 }
