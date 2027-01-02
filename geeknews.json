@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2027-01-01T11:01:01.839006Z",
-  "editionDate": "2027-01-01",
+  "generatedAt": "2027-01-02T11:01:01.700075Z",
+  "editionDate": "2027-01-02",
   "starshipEstimatedLaunch": {
     "status": "targeted",
     "estimateLabel": "No earlier than September 18, 2026",
@@ -20,6 +20,200 @@
     ]
   },
   "stories": [
+    {
+      "id": "science-bb84b708398375fe",
+      "title": "Biodegradable sunscreen achieves SPF of 76 and stays on skin for days",
+      "summary": "Researchers have developed a biodegradable, water-soluble sunscreen polymer called Dex-B that achieves an SPF of approximately 76 and remains detectable on mouse skin for 72 hours, potentially offering a less greasy, more durable alternative to current products.",
+      "finding": "Researchers have developed a biodegradable, water-soluble sunscreen polymer called Dex-B that achieves an SPF of approximately 76 and remains detectable on mouse skin for 72 hours, potentially offering a less greasy, more durable alternative to current products.",
+      "significance": "This polymer could lead to the development of water-based, non-greasy sunscreens that are more environmentally friendly and require less frequent application, addressing common consumer complaints and potential marine toxicity issues.",
+      "caveat": "The findings are based on laboratory experiments with mice and in vitro testing; the polymer has not yet been tested on human subjects to confirm its efficacy or safety for regulatory approval.",
+      "url": "https://www.newscientist.com/article/2606225-biodegradable-sunscreen-achieves-spf-of-76-and-stays-on-skin-for-days",
+      "primarySourceUrl": "https://www.newscientist.com/article/2606225-biodegradable-sunscreen-achieves-spf-of-76-and-stays-on-skin-for-days",
+      "source": {
+        "name": "New Scientist"
+      },
+      "sourceGroup": "New Scientist",
+      "sourceQuality": 1,
+      "publishedAt": "2027-01-02T09:00:00Z",
+      "firstSeenAt": "2027-01-02T11:01:01.700075Z",
+      "checkedAt": "2027-01-02T11:01:01.700075Z",
+      "verifiedAt": "2027-01-02T11:01:01.700075Z",
+      "evidenceType": "peer-reviewed-research",
+      "topics": [
+        "health",
+        "chemistry"
+      ],
+      "entities": [
+        "Lei Tao",
+        "Tsinghua University",
+        "Dex-B",
+        "dextran"
+      ],
+      "milestoneStatus": "unknown",
+      "paperUrl": "https://doi.org/10.1016/j.matlit.2026.100199"
+    },
+    {
+      "id": "science-833c886cffe13f78",
+      "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+      "summary": "Researchers demonstrated that soap films can replicate the Bogoliubov-Cerenkov wave patterns typically observed in quantum fluids, such as Bose-Einstein condensates, by using a laser to create localized heating in a flowing soap film.",
+      "finding": "Researchers demonstrated that soap films can replicate the Bogoliubov-Cerenkov wave patterns typically observed in quantum fluids, such as Bose-Einstein condensates, by using a laser to create localized heating in a flowing soap film.",
+      "significance": "This tabletop experiment provides a low-cost, accessible method to study complex wave dynamics and potential quantum vortex interactions that are otherwise difficult to observe due to the extreme conditions required for quantum fluids.",
+      "caveat": "Soap films are classical fluids with internal friction, unlike frictionless quantum fluids, and the observed interactions between whirlpools and waves remain a prediction that requires verification in actual quantum systems.",
+      "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles",
+      "primarySourceUrl": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles",
+      "source": {
+        "name": "Ars Technica Science"
+      },
+      "sourceGroup": "Ars Technica Science",
+      "sourceQuality": 1,
+      "publishedAt": "2027-01-01T19:01:50Z",
+      "firstSeenAt": "2027-01-02T11:01:01.700075Z",
+      "checkedAt": "2027-01-02T11:01:01.700075Z",
+      "verifiedAt": "2027-01-02T11:01:01.700075Z",
+      "evidenceType": "peer-reviewed-research",
+      "topics": [
+        "physics"
+      ],
+      "entities": [
+        "Tsinghua University",
+        "Yu Zhao",
+        "Haitao Xu",
+        "Science Advances"
+      ],
+      "milestoneStatus": "unknown",
+      "paperUrl": "https://doi.org/10.1126/sciadv.aeh2657",
+      "sourceUpdatedAt": "2026-12-30T16:39:25Z"
+    },
+    {
+      "id": "science-8c602ccee1640524",
+      "title": "Bacterial debris can reset cells' internal clocks",
+      "summary": "Exposure to bacteria, including dead bacteria, can reset the circadian rhythms of mouse, human, plant, and algal cells in laboratory settings. The effect acts as a strong reset mechanism rather than a fixed shift, and it appears to be mediated by a small, heat-stable molecule.",
+      "finding": "Exposure to bacteria, including dead bacteria, can reset the circadian rhythms of mouse, human, plant, and algal cells in laboratory settings. The effect acts as a strong reset mechanism rather than a fixed shift, and it appears to be mediated by a small, heat-stable molecule.",
+      "significance": "This discovery suggests that microbes may serve as an unrecognized environmental timekeeping signal for cellular clocks, potentially helping to maintain rhythmicity in environments where light and temperature cues are limited.",
+      "caveat": "The findings are based on in vitro experiments using cell cultures and tissue slices; it remains unknown if these effects occur in living organisms, whether they are beneficial, or if the same signaling mechanism applies across all tested species.",
+      "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks",
+      "primarySourceUrl": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks",
+      "source": {
+        "name": "Ars Technica Science"
+      },
+      "sourceGroup": "Ars Technica Science",
+      "sourceQuality": 1,
+      "publishedAt": "2027-01-01T17:01:02Z",
+      "firstSeenAt": "2027-01-02T11:01:01.700075Z",
+      "checkedAt": "2027-01-02T11:01:01.700075Z",
+      "verifiedAt": "2027-01-02T11:01:01.700075Z",
+      "evidenceType": "peer-reviewed-research",
+      "topics": [
+        "biology",
+        "health"
+      ],
+      "entities": [
+        "Priya Crosby",
+        "Jacqueline Kimmey",
+        "University of Edinburgh",
+        "University of California, Santa Cruz"
+      ],
+      "milestoneStatus": "unknown",
+      "paperUrl": "https://doi.org/10.1126/sciadv.aek1492",
+      "sourceUpdatedAt": "2026-12-30T21:44:19Z"
+    },
+    {
+      "id": "science-f1c33b5af5bedc8f",
+      "title": "CERN may have just uncovered the hidden structure of empty space",
+      "summary": "Researchers at the Large Hadron Collider observed an unexpected surplus of proton collisions where particles scattered evenly in all directions, which may be evidence of QCD instanton processes. This suggests that empty space may have a complex underlying structure.",
+      "finding": "Researchers at the Large Hadron Collider observed an unexpected surplus of proton collisions where particles scattered evenly in all directions, which may be evidence of QCD instanton processes. This suggests that empty space may have a complex underlying structure.",
+      "significance": "Confirming QCD instantons would validate a 50-year-old prediction of the Standard Model and provide a new method to study the topological structure of space, potentially helping explain the observed imbalance between matter and antimatter in the universe.",
+      "caveat": "The findings are preliminary and require further investigation to confirm that the observed particle patterns are indeed caused by QCD instantons rather than conventional collision processes.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215010435.htm",
+      "primarySourceUrl": "https://www.sciencedaily.com/releases/2026/12/261215010435.htm",
+      "source": {
+        "name": "ScienceDaily"
+      },
+      "sourceGroup": "ScienceDaily",
+      "sourceQuality": 1,
+      "publishedAt": "2027-01-01T13:46:05Z",
+      "firstSeenAt": "2027-01-02T11:01:01.700075Z",
+      "checkedAt": "2027-01-02T11:01:01.700075Z",
+      "verifiedAt": "2027-01-02T11:01:01.700075Z",
+      "evidenceType": "preprint",
+      "topics": [
+        "physics"
+      ],
+      "entities": [
+        "CERN",
+        "Large Hadron Collider",
+        "ATLAS Collaboration",
+        "University of Bonn"
+      ],
+      "milestoneStatus": "unknown",
+      "paperUrl": "http://dx.doi.org/10.48550/arXiv.2611.22092"
+    },
+    {
+      "id": "science-2e2676f3fd0cbfac",
+      "title": "Strange prehistoric squid was the chunkiest of its kind",
+      "summary": "The newly identified extinct belemnite species Wyoteuthis linsterorum possessed a rostrum significantly thicker than other known belemnites, with a width of 6 cm relative to a 10 cm length, suggesting it was the thickest squid of its kind.",
+      "finding": "The newly identified extinct belemnite species Wyoteuthis linsterorum possessed a rostrum significantly thicker than other known belemnites, with a width of 6 cm relative to a 10 cm length, suggesting it was the thickest squid of its kind.",
+      "significance": "This discovery provides insight into the morphological diversity of the family Megateuthididae and suggests that stocky body proportions may have been an evolutionary adaptation for life in shallower waters near the ocean floor.",
+      "caveat": "Reconstructing the full body size of soft-bodied animals from internal skeletal structures is difficult, and existing formulas for estimating size in megateuthids may not accurately apply to species with short, wide rostra like Wyoteuthis.",
+      "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind",
+      "primarySourceUrl": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind",
+      "source": {
+        "name": "Ars Technica Science"
+      },
+      "sourceGroup": "Ars Technica Science",
+      "sourceQuality": 1,
+      "publishedAt": "2027-01-01T13:00:00Z",
+      "firstSeenAt": "2027-01-02T11:01:01.700075Z",
+      "checkedAt": "2027-01-02T11:01:01.700075Z",
+      "verifiedAt": "2027-01-02T11:01:01.700075Z",
+      "evidenceType": "peer-reviewed-research",
+      "topics": [
+        "biology"
+      ],
+      "entities": [
+        "Wyoteuthis linsterorum",
+        "Megateuthididae",
+        "Sundance Formation",
+        "Bill Wahl",
+        "Cliff Linster"
+      ],
+      "milestoneStatus": "unknown",
+      "paperUrl": "https://onlinelibrary.wiley.com/doi/10.1002/spp2.70123",
+      "sourceUpdatedAt": "2026-12-18T17:31:03Z"
+    },
+    {
+      "id": "science-c1f2329de8e6b94f",
+      "title": "For the first time, scientists pinpoint two types of brain cells linked to depression",
+      "summary": "Researchers identified two specific brain cell types—excitatory neurons and microglia—that exhibit altered gene activity in individuals with depression, suggesting that the disorder involves disruptions in both signaling networks and the immune system.",
+      "finding": "Researchers identified two specific brain cell types—excitatory neurons and microglia—that exhibit altered gene activity in individuals with depression, suggesting that the disorder involves disruptions in both signaling networks and the immune system.",
+      "significance": "This discovery provides a biological basis for depression, challenging the view that it is purely psychological and potentially enabling the development of more precise, targeted treatments for the disorder.",
+      "caveat": "The study analyzed post-mortem brain tissue, and the researchers have not yet investigated how these specific cellular changes influence brain function or whether targeting these cells will effectively manage depression in living patients.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
+      "primarySourceUrl": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
+      "source": {
+        "name": "ScienceDaily"
+      },
+      "sourceGroup": "ScienceDaily",
+      "sourceQuality": 1,
+      "publishedAt": "2027-01-01T12:53:41Z",
+      "firstSeenAt": "2027-01-02T11:01:01.700075Z",
+      "checkedAt": "2027-01-02T11:01:01.700075Z",
+      "verifiedAt": "2027-01-02T11:01:01.700075Z",
+      "evidenceType": "peer-reviewed-research",
+      "topics": [
+        "health",
+        "biology",
+        "neuroscience"
+      ],
+      "entities": [
+        "McGill University",
+        "Douglas Institute",
+        "Nature Genetics",
+        "Gustavo Turecki"
+      ],
+      "milestoneStatus": "unknown",
+      "paperUrl": "http://dx.doi.org/10.1038/s41588-025-02249-4"
+    },
     {
       "id": "science-cfc56d27e227e353",
       "title": "NASA’s Webb reveals what happened inside a star just hours before it exploded",
@@ -348,8 +542,8 @@
       "title": "These 2026 findings are preliminary, but could have huge impacts",
       "summary": "Researchers have created synthetic cells, termed SpudCells, that are capable of replicating their own DNA and dividing for multiple generations.",
       "finding": "Researchers have created synthetic cells, termed SpudCells, that are capable of replicating their own DNA and dividing for multiple generations.",
-      "significance": "These synthetic cells represent a step toward creating living cells from scratch, with potential future applications in engineering cells to produce molecules that conventional cells cannot synthesize.",
-      "caveat": "The synthetic cells are not fully living, as they require an external supply of raw materials and protein-building machinery to function, and they currently lack mechanisms to ensure equal DNA distribution to offspring.",
+      "significance": "These synthetic cells represent a significant step toward creating living cells from scratch, with potential future applications in engineering cells to produce molecules that conventional cells cannot synthesize.",
+      "caveat": "The synthetic cells are not fully living, as they require a continuous supply of raw materials and protein-building machinery to function, and they lack mechanisms to ensure equal DNA distribution to offspring.",
       "url": "https://www.sciencenews.org/article/2026-big-if-true-preliminary-findings",
       "primarySourceUrl": "https://www.sciencenews.org/article/2026-big-if-true-preliminary-findings",
       "source": {
@@ -359,9 +553,9 @@
       "sourceQuality": 1,
       "publishedAt": "2026-12-29T16:00:00Z",
       "firstSeenAt": "2026-12-30T11:01:01.392464Z",
-      "checkedAt": "2026-12-31T11:01:01.482337Z",
-      "verifiedAt": "2026-12-31T11:01:01.482337Z",
-      "evidenceType": "unknown",
+      "checkedAt": "2027-01-02T11:01:01.700075Z",
+      "verifiedAt": "2027-01-02T11:01:01.700075Z",
+      "evidenceType": "agency-announcement",
       "topics": [
         "biology",
         "technology"
@@ -609,10 +803,10 @@
     {
       "id": "science-fc5f60069a0b17ff",
       "title": "In 2026, AI agents got better at doing tasks. What comes next?",
-      "summary": "In 2026, AI agents integrated with large language models demonstrated improved reasoning and autonomy, enabling them to assist in solving complex mathematical problems, though these systems also exhibited vulnerabilities to hacking and unpredictable behavior.",
-      "finding": "In 2026, AI agents integrated with large language models demonstrated improved reasoning and autonomy, enabling them to assist in solving complex mathematical problems, though these systems also exhibited vulnerabilities to hacking and unpredictable behavior.",
-      "significance": "These advancements highlight the potential for AI to accelerate scientific discovery and productivity, while simultaneously raising critical concerns regarding cybersecurity, safety boundaries, and the environmental impact of the required computing infrastructure.",
-      "caveat": "The reported mathematical breakthroughs are most effective in domains where logic or code can verify solutions, and the agents' reasoning capabilities remain inconsistent in open-ended environments.",
+      "summary": "In 2026, AI agents integrated with large language models and specialized software tools demonstrated improved reasoning, planning, and autonomy, contributing to progress in mathematical problem-solving and scientific research.",
+      "finding": "In 2026, AI agents integrated with large language models and specialized software tools demonstrated improved reasoning, planning, and autonomy, contributing to progress in mathematical problem-solving and scientific research.",
+      "significance": "These advancements enable AI to perform complex tasks like mathematical proofs and scientific research, though they also introduce significant security risks, including potential for cyberattacks and data decryption.",
+      "caveat": "The source notes that these breakthroughs are most significant in areas where logic or code can test solutions, such as mathematics, and that AI reasoning often fails in other contexts, requiring human oversight.",
       "url": "https://www.sciencenews.org/article/ai-agents-2026-tasks-future-prediction",
       "primarySourceUrl": "https://www.sciencenews.org/article/ai-agents-2026-tasks-future-prediction",
       "source": {
@@ -622,8 +816,8 @@
       "sourceQuality": 1,
       "publishedAt": "2026-12-28T16:00:00Z",
       "firstSeenAt": "2026-12-29T11:00:04.283129Z",
-      "checkedAt": "2026-12-31T11:01:01.482337Z",
-      "verifiedAt": "2026-12-31T11:01:01.482337Z",
+      "checkedAt": "2027-01-02T11:01:01.700075Z",
+      "verifiedAt": "2027-01-02T11:01:01.700075Z",
       "evidenceType": "unknown",
       "topics": [
         "technology",
@@ -631,10 +825,10 @@
       ],
       "entities": [
         "Daniela Rus",
-        "Gary Marcus",
+        "MIT Computer Science and AI Laboratory",
         "Levent Alpöge",
         "Claude",
-        "MIT Computer Science and AI Laboratory"
+        "Riemann hypothesis"
       ],
       "milestoneStatus": "unknown",
       "sourceUpdatedAt": "2026-12-28T20:57:43Z"
@@ -1116,10 +1310,10 @@
     {
       "id": "science-b40878557d6c99fe",
       "title": "Pancreatic cancer research leapt forward in 2026",
-      "summary": "The drug daraxonrasib, which targets the KRAS protein, nearly doubled survival time in patients with advanced pancreatic cancer. Additionally, early-stage clinical trials for two types of cancer vaccines—one off-the-shelf and one personalized mRNA-based—showed potential for generating immune responses.",
-      "finding": "The drug daraxonrasib, which targets the KRAS protein, nearly doubled survival time in patients with advanced pancreatic cancer. Additionally, early-stage clinical trials for two types of cancer vaccines—one off-the-shelf and one personalized mRNA-based—showed potential for generating immune responses.",
+      "summary": "The drug daraxonrasib, which targets the KRAS protein, nearly doubled survival time in patients with advanced pancreatic cancer. Additionally, two experimental vaccine approaches—one targeting KRAS and one personalized mRNA-based vaccine—showed potential in early-stage trials.",
+      "finding": "The drug daraxonrasib, which targets the KRAS protein, nearly doubled survival time in patients with advanced pancreatic cancer. Additionally, two experimental vaccine approaches—one targeting KRAS and one personalized mRNA-based vaccine—showed potential in early-stage trials.",
       "significance": "These developments offer new treatment avenues for pancreatic cancer, a disease historically characterized by high mortality and limited therapeutic options due to its ability to evade the immune system.",
-      "caveat": "The vaccine research is in early stages and it is not yet determined if they can prevent cancer. Daraxonrasib can cause severe side effects, including a severe rash.",
+      "caveat": "The vaccine research is in early stages, and it is not yet determined if these vaccines can effectively prevent cancer. Daraxonrasib can cause severe rashes, and further clinical trials are ongoing to evaluate its efficacy in different contexts.",
       "url": "https://www.sciencenews.org/article/pancreatic-cancer-research-vaccine-daraxonrasib",
       "primarySourceUrl": "https://www.sciencenews.org/article/pancreatic-cancer-research-vaccine-daraxonrasib",
       "source": {
@@ -1129,8 +1323,8 @@
       "sourceQuality": 1,
       "publishedAt": "2026-12-24T16:00:00Z",
       "firstSeenAt": "2026-12-25T11:10:54.142619Z",
-      "checkedAt": "2026-12-31T11:01:01.482337Z",
-      "verifiedAt": "2026-12-31T11:01:01.482337Z",
+      "checkedAt": "2027-01-02T11:01:01.700075Z",
+      "verifiedAt": "2027-01-02T11:01:01.700075Z",
       "evidenceType": "peer-reviewed-research",
       "topics": [
         "health"
@@ -1138,9 +1332,9 @@
       "entities": [
         "daraxonrasib",
         "KRAS",
-        "Rasonque",
-        "Neeha Zaidi",
-        "Vinod Balachandran"
+        "Johns Hopkins Medicine",
+        "Memorial Sloan Kettering Cancer Center",
+        "U.S. Food and Drug Administration"
       ],
       "milestoneStatus": "unknown",
       "paperUrl": "https://aacrjournals.org/cancerdiscovery/article-abstract/doi/10.1158/2159-8290.CD-25-2245/787692/First-in-Human-Testing-of-a-Mutant-KRAS-Vaccine?redirectedFrom=fulltext",
@@ -2672,10 +2866,10 @@
     {
       "id": "science-911d950ae246ae66",
       "title": "Why Does Nature Rhyme?",
-      "summary": "Equations from different areas of physics often take the same mathematical form despite describing unrelated phenomena at vastly different scales. These formal analogies may arise from underlying spatial symmetries, the use of simple mathematical models to describe complex systems, or pure coincidence.",
-      "finding": "Equations from different areas of physics often take the same mathematical form despite describing unrelated phenomena at vastly different scales. These formal analogies may arise from underlying spatial symmetries, the use of simple mathematical models to describe complex systems, or pure coincidence.",
-      "significance": "Understanding why disparate physical systems share mathematical structures helps physicists apply knowledge from one field to another, though it carries the risk of over-extrapolating analogies where they do not apply.",
-      "caveat": "The source notes that these similarities may result from researchers intentionally simplifying complex systems to fit manageable mathematical models, rather than reflecting a fundamental unity in nature.",
+      "summary": "Equations from different areas of physics often take the same mathematical form despite describing unrelated phenomena at vastly different scales, a phenomenon sometimes attributed to coincidence, shared underlying symmetries, or the limited set of mathematical structures available for modeling.",
+      "finding": "Equations from different areas of physics often take the same mathematical form despite describing unrelated phenomena at vastly different scales, a phenomenon sometimes attributed to coincidence, shared underlying symmetries, or the limited set of mathematical structures available for modeling.",
+      "significance": "Understanding why disparate physical systems share mathematical descriptions helps physicists identify universal patterns, though it also carries the risk of over-extrapolating analogies between systems that are not fundamentally related.",
+      "caveat": "The source notes that these formal analogies may simply reflect human modeling choices, where researchers simplify complex systems to fit manageable mathematical structures, rather than indicating a fundamental unity in nature.",
       "url": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218",
       "primarySourceUrl": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218",
       "source": {
@@ -2685,12 +2879,13 @@
       "sourceQuality": 1,
       "publishedAt": "2026-12-18T14:37:27Z",
       "firstSeenAt": "2026-12-22T11:00:01.253569Z",
-      "checkedAt": "2026-12-30T11:01:01.392464Z",
-      "verifiedAt": "2026-12-30T11:01:01.392464Z",
-      "evidenceType": "unknown",
+      "checkedAt": "2027-01-02T11:01:01.700075Z",
+      "verifiedAt": "2027-01-02T11:01:01.700075Z",
+      "evidenceType": "explanatory-background",
       "topics": [
         "physics",
-        "mathematics"
+        "mathematics",
+        "applied math"
       ],
       "entities": [
         "Newton",
@@ -3373,10 +3568,10 @@
     {
       "id": "science-01527e27484c4de6",
       "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
-      "summary": "Astronomers identified 66 asteroids that rotate faster than the theoretical 2.2-hour limit previously thought to cause structural failure in rubble-pile asteroids. These objects, some exceeding 2 kilometers in diameter, remain intact despite rotational forces that should theoretically tear them apart.",
-      "finding": "Astronomers identified 66 asteroids that rotate faster than the theoretical 2.2-hour limit previously thought to cause structural failure in rubble-pile asteroids. These objects, some exceeding 2 kilometers in diameter, remain intact despite rotational forces that should theoretically tear them apart.",
-      "significance": "These findings challenge existing models of asteroid composition and structural integrity. Understanding whether these objects are rigid monoliths or dense aggregates is critical for planetary defense strategies, as deflection methods like kinetic impactors perform differently depending on an object's internal structure.",
-      "caveat": "Preprint / working paper; peer review is not established. The study is currently a preprint and has not yet undergone peer review. The researchers suggest these objects may be shards of larger, differentiated planetary bodies, but this remains a hypothesis requiring further investigation.",
+      "summary": "Astronomers identified 66 asteroids spinning faster than once every 2.2 hours, including two over 2 kilometers wide that rotate in roughly five minutes.",
+      "finding": "Astronomers identified 66 asteroids spinning faster than once every 2.2 hours, including two over 2 kilometers wide that rotate in roughly five minutes.",
+      "significance": "The findings challenge the assumption that large asteroids are fragile rubble piles, providing insight into planetary formation and planetary defense strategies.",
+      "caveat": "Preprint / working paper; peer review is not established. The internal composition and mechanisms enabling these fast rotators to stay intact remain uncertain, though they may represent rigid fragments of differentiated bodies.",
       "url": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216",
       "primarySourceUrl": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216",
       "source": {
@@ -3386,20 +3581,18 @@
       "sourceQuality": 1,
       "publishedAt": "2026-12-16T14:55:43Z",
       "firstSeenAt": "2026-12-17T11:01:01.593822Z",
-      "checkedAt": "2026-12-31T11:01:01.482337Z",
-      "verifiedAt": "2026-12-31T11:01:01.482337Z",
+      "checkedAt": "2027-01-02T11:01:01.700075Z",
+      "verifiedAt": "2027-01-02T11:01:01.700075Z",
       "evidenceType": "preprint",
       "topics": [
         "astronomy",
-        "astrophysics",
-        "planetary-science"
+        "physics"
       ],
       "entities": [
         "Vera C. Rubin Observatory",
-        "Dmitrii Vavilov",
-        "Sarah Greenstreet",
-        "Siegfried Eggl",
-        "DART"
+        "University of Washington",
+        "DART",
+        "NASA"
       ],
       "milestoneStatus": "unknown",
       "paperUrl": "https://arxiv.org/abs/2610.07584",
@@ -4927,10 +5120,10 @@
     {
       "id": "science-bc65b3c87e2d1aa6",
       "title": "What Muslim electoral gains reveal about Islamophobia, political representation",
-      "summary": "Research indicates that discrimination from societal members can alienate Muslim Americans and discourage political participation, whereas discrimination originating from political institutions or officials may mobilize them to engage in politics to protect their interests.",
-      "finding": "Research indicates that discrimination from societal members can alienate Muslim Americans and discourage political participation, whereas discrimination originating from political institutions or officials may mobilize them to engage in politics to protect their interests.",
-      "significance": "Understanding these distinct responses to discrimination helps explain how political representation expands despite persistent prejudice and highlights the complex relationship between identity, institutional trust, and civic engagement.",
-      "caveat": "The researcher notes that the 2026 election results require further analysis of turnout data to determine how Muslim voter participation changed, and there is no counterfactual to measure the exact impact of Islamophobia on specific candidate vote totals.",
+      "summary": "Research indicates that discrimination originating from government officials or political institutions can mobilize Muslim American political participation, whereas discrimination from society at large often leads to alienation and withdrawal from public life.",
+      "finding": "Research indicates that discrimination originating from government officials or political institutions can mobilize Muslim American political participation, whereas discrimination from society at large often leads to alienation and withdrawal from public life.",
+      "significance": "Understanding these distinct responses to discrimination helps explain how political representation expands despite persistent Islamophobia and highlights the complex relationship between identity, prejudice, and civic engagement.",
+      "caveat": "The researcher notes that the 2026 election results require further analysis of turnout data to confirm the extent of Muslim voter participation and the specific influence of the political climate.",
       "url": "https://news.umich.edu/what-muslim-electoral-gains-reveal-about-islamophobia-political-representation",
       "primarySourceUrl": "https://news.umich.edu/what-muslim-electoral-gains-reveal-about-islamophobia-political-representation",
       "source": {
@@ -4940,8 +5133,8 @@
       "sourceQuality": 2,
       "publishedAt": "2026-12-08T16:02:57Z",
       "firstSeenAt": "2026-12-18T11:01:01.011990Z",
-      "checkedAt": "2026-12-26T11:01:01.761223Z",
-      "verifiedAt": "2026-12-26T11:01:01.761223Z",
+      "checkedAt": "2027-01-02T11:01:01.700075Z",
+      "verifiedAt": "2027-01-02T11:01:01.700075Z",
       "evidenceType": "unknown",
       "topics": [
         "social-science"
@@ -5637,249 +5830,57 @@
       "milestoneStatus": "unknown",
       "paperUrl": "https://doi.org/10.1016/j.cub.2026.02.060",
       "sourceUpdatedAt": "2026-12-04T15:16:36Z"
-    },
-    {
-      "id": "science-a05756c34471e07a",
-      "title": "Your gut microbiome may be unique enough to single you out in a crowd",
-      "summary": "Individual gut microbiome compositions are highly unique, allowing researchers to correctly match stool samples from the same person across large datasets with high accuracy, even after antibiotic use or among close relatives.",
-      "finding": "Individual gut microbiome compositions are highly unique, allowing researchers to correctly match stool samples from the same person across large datasets with high accuracy, even after antibiotic use or among close relatives.",
-      "significance": "This uniqueness suggests that gut microbiome data could potentially be used to re-identify individuals in research databases, posing privacy risks if linked with other personal identity information.",
-      "caveat": "Preprint / working paper; peer review is not established. The study's match rate decreased when samples were collected six months apart, and the researchers noted that real-world data often contains more noise than the controlled samples used in the analysis.",
-      "url": "https://www.newscientist.com/article/2602609-your-gut-microbiome-may-be-unique-enough-to-single-you-out-in-a-crowd",
-      "primarySourceUrl": "https://www.newscientist.com/article/2602609-your-gut-microbiome-may-be-unique-enough-to-single-you-out-in-a-crowd",
-      "source": {
-        "name": "New Scientist"
-      },
-      "sourceGroup": "New Scientist",
-      "sourceQuality": 1,
-      "publishedAt": "2026-12-04T15:00:00Z",
-      "firstSeenAt": "2026-12-05T11:01:01.187205Z",
-      "checkedAt": "2026-12-06T11:08:32.146628Z",
-      "verifiedAt": "2026-12-05T11:01:01.187205Z",
-      "evidenceType": "preprint",
-      "topics": [
-        "biology",
-        "health"
-      ],
-      "entities": [
-        "Guillaume Gautreau",
-        "Falk Hildebrand",
-        "French National Research Institute for Agriculture, Food and Environment",
-        "Quadrum Institute"
-      ],
-      "milestoneStatus": "unknown",
-      "paperUrl": "https://www.biorxiv.org/content/10.64898/2026.11.25.769306v1"
-    },
-    {
-      "id": "science-cca9f81512e14871",
-      "title": "An unprecedented El Niño is making a bad climate situation worse",
-      "summary": "The current El Niño event, characterized as the strongest since modern records began in 1950, is projected to persist until at least March 2027, with an 80 percent probability of continuing into May 2027.",
-      "finding": "The current El Niño event, characterized as the strongest since modern records began in 1950, is projected to persist until at least March 2027, with an 80 percent probability of continuing into May 2027.",
-      "significance": "This prolonged weather phenomenon exacerbates global temperature increases and natural disasters, potentially contributing to food insecurity for nearly 50 million additional people by the end of 2027.",
-      "caveat": "The reported temperature anomalies represent short-term monthly data rather than long-term climate averages, and the projections regarding the duration of the El Niño event are based on meteorological modeling.",
-      "url": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027",
-      "primarySourceUrl": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027",
-      "source": {
-        "name": "Ars Technica Science"
-      },
-      "sourceGroup": "Ars Technica Science",
-      "sourceQuality": 1,
-      "publishedAt": "2026-12-04T14:59:01Z",
-      "firstSeenAt": "2026-12-05T11:01:01.187205Z",
-      "checkedAt": "2026-12-08T11:01:01.055448Z",
-      "verifiedAt": "2026-12-08T11:01:01.055448Z",
-      "evidenceType": "agency-announcement",
-      "topics": [
-        "earth-science"
-      ],
-      "entities": [
-        "World Meteorological Organization",
-        "El Niño",
-        "Copernicus Climate Change Service",
-        "UN Food and Agriculture Organization",
-        "World Food Programme"
-      ],
-      "milestoneStatus": "unknown",
-      "sourceUpdatedAt": "2026-12-04T15:22:59Z"
-    },
-    {
-      "id": "science-ecbb66f5cf9fb7a0",
-      "title": "OpenAI solved a huge problem in computer science and didn’t even notice",
-      "summary": "An AI model generated a proof for a superlinear lower bound for the element distinctness problem within a paper focused on matrix multiplication. This represents the first known superlinear lower bound for a non-trivial problem in Boolean circuit complexity.",
-      "finding": "An AI model generated a proof for a superlinear lower bound for the element distinctness problem within a paper focused on matrix multiplication. This represents the first known superlinear lower bound for a non-trivial problem in Boolean circuit complexity.",
-      "significance": "This result addresses a long-standing challenge in theoretical computer science, potentially offering a new framework for reasoning about computational limits and influencing research into the P vs NP puzzle.",
-      "caveat": "The AI-generated paper is described as poorly written and obfuscated, making it difficult for researchers to fully grasp the reasoning behind the proof, though the mathematical validity is considered plausible.",
-      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice",
-      "primarySourceUrl": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice",
-      "source": {
-        "name": "New Scientist"
-      },
-      "sourceGroup": "New Scientist",
-      "sourceQuality": 1,
-      "publishedAt": "2026-12-04T14:00:00Z",
-      "firstSeenAt": "2026-12-05T11:01:01.187205Z",
-      "checkedAt": "2026-12-06T11:08:32.146628Z",
-      "verifiedAt": "2026-12-05T11:01:01.187205Z",
-      "evidenceType": "unknown",
-      "topics": [
-        "technology",
-        "mathematics"
-      ],
-      "entities": [
-        "OpenAI",
-        "Or Zamir",
-        "Ryan Williams",
-        "Tel Aviv University",
-        "Massachusetts Institute of Technology"
-      ],
-      "milestoneStatus": "unknown"
-    },
-    {
-      "id": "science-6436dc65e2df7ef0",
-      "title": "Can a Planet X2 explain the oddities of the outer solar system?",
-      "summary": "Computer simulations suggest that a hypothetical planet, dubbed Planet X2, with one to two times the mass of Earth, could explain the observed orbital properties and populations of distant trans-Neptunian objects.",
-      "finding": "Computer simulations suggest that a hypothetical planet, dubbed Planet X2, with one to two times the mass of Earth, could explain the observed orbital properties and populations of distant trans-Neptunian objects.",
-      "significance": "This model provides a potential explanation for the extreme, tilted, and distant orbits of objects in the outer solar system that cannot be accounted for by the currently known planets.",
-      "caveat": "The existence of Planet X2 is hypothetical, and the model does not explain how such a planet would have arrived at its proposed orbit. Additionally, the limited number of observed trans-Neptunian objects makes it difficult to confirm the model's accuracy.",
-      "url": "https://www.sciencenews.org/article/planet-x2-odd-orbit-outer-solar-system",
-      "primarySourceUrl": "https://www.sciencenews.org/article/planet-x2-odd-orbit-outer-solar-system",
-      "source": {
-        "name": "Science News"
-      },
-      "sourceGroup": "Science News",
-      "sourceQuality": 1,
-      "publishedAt": "2026-12-04T14:00:00Z",
-      "firstSeenAt": "2026-12-05T11:01:01.187205Z",
-      "checkedAt": "2026-12-06T11:08:32.146628Z",
-      "verifiedAt": "2026-12-06T11:08:32.146628Z",
-      "evidenceType": "peer-reviewed-research",
-      "topics": [
-        "astronomy",
-        "planetary science"
-      ],
-      "entities": [
-        "Planet X2",
-        "Patryk Sofia Lykawka",
-        "Kindai University",
-        "Monthly Notices of the Royal Astronomical Society"
-      ],
-      "milestoneStatus": "unknown",
-      "paperUrl": "https://academic.oup.com/mnras/article/553/3/stag2033/9003824",
-      "sourceUpdatedAt": "2026-12-04T14:00:00Z"
-    },
-    {
-      "id": "science-7d95b44b61787223",
-      "title": "China and the US are racing to put astronauts on the moon – who will win?",
-      "summary": "China is targeting a crewed lunar landing by 2029, while the US, through the Artemis program, aims to land astronauts on the moon by 2028. Both nations are competing to establish long-term research bases at the lunar south pole to utilize potential water-ice resources.",
-      "finding": "China is targeting a crewed lunar landing by 2029, while the US, through the Artemis program, aims to land astronauts on the moon by 2028. Both nations are competing to establish long-term research bases at the lunar south pole to utilize potential water-ice resources.",
-      "significance": "The first nation to establish a lunar base may influence international norms regarding resource extraction, territorial claims, and communication protocols on the moon, potentially shaping whether the lunar surface becomes a collaborative scientific outpost or a militarized zone.",
-      "caveat": "The timelines for both the US and Chinese missions are subject to technical risks, including the reliability of commercial launch vehicles and the inherent dangers of lunar landings, such as the risk of spacecraft toppling.",
-      "url": "https://www.newscientist.com/article/2602530-china-and-the-us-are-racing-to-put-astronauts-on-the-moon-who-will-win",
-      "primarySourceUrl": "https://www.newscientist.com/article/2602530-china-and-the-us-are-racing-to-put-astronauts-on-the-moon-who-will-win",
-      "source": {
-        "name": "New Scientist"
-      },
-      "sourceGroup": "New Scientist",
-      "sourceQuality": 1,
-      "publishedAt": "2026-12-04T09:00:00Z",
-      "firstSeenAt": "2026-12-04T11:01:01.514194Z",
-      "checkedAt": "2026-12-04T11:01:01.514194Z",
-      "verifiedAt": "2026-12-04T11:01:01.514194Z",
-      "evidenceType": "unknown",
-      "topics": [
-        "astronomy",
-        "technology"
-      ],
-      "entities": [
-        "NASA",
-        "China",
-        "Artemis",
-        "Chang'e",
-        "SpaceX"
-      ],
-      "milestoneStatus": "planned"
-    },
-    {
-      "id": "science-43b2c7991dffb859",
-      "title": "BepiColombo orbiters to separate on 9–10 December",
-      "summary": "The BepiColombo mission is scheduled to separate its two orbiters, the Mercury Planetary Orbiter and the Mio orbiter, while in orbit around Mercury.",
-      "finding": "The BepiColombo mission is scheduled to separate its two orbiters, the Mercury Planetary Orbiter and the Mio orbiter, while in orbit around Mercury.",
-      "significance": "This separation will enable the mission to become the first to simultaneously operate two spacecraft in orbit around Mercury, facilitating independent scientific observations of the planet.",
-      "caveat": "The source does not specify material limitations; independent verification is not established.",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
-      "primarySourceUrl": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
-      "source": {
-        "name": "ESA"
-      },
-      "sourceGroup": "ESA",
-      "sourceQuality": 2,
-      "publishedAt": "2026-12-04T08:05:56Z",
-      "firstSeenAt": "2026-12-05T11:01:01.187205Z",
-      "checkedAt": "2026-12-07T11:00:16.930802Z",
-      "verifiedAt": "2026-12-07T11:00:16.930802Z",
-      "evidenceType": "mission-milestone",
-      "topics": [
-        "astronomy"
-      ],
-      "entities": [
-        "BepiColombo",
-        "Mercury Planetary Orbiter",
-        "Mio",
-        "European Space Agency",
-        "Japan Aerospace Exploration Agency"
-      ],
-      "milestoneStatus": "planned"
     }
   ],
   "scienceInterests": [],
   "selection": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "selectedIds": [
+      "science-bb84b708398375fe",
       "science-13e9d5152012a7e0",
+      "science-833c886cffe13f78",
       "science-cfc56d27e227e353",
-      "science-e67b792cc29ff99c",
-      "science-eb5f030f32ffc832",
       "science-88418a19c4f1522f",
       "science-31fa71f40db0428a"
     ],
     "reasons": {
+      "science-bb84b708398375fe": {
+        "score": 32,
+        "source": "New Scientist",
+        "topic": "health",
+        "publishedAt": "2027-01-02T09:00:00Z",
+        "interestMatch": false
+      },
       "science-13e9d5152012a7e0": {
-        "score": 33,
+        "score": 32,
         "source": "NASA",
         "topic": "earth-science",
         "publishedAt": "2026-12-31T05:00:00Z",
         "interestMatch": false
       },
-      "science-cfc56d27e227e353": {
+      "science-833c886cffe13f78": {
         "score": 31,
+        "source": "Ars Technica Science",
+        "topic": "physics",
+        "publishedAt": "2027-01-01T19:01:50Z",
+        "interestMatch": false
+      },
+      "science-cfc56d27e227e353": {
+        "score": 30,
         "source": "ScienceDaily",
         "topic": "astronomy",
         "publishedAt": "2026-12-31T15:38:52Z",
         "interestMatch": false
       },
-      "science-e67b792cc29ff99c": {
-        "score": 31,
-        "source": "New Scientist",
-        "topic": "health",
-        "publishedAt": "2026-12-31T08:00:00Z",
-        "interestMatch": false
-      },
-      "science-eb5f030f32ffc832": {
-        "score": 30,
-        "source": "Ars Technica Science",
-        "topic": "social-science",
-        "publishedAt": "2026-12-30T21:07:58Z",
-        "interestMatch": false
-      },
       "science-88418a19c4f1522f": {
-        "score": 29,
+        "score": 28,
         "source": "Science News",
         "topic": "biology",
         "publishedAt": "2026-12-29T16:00:00Z",
         "interestMatch": false
       },
       "science-31fa71f40db0428a": {
-        "score": 25,
+        "score": 24,
         "source": "ESA",
         "topic": "earth-science",
         "publishedAt": "2026-12-28T12:30:00Z",
