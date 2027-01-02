@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2027-01-02T08:22:40Z",
+  "generatedAt": "2027-01-02T12:24:05Z",
   "location": {
     "name": "Canton",
     "region": "Michigan",
@@ -9,26 +9,26 @@
     "timeZone": "America/Detroit"
   },
   "current": {
-    "observedAt": "2027-01-02T03:15:00-05:00",
-    "temperatureF": 31.6,
-    "feelsLikeF": 24.5,
+    "observedAt": "2027-01-02T07:15:00-05:00",
+    "temperatureF": 33.1,
+    "feelsLikeF": 26.6,
     "conditionCode": 3,
     "conditionText": "Overcast",
     "icon": "☁",
     "precipitationIn": 0.0,
-    "humidityPercent": 87,
+    "humidityPercent": 90,
     "wind": {
-      "speedMph": 6.5,
-      "directionDegrees": 331,
-      "direction": "NNW",
-      "gustMph": 18.6
+      "speedMph": 5.6,
+      "directionDegrees": 6,
+      "direction": "N",
+      "gustMph": 16.1
     }
   },
   "daily": [
     {
       "date": "2027-01-02",
-      "highF": 40.2,
-      "lowF": 26.6,
+      "highF": 39.7,
+      "lowF": 26.8,
       "conditionCode": 3,
       "conditionText": "Overcast",
       "icon": "☁",
@@ -51,70 +51,70 @@
     },
     {
       "date": "2027-01-04",
-      "highF": 42.0,
-      "lowF": 31.0,
+      "highF": 41.9,
+      "lowF": 31.1,
       "conditionCode": 3,
       "conditionText": "Overcast",
       "icon": "☁",
-      "precipitationChancePercent": 3,
+      "precipitationChancePercent": 1,
       "sunrise": "2027-01-04T08:02:00-05:00",
       "sunset": "2027-01-04T17:14:00-05:00",
-      "narrative": "Overcast with a high near 42°F and a low around 31°F; 3% chance of precipitation."
+      "narrative": "Overcast with a high near 42°F and a low around 31°F; 1% chance of precipitation."
     },
     {
       "date": "2027-01-05",
-      "highF": 42.5,
-      "lowF": 34.9,
-      "conditionCode": 61,
-      "conditionText": "Light rain",
+      "highF": 44.6,
+      "lowF": 34.2,
+      "conditionCode": 53,
+      "conditionText": "Drizzle",
       "icon": "🌦",
-      "precipitationChancePercent": 34,
+      "precipitationChancePercent": 31,
       "sunrise": "2027-01-05T08:02:00-05:00",
       "sunset": "2027-01-05T17:15:00-05:00",
-      "narrative": "Light rain with a high near 42°F and a low around 35°F; 34% chance of precipitation."
+      "narrative": "Drizzle with a high near 45°F and a low around 34°F; 31% chance of precipitation."
     },
     {
       "date": "2027-01-06",
-      "highF": 43.9,
-      "lowF": 39.7,
-      "conditionCode": 53,
-      "conditionText": "Drizzle",
-      "icon": "🌦",
-      "precipitationChancePercent": 23,
+      "highF": 43.0,
+      "lowF": 39.3,
+      "conditionCode": 55,
+      "conditionText": "Heavy drizzle",
+      "icon": "🌧",
+      "precipitationChancePercent": 29,
       "sunrise": "2027-01-06T08:02:00-05:00",
       "sunset": "2027-01-06T17:16:00-05:00",
-      "narrative": "Drizzle with a high near 44°F and a low around 40°F; 23% chance of precipitation."
+      "narrative": "Heavy drizzle with a high near 43°F and a low around 39°F; 29% chance of precipitation."
     },
     {
       "date": "2027-01-07",
-      "highF": 46.9,
-      "lowF": 41.3,
-      "conditionCode": 51,
-      "conditionText": "Light drizzle",
+      "highF": 46.7,
+      "lowF": 41.0,
+      "conditionCode": 61,
+      "conditionText": "Light rain",
       "icon": "🌦",
-      "precipitationChancePercent": 12,
+      "precipitationChancePercent": 15,
       "sunrise": "2027-01-07T08:02:00-05:00",
       "sunset": "2027-01-07T17:17:00-05:00",
-      "narrative": "Light drizzle with a high near 47°F and a low around 41°F; 12% chance of precipitation."
+      "narrative": "Light rain with a high near 47°F and a low around 41°F; 15% chance of precipitation."
     },
     {
       "date": "2027-01-08",
-      "highF": 51.0,
-      "lowF": 41.9,
-      "conditionCode": 53,
-      "conditionText": "Drizzle",
-      "icon": "🌦",
-      "precipitationChancePercent": 6,
+      "highF": 50.0,
+      "lowF": 39.8,
+      "conditionCode": 3,
+      "conditionText": "Overcast",
+      "icon": "☁",
+      "precipitationChancePercent": 18,
       "sunrise": "2027-01-08T08:02:00-05:00",
       "sunset": "2027-01-08T17:18:00-05:00",
-      "narrative": "Drizzle with a high near 51°F and a low around 42°F; 6% chance of precipitation."
+      "narrative": "Overcast with a high near 50°F and a low around 40°F; 18% chance of precipitation."
     }
   ],
   "sources": [
     {
       "name": "Open-Meteo",
       "url": "https://api.open-meteo.com/v1/forecast?latitude=42.3086&longitude=-83.4824&current=temperature_2m,apparent_temperature,precipitation,weather_code,relative_humidity_2m,wind_speed_10m,wind_gusts_10m,wind_direction_10m&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FDetroit&forecast_days=7",
-      "retrievedAt": "2027-01-02T08:22:40Z"
+      "retrievedAt": "2027-01-02T12:24:05Z"
     }
   ]
 }
